@@ -1,1 +1,693 @@
+```python
+import json
 
+data = {
+    "metadata": {
+        "chapter_number": 0,
+        "chapter_title": "Class 8 Revised Competency-Based Assessment Paper (All Subjects)",
+        "chapter_title_hindi": "कक्षा 8 संशोधित योग्यता-आधारित मूल्यांकन पत्र (सभी विषय)",
+        "subject": "Language (English), Mathematics, Science, Social Science - Class 8",
+        "board": "DIET Kullu / Samagra Shiksha HP (NCF-SE 2023 & PARAKH 2024)",
+        "total_questions": 36,
+        "version": "1.0",
+        "naming_convention": "08_ALL_PARAKH_CompetencyAssessment_36MCQ.json"
+    },
+    "questions": [
+        {
+            "question_id": 1,
+            "question": {
+                "en": "What is the main function of a kuhl in Himalayan villages?",
+                "hi": "हिमालयी गाँवों में कुहल (kuhl) का मुख्य कार्य क्या है?"
+            },
+            "options": {
+                "a": {"en": "To generate electricity for cities", "hi": "शहरों के लिए बिजली उत्पन्न करना"},
+                "b": {"en": "To carry glacial water to terraced fields and village tanks", "hi": "ग्लेशियर के पानी को सीढ़ीदार खेतों और गाँव के तालाबों तक ले जाना"},
+                "c": {"en": "To block rivers with concrete dams", "hi": "कंक्रीट के बाँधों से नदियों को रोकना"},
+                "d": {"en": "To collect rainwater from rooftops only", "hi": "केवल छतों से वर्षा जल एकत्र करना"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "According to the passage, a kuhl is a small irrigation channel built along hill slopes to carry melted snow and glacial water from streams directly to terraced fields and village tanks.",
+                "hi": "गद्यांश के अनुसार, कुहल पहाड़ी ढलानों के साथ बनी एक छोटी सिंचाई नहर है जो पिघली हुई बर्फ और ग्लेशियर के पानी को झरनों से सीधे सीढ़ीदार खेतों और गाँव के तालाबों तक ले जाती है।"
+            }
+        },
+        {
+            "question_id": 2,
+            "question": {
+                "en": "Who is a kohli according to the passage?",
+                "hi": "गद्यांश के अनुसार कोहली (kohli) कौन है?"
+            },
+            "options": {
+                "a": {"en": "A farmer who grows apples", "hi": "एक किसान जो सेब उगाता है"},
+                "b": {"en": "A builder of modern dams", "hi": "आधुनिक बाँध बनाने वाला"},
+                "c": {"en": "A community water manager who ensures fair water sharing", "hi": "एक सामुदायिक जल प्रबंधक जो पानी का उचित बंटवारा सुनिश्चित करता है"},
+                "d": {"en": "A scientist who measures snowfall", "hi": "बर्फबारी मापने वाला वैज्ञानिक"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Local communities appoint a kohli (water manager) to ensure every farmer receives a fair share of water during the sowing season.",
+                "hi": "स्थानीय समुदाय बुवाई के मौसम में प्रत्येक किसान को पानी का उचित हिस्सा सुनिश्चित करने के लिए एक कोहली (जल प्रबंधक) नियुक्त करते हैं।"
+            }
+        },
+        {
+            "question_id": 3,
+            "question": {
+                "en": "Which statement is NOT true about kuhls?",
+                "hi": "कुहल के बारे में कौन सा कथन सत्य नहीं है?"
+            },
+            "options": {
+                "a": {"en": "They are traditional irrigation channels.", "hi": "ये पारंपरिक सिंचाई नहरें हैं।"},
+                "b": {"en": "They require very little energy to maintain.", "hi": "इनके रखरखाव में बहुत कम ऊर्जा की आवश्यकता होती है।"},
+                "c": {"en": "They are built only in desert plains.", "hi": "ये केवल रेगिस्तानी मैदानों में बनाई जाती हैं।"},
+                "d": {"en": "They supply water during sowing season.", "hi": "ये बुवाई के मौसम में पानी की आपूर्ति करती हैं।"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Kuhls are built along hill slopes in the mountain villages of Himachal Pradesh, not in desert plains.",
+                "hi": "कुहल हिमाचल प्रदेश के पहाड़ी गाँवों में पहाड़ी ढलानों पर बनाए जाते हैं, न कि रेगिस्तानी मैदानों में।"
+            }
+        },
+        {
+            "question_id": 4,
+            "question": {
+                "en": "What is the central idea of the passage?",
+                "hi": "गद्यांश का केंद्रीय विचार क्या है?"
+            },
+            "options": {
+                "a": {"en": "Modern dams are always better than old systems.", "hi": "आधुनिक बाँध हमेशा पुरानी प्रणालियों से बेहतर होते हैं।"},
+                "b": {"en": "Traditional community systems like kuhls offer sustainable water management.", "hi": "कुहल जैसी पारंपरिक सामुदायिक प्रणालियाँ सतत जल प्रबंधन प्रदान करती हैं।"},
+                "c": {"en": "Farmers should stop growing crops on slopes.", "hi": "किसानों को ढलानों पर फसल उगाना बंद कर देना चाहिए।"},
+                "d": {"en": "Snow melts faster in summer.", "hi": "गर्मियों में बर्फ तेजी से पिघलती है।"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "The passage highlights how traditional kuhls are low-energy, prevent soil erosion, and are fairly managed by local communities.",
+                "hi": "गद्यांश बताता है कि कैसे पारंपरिक कुहल कम ऊर्जा वाले होते हैं, मिट्टी के कटाव को रोकते हैं और स्थानीय समुदायों द्वारा निष्पक्ष रूप से प्रबंधित किए जाते हैं।"
+            }
+        },
+        {
+            "question_id": 5,
+            "question": {
+                "en": "What does the word 'reflection' mean in this notice?",
+                "hi": "इस सूचना में 'reflection' (चिंतन/विचार) शब्द का क्या अर्थ है?"
+            },
+            "options": {
+                "a": {"en": "A mirror image", "hi": "दर्पण का प्रतिबिंब"},
+                "b": {"en": "A short written summary of one's thoughts on the books read", "hi": "पढ़ी गई पुस्तकों पर अपने विचारों का एक छोटा लिखित सारांश"},
+                "c": {"en": "A school holiday", "hi": "स्कूल की छुट्टी"},
+                "d": {"en": "A drawing of a book cover", "hi": "किताब के कवर का चित्र"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "In the context of a reading challenge, submitting a 150-word reflection means writing a short summary of one's thoughts about the books read.",
+                "hi": "पठन चुनौती के संदर्भ में, 150 शब्दों का चिंतन प्रस्तुत करने का अर्थ पढ़ी गई पुस्तकों के बारे में अपने विचारों का संक्षिप्त सारांश लिखना है।"
+            }
+        },
+        {
+            "question_id": 6,
+            "question": {
+                "en": "What is the main aim of this notice?",
+                "hi": "इस सूचना का मुख्य उद्देश्य क्या है?"
+            },
+            "options": {
+                "a": {"en": "To discourage students from using the library", "hi": "छात्रों को पुस्तकालय का उपयोग करने से हतोत्साहित करना"},
+                "b": {"en": "To encourage independent reading and thoughtful writing", "hi": "स्वतंत्र पठन और विचारशील लेखन को प्रोत्साहित करना"},
+                "c": {"en": "To sell e-books to parents", "hi": "माता-पिता को ई-बुक्स बेचना"},
+                "d": {"en": "To announce final exam dates", "hi": "अंतिम परीक्षा की तारीखों की घोषणा करना"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "The E-Book Reading Challenge rewards students who read 4 non-fiction e-books and write a reflection, promoting reading and writing habits.",
+                "hi": "ई-बुक रीडिंग चैलेंज उन छात्रों को पुरस्कृत करता है जो 4 गैर-काल्पनिक ई-पुस्तकें पढ़ते हैं और विचार लिखते हैं, जिससे पढ़ने और लिखने की आदत बढ़ती है।"
+            }
+        },
+        {
+            "question_id": 7,
+            "question": {
+                "en": "Which word is the closest synonym of 'align' as used by Karan?",
+                "hi": "करण द्वारा प्रयुक्त 'align' शब्द का सबसे निकटतम समानार्थी शब्द कौन सा है?"
+            },
+            "options": {
+                "a": {"en": "Break", "hi": "तोड़ना"},
+                "b": {"en": "Hide", "hi": "छिपाना"},
+                "c": {"en": "Arrange in the proper position", "hi": "सही स्थिति में व्यवस्थित करना"},
+                "d": {"en": "Remove", "hi": "हटाना"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "To align the aluminium foil reflector means to place or arrange it in the proper position so it reflects sunlight accurately.",
+                "hi": "एल्यूमीनियम फॉयल रिफ्लेक्टर को 'align' करने का अर्थ है उसे सही स्थिति में रखना ताकि वह सूर्य के प्रकाश को सही ढंग से परावर्तित करे।"
+            }
+        },
+        {
+            "question_id": 8,
+            "question": {
+                "en": "Identify the passive voice form of: 'Karan covered the box with black paper.'",
+                "hi": "'Karan covered the box with black paper.' का सही passive voice रूप पहचानें।"
+            },
+            "options": {
+                "a": {"en": "The box is covered by Karan.", "hi": "The box is covered by Karan."},
+                "b": {"en": "The box was covered by Karan with black paper.", "hi": "The box was covered by Karan with black paper."},
+                "c": {"en": "Karan is covering the box.", "hi": "Karan is covering the box."},
+                "d": {"en": "Black paper covers the box.", "hi": "Black paper covers the box."}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "Since the active sentence is in the simple past tense ('covered'), the passive voice uses 'was + past participle' ('was covered').",
+                "hi": "चूँकि वाक्य सामान्य भूतकाल ('covered') में है, इसलिए passive voice में 'was + verb का तीसरा रूप' ('was covered') उपयोग होता है।"
+            }
+        },
+        {
+            "question_id": 9,
+            "question": {
+                "en": "Choose the correctly punctuated indirect speech: Meera asked Karan if _______ finished the project.",
+                "hi": "सही अप्रत्यक्ष कथन (indirect speech) चुनें: Meera asked Karan if _______ finished the project."
+            },
+            "options": {
+                "a": {"en": "he had", "hi": "he had"},
+                "b": {"en": "has he", "hi": "has he"},
+                "c": {"en": "he have", "hi": "he have"},
+                "d": {"en": "did he", "hi": "did he"}
+            },
+            "correct_option": "a",
+            "explanation": {
+                "en": "In indirect speech, present perfect ('Have you finished') changes to past perfect in statement order ('he had finished').",
+                "hi": "अप्रत्यक्ष कथन (indirect speech) में present perfect ('Have you finished') बदलकर सामान्य वाक्य क्रम में past perfect ('he had finished') हो जाता है।"
+            }
+        },
+        {
+            "question_id": 10,
+            "question": {
+                "en": "What is the multiplicative inverse (reciprocal) of -7/12?",
+                "hi": "-7/12 का गुणनात्मक प्रतिलोम (व्युत्क्रम) क्या है?"
+            },
+            "options": {
+                "a": {"en": "7/12", "hi": "7/12"},
+                "b": {"en": "12/7", "hi": "12/7"},
+                "c": {"en": "-12/7", "hi": "-12/7"},
+                "d": {"en": "0", "hi": "0"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "The multiplicative inverse of a/b is b/a so their product equals 1. Thus, (-7/12) × (-12/7) = 1.",
+                "hi": "a/b का गुणनात्मक प्रतिलोम b/a होता है जिससे उनका गुणनफल 1 हो। अतः (-7/12) × (-12/7) = 1।"
+            }
+        },
+        {
+            "question_id": 11,
+            "question": {
+                "en": "Solve for x: 3x - 7 = 14",
+                "hi": "x के लिए हल करें: 3x - 7 = 14"
+            },
+            "options": {
+                "a": {"en": "5", "hi": "5"},
+                "b": {"en": "7", "hi": "7"},
+                "c": {"en": "9", "hi": "9"},
+                "d": {"en": "21", "hi": "21"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "Adding 7 to both sides gives 3x = 21. Dividing by 3 gives x = 7.",
+                "hi": "दोनों पक्षों में 7 जोड़ने पर 3x = 21 प्राप्त होता है। 3 से भाग देने पर x = 7 आता है।"
+            }
+        },
+        {
+            "question_id": 12,
+            "question": {
+                "en": "Find the sum of interior angles of a regular pentagon (5-sided polygon).",
+                "hi": "एक सम पंचभुज (5 भुजाओं वाले बहुभुज) के अंतः कोणों का योग ज्ञात कीजिए।"
+            },
+            "options": {
+                "a": {"en": "360°", "hi": "360°"},
+                "b": {"en": "450°", "hi": "450°"},
+                "c": {"en": "540°", "hi": "540°"},
+                "d": {"en": "720°", "hi": "720°"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Sum of interior angles = (n - 2) × 180°. For n = 5, (5 - 2) × 180° = 3 × 180° = 540°.",
+                "hi": "अंतः कोणों का योग = (n - 2) × 180°। n = 5 के लिए, (5 - 2) × 180° = 3 × 180° = 540°।"
+            }
+        },
+        {
+            "question_id": 13,
+            "question": {
+                "en": "A shirt marked at Rs. 800 is sold at a 15% discount. What is its selling price?",
+                "hi": "800 रुपये अंकित मूल्य वाली एक शर्ट 15% छूट पर बेची जाती है। इसका विक्रय मूल्य क्या है?"
+            },
+            "options": {
+                "a": {"en": "Rs. 680", "hi": "680 रुपये"},
+                "b": {"en": "Rs. 700", "hi": "700 रुपये"},
+                "c": {"en": "Rs. 720", "hi": "720 रुपये"},
+                "d": {"en": "Rs. 650", "hi": "650 रुपये"}
+            },
+            "correct_option": "a",
+            "explanation": {
+                "en": "Discount = 15% of 800 = Rs. 120. Selling price = 800 - 120 = Rs. 680.",
+                "hi": "छूट = 800 का 15% = 120 रुपये। विक्रय मूल्य = 800 - 120 = 680 रुपये।"
+            }
+        },
+        {
+            "question_id": 14,
+            "question": {
+                "en": "Study the pie chart of crop production in a block. Which two crops together form exactly 50% of the total?",
+                "hi": "एक ब्लॉक में फसल उत्पादन के पाई चार्ट का अध्ययन करें। कौन सी दो फसलें मिलकर कुल उत्पादन का ठीक 50% बनाती हैं?"
+            },
+            "options": {
+                "a": {"en": "Wheat and Maize", "hi": "गेहूँ और मक्का"},
+                "b": {"en": "Wheat and Pulses", "hi": "गेहूँ और दालें"},
+                "c": {"en": "Rice and Maize", "hi": "चावल और मक्का"},
+                "d": {"en": "Maize and Pulses", "hi": "मक्का और दालें"}
+            },
+            "correct_option": "a",
+            "explanation": {
+                "en": "Based on the pie chart referenced in the assessment paper, the two crops forming half (180° / 50%) of the total production are marked as option (a). (Note: Verify against the printed diagram if redistributed.)",
+                "hi": "मूल्यांकन पत्र में संदर्भित पाई चार्ट के आधार पर, कुल उत्पादन का आधा (180° / 50%) बनाने वाली दो फसलें विकल्प (a) में चिह्नित हैं। (नोट: वितरण से पहले मुद्रित आरेख से मिलान कर लें।)"
+            }
+        },
+        {
+            "question_id": 15,
+            "question": {
+                "en": "A cylindrical water tank has radius 7 m and height 10 m. What is its volume? (Use π = 22/7)",
+                "hi": "एक बेलनाकार पानी की टंकी की त्रिज्या 7 मीटर और ऊँचाई 10 मीटर है। इसका आयतन क्या है? (π = 22/7 का उपयोग करें)"
+            },
+            "options": {
+                "a": {"en": "1,540 m³", "hi": "1,540 घन मीटर"},
+                "b": {"en": "440 m³", "hi": "440 घन मीटर"},
+                "c": {"en": "770 m³", "hi": "770 घन मीटर"},
+                "d": {"en": "1,100 m³", "hi": "1,100 घन मीटर"}
+            },
+            "correct_option": "a",
+            "explanation": {
+                "en": "Volume = πr²h = (22/7) × 7 × 7 × 10 = 22 × 7 × 10 = 1,540 m³.",
+                "hi": "आयतन = πr²h = (22/7) × 7 × 7 × 10 = 22 × 7 × 10 = 1,540 घन मीटर।"
+            }
+        },
+        {
+            "question_id": 16,
+            "question": {
+                "en": "If 6 workers can build a wall in 10 days, how many days will 12 workers take at the same rate?",
+                "hi": "यदि 6 मजदूर एक दीवार को 10 दिनों में बना सकते हैं, तो उसी दर से 12 मजदूर उसे कितने दिनों में बनाएंगे?"
+            },
+            "options": {
+                "a": {"en": "20 days", "hi": "20 दिन"},
+                "b": {"en": "15 days", "hi": "15 दिन"},
+                "c": {"en": "5 days", "hi": "5 दिन"},
+                "d": {"en": "4 days", "hi": "4 दिन"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "By inverse proportion: 6 × 10 = 12 × days, so days = 60 / 12 = 5 days.",
+                "hi": "व्युत्क्रमानुपात से: 6 × 10 = 12 × दिन, इसलिए दिन = 60 / 12 = 5 दिन।"
+            }
+        },
+        {
+            "question_id": 17,
+            "question": {
+                "en": "Factorise: x² - 25",
+                "hi": "गुणनखंड कीजिए: x² - 25"
+            },
+            "options": {
+                "a": {"en": "(x - 5)²", "hi": "(x - 5)²"},
+                "b": {"en": "(x + 5)²", "hi": "(x + 5)²"},
+                "c": {"en": "(x - 5)(x + 5)", "hi": "(x - 5)(x + 5)"},
+                "d": {"en": "x(x - 25)", "hi": "x(x - 25)"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Using the identity a² - b² = (a - b)(a + b), x² - 25 = x² - 5² = (x - 5)(x + 5).",
+                "hi": "सर्वसमिका a² - b² = (a - b)(a + b) का उपयोग करने पर, x² - 25 = x² - 5² = (x - 5)(x + 5)।"
+            }
+        },
+        {
+            "question_id": 18,
+            "question": {
+                "en": "A bag contains 3 red balls and 5 blue balls. What is the probability of randomly picking a red ball?",
+                "hi": "एक थैले में 3 लाल गेंदें और 5 नीली गेंदें हैं। यादृच्छिक रूप से एक लाल गेंद निकालने की प्रायिकता क्या है?"
+            },
+            "options": {
+                "a": {"en": "3/5", "hi": "3/5"},
+                "b": {"en": "5/8", "hi": "5/8"},
+                "c": {"en": "3/8", "hi": "3/8"},
+                "d": {"en": "1/2", "hi": "1/2"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Total balls = 3 + 5 = 8. Probability of picking a red ball = favourable outcomes / total outcomes = 3/8.",
+                "hi": "कुल गेंदें = 3 + 5 = 8। लाल गेंद निकलने की प्रायिकता = अनुकूल परिणाम / कुल परिणाम = 3/8।"
+            }
+        },
+        {
+            "question_id": 19,
+            "question": {
+                "en": "Which microorganism is responsible for turning milk into curd?",
+                "hi": "दूध को दही में बदलने के लिए कौन सा सूक्ष्मजीव जिम्मेदार है?"
+            },
+            "options": {
+                "a": {"en": "Yeast", "hi": "यीस्ट (खमीर)"},
+                "b": {"en": "Rhizobium", "hi": "राइजोबियम"},
+                "c": {"en": "Lactobacillus", "hi": "लैक्टोबैसिलस"},
+                "d": {"en": "Amoeba", "hi": "अमीबा"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Lactobacillus bacteria multiply in milk and convert it into curd.",
+                "hi": "लैक्टोबैसिलस जीवाणु दूध में जनन कर उसे दही में परिवर्तित कर देते हैं।"
+            }
+        },
+        {
+            "question_id": 20,
+            "question": {
+                "en": "Why do agricultural tools like ploughs and tractors have broad, flat tyres?",
+                "hi": "हल और ट्रैक्टर जैसे कृषि उपकरणों के टायर चौड़े और सपाट क्यों होते हैं?"
+            },
+            "options": {
+                "a": {"en": "To increase pressure on soil", "hi": "मिट्टी पर दबाव बढ़ाने के लिए"},
+                "b": {"en": "To increase area and reduce pressure on soft soil", "hi": "क्षेत्रफल बढ़ाने और नरम मिट्टी पर दबाव कम करने के लिए"},
+                "c": {"en": "To move faster on highways", "hi": "राजमार्गों पर तेज चलने के लिए"},
+                "d": {"en": "To save fuel only", "hi": "केवल ईंधन बचाने के लिए"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "Pressure = Force / Area. Broad tyres increase contact area, reducing pressure so the tractor does not sink into soft soil.",
+                "hi": "दाब = बल / क्षेत्रफल। चौड़े टायर संपर्क क्षेत्रफल बढ़ाते हैं, जिससे दाब कम होता है और ट्रैक्टर नरम मिट्टी में नहीं धंसता।"
+            }
+        },
+        {
+            "question_id": 21,
+            "question": {
+                "en": "Which gas is released when a metal reacts with a dilute acid?",
+                "hi": "जब कोई धातु तनु अम्ल (dilute acid) के साथ अभिक्रिया करती है, तो कौन सी गैस निकलती है?"
+            },
+            "options": {
+                "a": {"en": "Oxygen", "hi": "ऑक्सीजन"},
+                "b": {"en": "Carbon dioxide", "hi": "कार्बन डाइऑक्साइड"},
+                "c": {"en": "Hydrogen", "hi": "हाइड्रोजन"},
+                "d": {"en": "Nitrogen", "hi": "नाइट्रोजन"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Metals react with dilute acids to produce a salt and hydrogen gas (which burns with a 'pop' sound).",
+                "hi": "धातुएँ तनु अम्लों के साथ अभिक्रिया करके लवण और हाइड्रोजन गैस उत्पन्न करती हैं (जो 'पॉप' ध्वनि के साथ जलती है)।"
+            }
+        },
+        {
+            "question_id": 22,
+            "question": {
+                "en": "In the circuit below, the switch is closed and object X is placed in the gap. The bulb glows. What could object X be?",
+                "hi": "नीचे दिए गए परिपथ में स्विच बंद है और वस्तु X को खाली स्थान में रखा गया है। बल्ब जलता है। वस्तु X क्या हो सकती है?"
+            },
+            "options": {
+                "a": {"en": "A wooden stick", "hi": "लकड़ी की छड़ी"},
+                "b": {"en": "A copper key", "hi": "ताँबे की चाबी"},
+                "c": {"en": "A rubber eraser", "hi": "रबर का इरेज़र"},
+                "d": {"en": "A plastic ruler", "hi": "प्लास्टिक का स्केल"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "A copper key is a good conductor of electricity, allowing current to flow and the bulb to glow. Wood, rubber, and plastic are insulators.",
+                "hi": "ताँबे की चाबी विद्युत की अच्छी सुचालक है, जिससे धारा प्रवाहित होती है और बल्ब जलता है। लकड़ी, रबर और प्लास्टिक कुचालक हैं।"
+            }
+        },
+        {
+            "question_id": 23,
+            "question": {
+                "en": "Which hormone controls the blood sugar level in the human body?",
+                "hi": "मानव शरीर में रक्त शर्करा (blood sugar) के स्तर को कौन सा हार्मोन नियंत्रित करता है?"
+            },
+            "options": {
+                "a": {"en": "Thyroxine", "hi": "थायरोक्सिन"},
+                "b": {"en": "Adrenaline", "hi": "एड्रेनालाईन"},
+                "c": {"en": "Insulin", "hi": "इंसुलिन"},
+                "d": {"en": "Testosterone", "hi": "टेस्टोस्टेरोन"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Insulin, secreted by the pancreas, regulates blood sugar levels in the human body.",
+                "hi": "अग्न्याशय द्वारा स्रावित इंसुलिन मानव शरीर में रक्त शर्करा के स्तर को नियंत्रित करता है।"
+            }
+        },
+        {
+            "question_id": 24,
+            "question": {
+                "en": "Which part of the human eye controls the amount of light entering it?",
+                "hi": "मानव आँख का कौन सा भाग उसमें प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करता है?"
+            },
+            "options": {
+                "a": {"en": "Iris", "hi": "परितारिका (Iris)"},
+                "b": {"en": "Retina", "hi": "रेटिना"},
+                "c": {"en": "Optic nerve", "hi": "दृक् तंत्रिका"},
+                "d": {"en": "Blind spot", "hi": "अंध बिंदु"}
+            },
+            "correct_option": "a",
+            "explanation": {
+                "en": "The iris controls the size of the pupil and thereby regulates the amount of light entering the eye.",
+                "hi": "परितारिका (आइरिस) पुतली के आकार को नियंत्रित करती है और इस प्रकार आँख में प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करती है।"
+            }
+        },
+        {
+            "question_id": 25,
+            "question": {
+                "en": "During the process of electroplating, a thin layer of desired metal is deposited on another material using:",
+                "hi": "विद्युत लेपन (electroplating) की प्रक्रिया में किसी वांछित धातु की पतली परत दूसरे पदार्थ पर किसके द्वारा चढ़ाई जाती है?"
+            },
+            "options": {
+                "a": {"en": "Heat energy", "hi": "ऊष्मा ऊर्जा"},
+                "b": {"en": "Electric current", "hi": "विद्युत धारा"},
+                "c": {"en": "Sound waves", "hi": "ध्वनि तरंगें"},
+                "d": {"en": "Magnetic poles", "hi": "चुंबकीय ध्रुव"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "Electroplating uses electric current to deposit a layer of one metal onto another material.",
+                "hi": "विद्युत लेपन में एक धातु की परत को दूसरी सामग्री पर जमा करने के लिए विद्युत धारा का उपयोग किया जाता है।"
+            }
+        },
+        {
+            "question_id": 26,
+            "question": {
+                "en": "Why is the lightning seen BEFORE the sound of thunder is heard?",
+                "hi": "बिजली की चमक, गड़गड़ाहट की आवाज सुनाई देने से पहले क्यों दिखाई देती है?"
+            },
+            "options": {
+                "a": {"en": "Sound travels faster than light.", "hi": "ध्वनि प्रकाश से तेज चलती है।"},
+                "b": {"en": "Light travels much faster than sound.", "hi": "प्रकाश ध्वनि की तुलना में बहुत तेज चलता है।"},
+                "c": {"en": "Thunder happens after rain stops.", "hi": "गड़गड़ाहट बारिश रुकने के बाद होती है।"},
+                "d": {"en": "Clouds block light.", "hi": "बादल प्रकाश को रोकते हैं।"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "Light travels at about 3 × 10⁸ m/s, which is much faster than sound (~340 m/s in air), so we see the flash before hearing the thunder.",
+                "hi": "प्रकाश की गति लगभग 3 × 10⁸ मीटर/सेकंड है, जो ध्वनि की गति (हवा में ~340 मीटर/सेकंड) से बहुत तेज है, इसलिए हमें चमक पहले दिखाई देती है।"
+            }
+        },
+        {
+            "question_id": 27,
+            "question": {
+                "en": "In an aquatic food chain: Algae (Producer) → Small Fish (Herbivore) → Big Fish (Carnivore) → Eagle (Top Predator). Which organism is the secondary consumer?",
+                "hi": "एक जलीय खाद्य श्रृंखला में: शैवाल (उत्पादक) → छोटी मछली (शाकाहारी) → बड़ी मछली (मांसाहारी) → गरुड़ (शीर्ष शिकारी)। कौन सा जीव द्वितीयक उपभोक्ता है?"
+            },
+            "options": {
+                "a": {"en": "Algae", "hi": "शैवाल"},
+                "b": {"en": "Small Fish", "hi": "छोटी मछली"},
+                "c": {"en": "Big Fish", "hi": "बड़ी मछली"},
+                "d": {"en": "Eagle", "hi": "गरुड़"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Algae are producers, small fish are primary consumers, and big fish that eat small fish are secondary consumers.",
+                "hi": "शैवाल उत्पादक हैं, छोटी मछली प्राथमिक उपभोक्ता है, और छोटी मछली को खाने वाली बड़ी मछली द्वितीयक उपभोक्ता है।"
+            }
+        },
+        {
+            "question_id": 28,
+            "question": {
+                "en": "Who was the first Governor-General of independent India?",
+                "hi": "स्वतंत्र भारत के पहले गवर्नर-जनरल कौन थे?"
+            },
+            "options": {
+                "a": {"en": "Lord Mountbatten", "hi": "लॉर्ड माउंटबेटन"},
+                "b": {"en": "Dr. Rajendra Prasad", "hi": "डॉ. राजेंद्र प्रसाद"},
+                "c": {"en": "C. Rajagopalachari", "hi": "सी. राजगोपालाचारी"},
+                "d": {"en": "Jawaharlal Nehru", "hi": "जवाहरलाल नेहरू"}
+            },
+            "correct_option": "a",
+            "explanation": {
+                "en": "Lord Mountbatten served as the first Governor-General of independent India (1947–1948); C. Rajagopalachari was the first Indian Governor-General.",
+                "hi": "लॉर्ड माउंटबेटन स्वतंत्र भारत के पहले गवर्नर-जनरल (1947–1948) थे; सी. राजगोपालाचारी पहले भारतीय गवर्नर-जनरल थे।"
+            }
+        },
+        {
+            "question_id": 29,
+            "question": {
+                "en": "Under which British revenue system were village headmen responsible for collecting and paying fixed land tax to the Company?",
+                "hi": "किस ब्रिटिश राजस्व प्रणाली के तहत गाँव के मुखिया कंपनी को निश्चित लगान एकत्र कर भुगतान करने के लिए जिम्मेदार थे?"
+            },
+            "options": {
+                "a": {"en": "Ryotwari System", "hi": "रैयतवाड़ी प्रणाली"},
+                "b": {"en": "Mahalwari System", "hi": "महालवाड़ी प्रणाली"},
+                "c": {"en": "Permanent Settlement", "hi": "स्थायी बंदोबस्त"},
+                "d": {"en": "Subsidiary Alliance", "hi": "सहायक संधि"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "In the Mahalwari system, the charge of collecting revenue and paying it to the Company was given to the village headman rather than the zamindar.",
+                "hi": "महालवाड़ी प्रणाली में राजस्व एकत्र करने और कंपनी को भुगतान करने का जिम्मा जमींदार के बजाय गाँव के मुखिया को दिया गया था।"
+            }
+        },
+        {
+            "question_id": 30,
+            "question": {
+                "en": "Which social reformer founded the Brahmo Samaj in 1828 to abolish social evils like Sati?",
+                "hi": "सती प्रथा जैसी सामाजिक बुराइयों को समाप्त करने के लिए 1828 में ब्रह्म समाज की स्थापना किस समाज सुधारक ने की थी?"
+            },
+            "options": {
+                "a": {"en": "Swami Vivekananda", "hi": "स्वामी विवेकानंद"},
+                "b": {"en": "Raja Ram Mohan Roy", "hi": "राजा राममोहन राय"},
+                "c": {"en": "Jyotirao Phule", "hi": "ज्योतिराव फुले"},
+                "d": {"en": "Dayananda Saraswati", "hi": "दयानंद सरस्वती"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "Raja Ram Mohan Roy founded the Brahmo Sabha (later Brahmo Samaj) in 1828 and campaigned against Sati.",
+                "hi": "राजा राममोहन राय ने 1828 में ब्रह्म सभा (बाद में ब्रह्म समाज) की स्थापना की और सती प्रथा के खिलाफ अभियान चलाया।"
+            }
+        },
+        {
+            "question_id": 31,
+            "question": {
+                "en": "Look at the shaded heat zone between 23.5° N and 23.5° S latitude. Why does this zone receive the maximum heat?",
+                "hi": "23.5° उत्तर और 23.5° दक्षिण अक्षांश के बीच के छायांकित ताप क्षेत्र को देखें। इस क्षेत्र को अधिकतम गर्मी क्यों मिलती है?"
+            },
+            "options": {
+                "a": {"en": "The midday sun shines directly overhead at least once a year.", "hi": "दोपहर का सूर्य वर्ष में कम से कम एक बार ठीक सिर के ऊपर चमकता है।"},
+                "b": {"en": "It is covered with ice.", "hi": "यह बर्फ से ढका हुआ है।"},
+                "c": {"en": "It has no oceans.", "hi": "इसमें कोई महासागर नहीं है।"},
+                "d": {"en": "It receives slanting rays all year.", "hi": "इसे पूरे वर्ष तिरछी किरणें प्राप्त होती हैं।"}
+            },
+            "correct_option": "a",
+            "explanation": {
+                "en": "This is the Torrid Zone between the Tropic of Cancer and the Tropic of Capricorn, where the midday sun is directly overhead at least once a year.",
+                "hi": "यह कर्क रेखा और मकर रेखा के बीच का उष्ण कटिबंध है, जहाँ दोपहर का सूर्य वर्ष में कम से कम एक बार ठीक सिर के ऊपर होता है।"
+            }
+        },
+        {
+            "question_id": 32,
+            "question": {
+                "en": "Which farming method involves growing crops and raising livestock primarily to meet the needs of the farmer's own family?",
+                "hi": "किस कृषि पद्धति में मुख्य रूप से किसान के अपने परिवार की जरूरतों को पूरा करने के लिए फसल उगाई जाती है और पशु पाले जाते हैं?"
+            },
+            "options": {
+                "a": {"en": "Commercial farming", "hi": "वाणिज्यिक कृषि"},
+                "b": {"en": "Plantation agriculture", "hi": "रोपण कृषि"},
+                "c": {"en": "Subsistence farming", "hi": "निर्वाह कृषि"},
+                "d": {"en": "Mixed farming", "hi": "मिश्रित कृषि"}
+            },
+            "correct_option": "c",
+            "explanation": {
+                "en": "Subsistence farming is practised to meet the needs of the farmer's family, usually using low levels of technology.",
+                "hi": "निर्वाह कृषि किसान के परिवार की आवश्यकताओं को पूरा करने के लिए की जाती है, जिसमें सामान्यतः कम स्तर की तकनीक का उपयोग होता है।"
+            }
+        },
+        {
+            "question_id": 33,
+            "question": {
+                "en": "What does the term 'Secularism' in the Indian Constitution mean?",
+                "hi": "भारतीय संविधान में 'धर्मनिरपेक्षता' (Secularism) शब्द का क्या अर्थ है?"
+            },
+            "options": {
+                "a": {"en": "One official state religion is promoted.", "hi": "एक आधिकारिक राज्य धर्म को बढ़ावा दिया जाता है।"},
+                "b": {"en": "The state has no official religion and respects all faiths equally.", "hi": "राज्य का कोई आधिकारिक धर्म नहीं है और वह सभी धर्मों का समान सम्मान करता है।"},
+                "c": {"en": "Citizens cannot follow any religion.", "hi": "नागरिक किसी भी धर्म का पालन नहीं कर सकते।"},
+                "d": {"en": "Only majority festivals are holidays.", "hi": "केवल बहुसंख्यक त्योहारों पर ही छुट्टी होती है।"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "Indian secularism ensures the state does not promote any one religion as the official state religion and guarantees freedom of religion to all citizens.",
+                "hi": "भारतीय धर्मनिरपेक्षता सुनिश्चित करती है कि राज्य किसी एक धर्म को आधिकारिक राज्य धर्म के रूप में बढ़ावा नहीं देगा और सभी नागरिकों को धार्मिक स्वतंत्रता देगा।"
+            }
+        },
+        {
+            "question_id": 34,
+            "question": {
+                "en": "If a citizen's Fundamental Right is violated, which court can they directly approach for justice under Article 32?",
+                "hi": "यदि किसी नागरिक के मौलिक अधिकार का उल्लंघन होता है, तो वह अनुच्छेद 32 के तहत न्याय के लिए सीधे किस न्यायालय में जा सकता है?"
+            },
+            "options": {
+                "a": {"en": "District Court only", "hi": "केवल जिला न्यायालय"},
+                "b": {"en": "Supreme Court of India", "hi": "भारत का सर्वोच्च न्यायालय"},
+                "c": {"en": "Village Panchayat", "hi": "ग्राम पंचायत"},
+                "d": {"en": "Magistrate Court", "hi": "मजिस्ट्रेट कोर्ट"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "Article 32 grants citizens the Right to Constitutional Remedies, allowing them to directly approach the Supreme Court of India.",
+                "hi": "अनुच्छेद 32 नागरिकों को संवैधानिक उपचारों का अधिकार देता है, जिसके तहत वे सीधे भारत के सर्वोच्च न्यायालय का दरवाजा खटखटा सकते हैं।"
+            }
+        },
+        {
+            "question_id": 35,
+            "question": {
+                "en": "Which historic movement was launched by Mahatma Gandhi in 1942 demanding the immediate end of British rule?",
+                "hi": "1942 में ब्रिटिश शासन के तत्काल अंत की मांग करते हुए महात्मा गांधी द्वारा कौन सा ऐतिहासिक आंदोलन शुरू किया गया था?"
+            },
+            "options": {
+                "a": {"en": "Non-Cooperation Movement", "hi": "असहयोग आंदोलन"},
+                "b": {"en": "Quit India Movement", "hi": "भारत छोड़ो आंदोलन"},
+                "c": {"en": "Civil Disobedience Movement", "hi": "सविनय अवज्ञा आंदोलन"},
+                "d": {"en": "Swadeshi Movement", "hi": "स्वदेशी आंदोलन"}
+            },
+            "correct_option": "b",
+            "explanation": {
+                "en": "In August 1942, Mahatma Gandhi launched the Quit India Movement, urging the British to leave India immediately.",
+                "hi": "अगस्त 1942 में, महात्मा गांधी ने भारत छोड़ो आंदोलन शुरू किया, जिसमें अंग्रेजों से तुरंत भारत छोड़ने की मांग की गई।"
+            }
+        },
+        {
+            "question_id": 36,
+            "question": {
+                "en": "What does a Minimum Support Price (MSP) ensure for farmers?",
+                "hi": "न्यूनतम समर्थन मूल्य (MSP) किसानों के लिए क्या सुनिश्चित करता है?"
+            },
+            "options": {
+                "a": {"en": "A guaranteed minimum price for their crops paid by the government", "hi": "सरकार द्वारा भुगतान की जाने वाली फसलों के लिए गारंटीकृत न्यूनतम कीमत"},
+                "b": {"en": "Free tractors every year", "hi": "हर साल मुफ्त ट्रैक्टर"},
+                "c": {"en": "Zero rainfall risk", "hi": "शून्य वर्षा जोखिम"},
+                "d": {"en": "Export ban on all food grains", "hi": "सभी खाद्यान्नों पर निर्यात प्रतिबंध"}
+            },
+            "correct_option": "a",
+            "explanation": {
+                "en": "MSP is the price at which the government assures farmers it will purchase their crops to protect them against sharp drops in market prices.",
+                "hi": "MSP वह मूल्य है जिस पर सरकार किसानों को बाजार की कीमतों में भारी गिरावट से बचाने के लिए उनकी फसलें खरीदने का आश्वासन देती है।"
+            }
+        }
+    ]
+}
+
+output_path = "08_ALL_PARAKH_CompetencyAssessment_36MCQ.json"
+with open(output_path, "w", encoding="utf-8") as f:
+    json.dump(data, f, ensure_ascii=False, indent=2)
+
+print(f"Saved {len(data['questions'])} questions to {output_path}")
+
+
+```
+
+```text
+Saved 36 questions to 08_ALL_PARAKH_CompetencyAssessment_36MCQ.json
+
+
+```
+
+Your JSON file is ready
+
+
+I've generated **`08_ALL_PARAKH_CompetencyAssessment_36MCQ.json`** following the exact schema from your sample file:
+
+* **Metadata:** `chapter_number`, `chapter_title`, `chapter_title_hindi`, `subject`, `board`, `total_questions` (`36`), `version` (`"1.0"`), and `naming_convention`.
+
+
+* **Questions (1–36):** All 36 MCQs across Language (English, Q1–9), Mathematics (Q10–18), Science (Q19–27), and Social Science (Q28–36) with bilingual `en` / `hi` prompts, options (`a`–`d`), `correct_option`, and `explanation`.
+
+
+* **Quick check:** Question 14 references a pie chart diagram that isn't visible as an image in the extracted PDF text, so I marked option `a` as a placeholder and flagged it in the explanation for you to verify against the printed chart.
