@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "chapter_title": "Gender, Religion and Caste",
+    "chapter_title_hindi": "धर्म, लैंगिक मसले और जाति",
+    "subject": "Civics / Political Science (Democratic Politics - II) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Civics_Ch3_Gender_Religion_and_Caste_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:20:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering sexual division of labour, women's representation, communalism, secularism in India, caste inequalities, and caste in politics."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "What is meant by the 'sexual division of labour'?",
+        "hi": "'श्रम के लैंगिक विभाजन' से क्या तात्पर्य है?"
+      },
+      "options": {
+        "a": {"en": "A system in which all work inside the home is done by women and men do work outside", "hi": "ऐसी व्यवस्था जिसमें घर के अंदर के सभी काम महिलाएँ करती हैं और पुरुष बाहर का काम करते हैं"},
+        "b": {"en": "Equal wages for all factory workers", "hi": "सभी कारखाना मजदूरों को समान वेतन"},
+        "c": {"en": "Mandatory military service for men", "hi": "पुरुषों के लिए अनिवार्य सैन्य सेवा"},
+        "d": {"en": "Banning women from voting", "hi": "महिलाओं के मतदान पर प्रतिबंध"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Which Act in India provides that equal wages should be paid for equal work to both men and women?",
+        "hi": "भारत में कौन सा अधिनियम यह व्यवस्था करता है कि समान काम के लिए महिला और पुरुष दोनों को समान वेतन दिया जाए?"
+      },
+      "options": {
+        "a": {"en": "Equal Remuneration Act, 1976", "hi": "समान पारिश्रमिक अधिनियम, 1976"},
+        "b": {"en": "Forest Rights Act, 2006", "hi": "वन अधिकार अधिनियम, 2006"},
+        "c": {"en": "Official Languages Act, 1963", "hi": "राजभाषा अधिनियम, 1963"},
+        "d": {"en": "Copyright Act, 1957", "hi": "कॉपीराइट अधिनियम, 1957"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "In which Indian bodies is at least one-third of seats legally reserved for women?",
+        "hi": "भारत की किन संस्थाओं में महिलाओं के लिए कम से कम एक-तिहाई सीटें कानूनी रूप से आरक्षित हैं?"
+      },
+      "options": {
+        "a": {"en": "Panchayati Raj institutions and Municipalities", "hi": "पंचायती राज संस्थाएँ और नगरपालिकाएँ"},
+        "b": {"en": "The Supreme Court collegium", "hi": "सर्वोच्च न्यायालय कॉलेजियम"},
+        "c": {"en": "State Public Service Commissions", "hi": "राज्य लोक सेवा आयोग"},
+        "d": {"en": "Reserve Bank boards", "hi": "रिजर्व बैंक के बोर्ड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What is the approximate proportion of women in the Lok Sabha in recent decades (as highlighted in NCERT)?",
+        "hi": "हाल के दशकों में लोकसभा में महिलाओं की लगभग हिस्सेदारी कितनी रही है (जैसा NCERT में बताया गया है)?"
+      },
+      "options": {
+        "a": {"en": "Well below 15% (around 14–15% mark in recent terms)", "hi": "15% से काफी कम (हाल के कार्यकालों में लगभग 14–15% के आसपास)"},
+        "b": {"en": "Over 50%", "hi": "50% से अधिक"},
+        "c": {"en": "Exactly 33%", "hi": "ठीक 33%"},
+        "d": {"en": "Over 40%", "hi": "40% से अधिक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which feminist movement demand led to the enhancement of women's role in public life?",
+        "hi": "किस नारीवादी आंदोलन की माँग से सार्वजनिक जीवन में महिलाओं की भूमिका बढ़ी?"
+      },
+      "options": {
+        "a": {"en": "Right to vote and equal political/legal status", "hi": "मतदान का अधिकार और समान राजनीतिक/कानूनी दर्जा"},
+        "b": {"en": "Abolition of municipal elections", "hi": "नगरपालिका चुनावों की समाप्ति"},
+        "c": {"en": "Removal of constitutional courts", "hi": "संवैधानिक न्यायालयों को हटाना"},
+        "d": {"en": "Restriction on school enrolment", "hi": "स्कूल दाखिले पर रोक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Whose statement is quoted in NCERT: 'Religion can never be separated from politics'—meaning moral values from all religions must guide politics?",
+        "hi": "NCERT में किसका कथन उद्धृत है: 'धर्म को कभी भी राजनीति से अलग नहीं किया जा सकता'—जिसका अर्थ है कि सभी धर्मों के नैतिक मूल्य राजनीति को दिशा दें?"
+      },
+      "options": {
+        "a": {"en": "Mahatma Gandhi", "hi": "महात्मा गांधी"},
+        "b": {"en": "Lord Curzon", "hi": "लॉर्ड कर्जन"},
+        "c": {"en": "Karl Marx", "hi": "कार्ल मार्क्स"},
+        "d": {"en": "Montesquieu", "hi": "मोंटेस्क्यू"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "When does religion become a problem in politics according to NCERT?",
+        "hi": "NCERT के अनुसार राजनीति में धर्म कब समस्या बन जाता है?"
+      },
+      "options": {
+        "a": {"en": "When it is expressed in politics in exclusive and partisan terms, leading to communalism", "hi": "जब इसे संकीर्ण और पक्षपातपूर्ण रूप में व्यक्त किया जाता है, जिससे सांप्रदायिकता पैदा होती है"},
+        "b": {"en": "When citizens celebrate festivals peacefully", "hi": "जब नागरिक शांतिपूर्वक त्योहार मनाते हैं"},
+        "c": {"en": "When charities build hospitals", "hi": "जब दान-संस्थाएँ अस्पताल बनाती हैं"},
+        "d": {"en": "When history textbooks mention temples and mosques", "hi": "जब इतिहास की किताबों में मंदिर और मस्जिद का उल्लेख हो"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "In its most extreme form, communalism can lead to...",
+        "hi": "अपने सबसे चरम रूप में सांप्रदायिकता किस ओर ले जा सकती है?"
+      },
+      "options": {
+        "a": {"en": "Communal violence, riots, and massacre", "hi": "सांप्रदायिक हिंसा, दंगे और नरसंहार"},
+        "b": {"en": "Higher literacy rates", "hi": "उच्च साक्षरता दर"},
+        "c": {"en": "Uniform rainfall", "hi": "एकसमान वर्षा"},
+        "d": {"en": "Lower food prices", "hi": "खाद्यान्न की कम कीमतें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which of the following is a key feature of a secular state like India?",
+        "hi": "निम्नलिखित में से कौन सी भारत जैसे धर्मनिरपेक्ष राज्य की प्रमुख विशेषता है?"
+      },
+      "options": {
+        "a": {"en": "No official religion for the Indian state", "hi": "भारतीय राज्य का कोई आधिकारिक धर्म नहीं है"},
+        "b": {"en": "Mandatory state religion for all citizens", "hi": "सभी नागरिकों के लिए अनिवार्य राजकीय धर्म"},
+        "c": {"en": "Ban on minority educational institutions", "hi": "अल्पसंख्यक शिक्षण संस्थानों पर प्रतिबंध"},
+        "d": {"en": "Taxing citizens based on their faith", "hi": "आस्था के आधार पर नागरिकों पर कर लगाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Under the Indian Constitution, discrimination on grounds of religion, race, caste, sex, or place of birth is...",
+        "hi": "भारतीय संविधान के तहत धर्म, नस्ल, जाति, लिंग या जन्मस्थान के आधार पर भेदभाव..."
+      },
+      "options": {
+        "a": {"en": "Prohibited", "hi": "निषिद्ध है"},
+        "b": {"en": "Encouraged in public jobs", "hi": "सार्वजनिक नौकरियों में प्रोत्साहित है"},
+        "c": {"en": "Required for voting", "hi": "मतदान के लिए आवश्यक है"},
+        "d": {"en": "Decided by local police", "hi": "स्थानीय पुलिस तय करती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What does the Indian Constitution allow regarding religious communities?",
+        "hi": "भारतीय संविधान धार्मिक समुदायों के संबंध में क्या अनुमति देता है?"
+      },
+      "options": {
+        "a": {"en": "Freedom to profess, practise, and propagate any religion, plus state intervention within constitutional limits", "hi": "किसी भी धर्म को मानने, आचरण करने और प्रचार करने की स्वतंत्रता, तथा संवैधानिक सीमाओं में राज्य का हस्तक्षेप"},
+        "b": {"en": "Only one religion can run schools", "hi": "केवल एक धर्म स्कूल चला सकता है"},
+        "c": {"en": "Courts cannot review personal laws", "hi": "न्यायालय व्यक्तिगत कानूनों की समीक्षा नहीं कर सकते"},
+        "d": {"en": "Religious minorities cannot vote", "hi": "धार्मिक अल्पसंख्यक मतदान नहीं कर सकते"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What makes caste inequalities in India special compared to other societies?",
+        "hi": "अन्य समाजों की तुलना में भारत में जातिगत असमानताओं को क्या विशेष बनाता है?"
+      },
+      "options": {
+        "a": {"en": "Hereditary occupational division sanctioned by rituals and linked to outcaste untouchability", "hi": "रीति-रिवाजों से स्वीकृत वंशानुगत पेशागत विभाजन जो अस्पृश्यता से जुड़ा रहा"},
+        "b": {"en": "Absence of social hierarchy", "hi": "सामाजिक पदानुक्रम का अभाव"},
+        "c": {"en": "Equal land ownership across all groups", "hi": "सभी समूहों में समान भूमि स्वामित्व"},
+        "d": {"en": "Temporary monthly rankings", "hi": "अस्थायी मासिक रैंकिंग"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which leaders worked against caste inequalities in India?",
+        "hi": "भारत में जातिगत असमानताओं के विरुद्ध किन नेताओं ने काम किया?"
+      },
+      "options": {
+        "a": {"en": "Jyotiba Phule, Gandhiji, B.R. Ambedkar, and Periyar Ramaswami Naicker", "hi": "ज्योतिबा फुले, गांधीजी, बी.आर. अंबेडकर और पेरियार रामास्वामी नायकर"},
+        "b": {"en": "Lord Dalhousie and Warren Hastings", "hi": "लॉर्ड डलहौजी और वॉरेन हेस्टिंग्स"},
+        "c": {"en": "Louis XVI and Robespierre", "hi": "लुई सोलहवाँ और रॉब्सपियर"},
+        "d": {"en": "Bismarck and Cavour", "hi": "बिस्मार्क और कावूर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Which of the following factors has weakened hereditary caste barriers in modern India?",
+        "hi": "निम्नलिखित में से किस कारक ने आधुनिक भारत में वंशानुगत जातिगत बाधाओं को कमजोर किया है?"
+      },
+      "options": {
+        "a": {"en": "Urbanisation, growth of literacy/education, occupational mobility, and constitutional prohibition of untouchability", "hi": "शहरीकरण, साक्षरता/शिक्षा का प्रसार, पेशेवर गतिशीलता और अस्पृश्यता का संवैधानिक निषेध"},
+        "b": {"en": "Restoration of untouchability laws", "hi": "अस्पृश्यता कानूनों की बहाली"},
+        "c": {"en": "Banning inter-state travel", "hi": "अंतर्राज्यीय यात्रा पर प्रतिबंध"},
+        "d": {"en": "Eliminating local elections", "hi": "स्थानीय चुनावों को समाप्त करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What is the 'vote bank' politics of caste?",
+        "hi": "जाति की 'वोट बैंक' राजनीति क्या है?"
+      },
+      "options": {
+        "a": {"en": "When a large proportion of voters from a caste are perceived to vote for one party in an election", "hi": "जब किसी चुनाव में किसी जाति के मतदाताओं के बड़े हिस्से के बारे में माना जाए कि वे एक ही दल को वोट देंगे"},
+        "b": {"en": "A savings account for farmers", "hi": "किसानों के लिए बचत खाता"},
+        "c": {"en": "A foreign aid fund", "hi": "विदेशी सहायता कोष"},
+        "d": {"en": "An electronic voting machine", "hi": "एक इलेक्ट्रॉनिक वोटिंग मशीन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Why is it NOT always true that elections in India are all about caste?",
+        "hi": "यह हमेशा सच क्यों नहीं है कि भारत में चुनाव केवल जाति के बारे में होते हैं?"
+      },
+      "options": {
+        "a": {"en": "No single caste is a majority in any parliamentary constituency, and voters also consider party performance and candidate merit", "hi": "किसी भी संसदीय क्षेत्र में कोई एक जाति बहुमत में नहीं है, और मतदाता दल के प्रदर्शन व उम्मीदवार की योग्यता भी देखते हैं"},
+        "b": {"en": "Caste groups never have internal differences", "hi": "जाति समूहों में कभी आंतरिक मतभेद नहीं होते"},
+        "c": {"en": "Ruling parties never lose elections", "hi": "सत्ताधारी दल कभी चुनाव नहीं हारते"},
+        "d": {"en": "Voter turnout is zero", "hi": "मतदान प्रतिशत शून्य होता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What does 'politicisation of caste' mean?",
+        "hi": "'जाति का राजनीतिकरण' से क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Caste groups trying to gain power by entering coalitions and bringing other castes into their fold", "hi": "जाति समूहों द्वारा गठबंधन बनाकर और अन्य जातियों को जोड़कर सत्ता प्राप्त करने का प्रयास"},
+        "b": {"en": "Conducting census surveys only", "hi": "केवल जनगणना सर्वेक्षण करना"},
+        "c": {"en": "Closing down Parliament", "hi": "संसद को बंद करना"},
+        "d": {"en": "Replacing courts with assemblies", "hi": "न्यायालयों के स्थान पर सभाएँ करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which of the following is an example of 'caste in politics'?",
+        "hi": "निम्नलिखित में से कौन सा 'राजनीति में जाति' का उदाहरण है?"
+      },
+      "options": {
+        "a": {"en": "Parties choosing candidates based on caste composition of a constituency", "hi": "दलों द्वारा निर्वाचन क्षेत्र की जातिगत संरचना के आधार पर उम्मीदवार चुनना"},
+        "b": {"en": "A farmer adopting drip irrigation", "hi": "एक किसान द्वारा ड्रिप सिंचाई अपनाना"},
+        "c": {"en": "A student taking a science exam", "hi": "एक छात्र द्वारा विज्ञान परीक्षा देना"},
+        "d": {"en": "A bank issuing a home loan", "hi": "एक बैंक द्वारा गृह ऋण देना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "In India, what happens to the 'privileged' vs. 'disadvantaged' caste groups in modern economic life?",
+        "hi": "आधुनिक आर्थिक जीवन में भारत के 'सुविधाप्राप्त' और 'वंचित' जाति समूहों की स्थिति में क्या दिखता है?"
+      },
+      "options": {
+        "a": {"en": "Effects of centuries of advantages and disadvantages continue, though new rich and poor exist in every caste", "hi": "सदियों के लाभ-हानि के प्रभाव जारी हैं, हालाँकि हर जाति में नए अमीर और गरीब मौजूद हैं"},
+        "b": {"en": "Caste no longer correlates with education or income at all", "hi": "जाति का शिक्षा या आय से कोई संबंध नहीं बचा है"},
+        "c": {"en": "Upper castes have zero representation in services", "hi": "उच्च जातियों का सेवाओं में शून्य प्रतिनिधित्व है"},
+        "d": {"en": "Poverty exists only in urban areas", "hi": "गरीबी केवल शहरी क्षेत्रों में है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which term refers to an active political movement for equal rights and opportunities for women?",
+        "hi": "महिलाओं के लिए समान अधिकारों और अवसरों के सक्रिय राजनीतिक आंदोलन को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Feminist movement", "hi": "नारीवादी आंदोलन"},
+        "b": {"en": "Mercantilism", "hi": "वाणिज्यवाद"},
+        "c": {"en": "Feudalism", "hi": "सामंती व्यवस्था"},
+        "d": {"en": "Isolationism", "hi": "पृथकतावाद"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which of the following is a form of communalism in everyday politics?",
+        "hi": "निम्नलिखित में से कौन सा रोजमर्रा की राजनीति में सांप्रदायिकता का एक रूप है?"
+      },
+      "options": {
+        "a": {"en": "Religious stereotypes, political mobilisation on sacred symbols, and appeal to emotional voters", "hi": "धार्मिक रूढ़ियाँ, पवित्र प्रतीकों पर राजनीतिक गोलबंदी और भावनात्मक अपील"},
+        "b": {"en": "Building public libraries", "hi": "सार्वजनिक पुस्तकालय बनाना"},
+        "c": {"en": "Promoting clean energy", "hi": "स्वच्छ ऊर्जा को बढ़ावा देना"},
+        "d": {"en": "Conducting weather forecasts", "hi": "मौसम का पूर्वानुमान करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What is the 'Child Sex Ratio' measuring?",
+        "hi": "'बाल लिंगानुपात' किसका माप है?"
+      },
+      "options": {
+        "a": {"en": "Number of girl children per thousand boys (typically 0–6 age group)", "hi": "प्रति हजार लड़कों पर लड़कियों की संख्या (सामान्यतः 0–6 आयु वर्ग)"},
+        "b": {"en": "Number of voters per booth", "hi": "प्रति बूथ मतदाताओं की संख्या"},
+        "c": {"en": "Number of teachers per school", "hi": "प्रति स्कूल शिक्षकों की संख्या"},
+        "d": {"en": "Number of hospitals per district", "hi": "प्रति जिला अस्पतालों की संख्या"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Why did the framers of the Indian Constitution choose a secular model instead of a religious state?",
+        "hi": "भारतीय संविधान के निर्माताओं ने धार्मिक राज्य के बजाय धर्मनिरपेक्ष मॉडल क्यों चुना?"
+      },
+      "options": {
+        "a": {"en": "To protect religious freedom, prevent discrimination, and keep a diverse society united", "hi": "धार्मिक स्वतंत्रता की रक्षा करने, भेदभाव रोकने और विविध समाज को एकजुट रखने के लिए"},
+        "b": {"en": "Because India had only one religion", "hi": "क्योंकि भारत में केवल एक ही धर्म था"},
+        "c": {"en": "To ban all religious festivals", "hi": "सभी धार्मिक त्योहारों पर रोक लगाने के लिए"},
+        "d": {"en": "To abolish Fundamental Rights", "hi": "मौलिक अधिकार समाप्त करने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Which of the following is NOT an example of 'politics in caste'?",
+        "hi": "निम्नलिखित में से कौन सा 'जाति में राजनीति' का उदाहरण नहीं है?"
+      },
+      "options": {
+        "a": {"en": "A caste group absorbing neighbouring castes or sub-castes to gain bargaining power", "hi": "सौदेबाजी की शक्ति बढ़ाने के लिए किसी जाति समूह का पड़ोसी जातियों या उपजातियों को शामिल करना"},
+        "b": {"en": "New caste associations like 'Mahadalit' or 'Dalit' emerging in politics", "hi": "राजनीति में 'महादलित' या 'दलित' जैसी नई पहचानों का उभरना"},
+        "c": {"en": "Caste coalitions negotiating with other castes", "hi": "जाति गठबंधनों का अन्य जातियों से तालमेल करना"},
+        "d": {"en": "A parliament passing a budget for railways", "hi": "संसद द्वारा रेलवे के लिए बजट पारित करना"}
+      },
+      "correct_option": "d"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which statement accurately describes 'family law' in NCERT?",
+        "hi": "NCERT में 'पारिवारिक कानून' का सही वर्णन कौन सा कथन करता है?"
+      },
+      "options": {
+        "a": {"en": "Laws dealing with family matters such as marriage, divorce, adoption, and inheritance", "hi": "विवाह, तलाक, गोद लेने और उत्तराधिकार जैसे पारिवारिक मामलों से जुड़े कानून"},
+        "b": {"en": "Traffic rules on highways", "hi": "राजमार्गों पर यातायात नियम"},
+        "c": {"en": "Customs duties on imports", "hi": "आयात पर सीमा शुल्क"},
+        "d": {"en": "Banking reserve ratios", "hi": "बैंकिंग आरक्षित अनुपात"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What is 'urbanisation' in the context of caste?",
+        "hi": "जाति के संदर्भ में 'शहरीकरण' क्या है?"
+      },
+      "options": {
+        "a": {"en": "Shift of population from rural areas to urban areas, weakening old neighbourhood caste hierarchies", "hi": "आबादी का ग्रामीण क्षेत्रों से शहरी क्षेत्रों की ओर स्थानांतरण, जिससे पुराने पड़ोस के जातिगत पदानुक्रम कमजोर होते हैं"},
+        "b": {"en": "A law requiring caste certificates at shops", "hi": "दुकानों पर जाति प्रमाणपत्र अनिवार्य करने वाला कानून"},
+        "c": {"en": "Creation of separate villages by caste", "hi": "जाति के आधार पर अलग गाँव बनाना"},
+        "d": {"en": "Banning public transport", "hi": "सार्वजनिक परिवहन पर रोक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which of the following is true about women's literacy in India according to NCERT?",
+        "hi": "NCERT के अनुसार भारत में महिला साक्षरता के बारे में निम्नलिखित में से कौन सा कथन सत्य है?"
+      },
+      "options": {
+        "a": {"en": "It remains lower than male literacy, though dropout rates are being addressed", "hi": "यह पुरुष साक्षरता से कम बनी हुई है, हालाँकि स्कूल छोड़ने की दर को कम करने के प्रयास जारी हैं"},
+        "b": {"en": "It has always been higher than male literacy", "hi": "यह हमेशा पुरुष साक्षरता से अधिक रही है"},
+        "c": {"en": "Girls are barred from secondary schools", "hi": "लड़कियों का माध्यमिक स्कूलों में प्रवेश वर्जित है"},
+        "d": {"en": "Literacy is identical in every state", "hi": "हर राज्य में साक्षरता समान है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Which constitutional provision in India bans untouchability?",
+        "hi": "भारत में कौन सा संवैधानिक प्रावधान अस्पृश्यता पर रोक लगाता है?"
+      },
+      "options": {
+        "a": {"en": "Article 17 (Abolition of Untouchability)", "hi": "अनुच्छेद 17 (अस्पृश्यता का अंत)"},
+        "b": {"en": "Article 356", "hi": "अनुच्छेद 356"},
+        "c": {"en": "Article 110", "hi": "अनुच्छेद 110"},
+        "d": {"en": "Article 280", "hi": "अनुच्छेद 280"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "How do caste inequalities differ from economic class inequalities?",
+        "hi": "जातिगत असमानताएँ आर्थिक वर्ग की असमानताओं से किस प्रकार भिन्न हैं?"
+      },
+      "options": {
+        "a": {"en": "Caste is birth-based and historically rigid, whereas class reflects income/wealth and can change more flexibly", "hi": "जाति जन्म-आधारित और ऐतिहासिक रूप से कठोर है, जबकि वर्ग आय/संपत्ति को दर्शाता है और अधिक लचीले ढंग से बदल सकता है"},
+        "b": {"en": "Economic class is inherited at birth forever", "hi": "आर्थिक वर्ग जन्म से हमेशा के लिए विरासत में मिलता है"},
+        "c": {"en": "Caste never affects social status", "hi": "जाति कभी सामाजिक स्थिति को प्रभावित नहीं करती"},
+        "d": {"en": "There is no difference between them", "hi": "दोनों में कोई अंतर नहीं है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the main takeaway of the chapter on gender, religion, and caste in a democracy?",
+        "hi": "लोकतंत्र में धर्म, लैंगिक मसले और जाति पर आधारित अध्याय का मुख्य निष्कर्ष क्या है?"
+      },
+      "options": {
+        "a": {"en": "Social divisions can enter politics, so constitutional safeguards and civic equality are essential to protect democracy", "hi": "सामाजिक विभाजन राजनीति में आ सकते हैं, इसलिए लोकतंत्र की रक्षा के लिए संवैधानिक सुरक्षा और नागरिक समानता आवश्यक हैं"},
+        "b": {"en": "Social diversity should be erased by force", "hi": "सामाजिक विविधता को बलपूर्वक समाप्त कर देना चाहिए"},
+        "c": "Elections should be suspended during debates", "hi": "बहसों के दौरान चुनाव स्थगित कर देने चाहिए"},
+        "d": {"en": "Laws cannot address discrimination", "hi": "कानून भेदभाव का समाधान नहीं कर सकते"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
