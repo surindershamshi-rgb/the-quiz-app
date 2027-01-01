@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "chapter_title": "Iswaran the Storyteller",
+    "chapter_title_hindi": "ईश्वरन द स्टोरीटेलर (ईश्वरन कहानीकार)",
+    "subject": "English (Moments) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Moments_Ch3_IswaranTheStoryteller_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:34:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the plot, characters, storytelling style, and themes of Iswaran the Storyteller by R.K. Laxman."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of the story 'Iswaran the Storyteller'?",
+        "hi": "'ईश्वरन द स्टोरीटेलर' कहानी के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Mulk Raj Anand", "hi": "मुल्क राज आनंद"},
+        "b": {"en": "R.K. Laxman", "hi": "आर.के. लक्ष्मण"},
+        "c": {"en": "Ruskin Bond", "hi": "रस्किन बॉन्ड"},
+        "d": {"en": "O. Henry", "hi": "ओ. हेनरी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "To whom did Mahendra narrate the story about Iswaran?",
+        "hi": "महेंद्र ने ईश्वरन की कहानी किसे सुनाई थी?"
+      },
+      "options": {
+        "a": {"en": "His boss", "hi": "अपने बॉस को"},
+        "b": {"en": "Ganesh", "hi": "गणेश को"},
+        "c": {"en": "A police officer", "hi": "एक पुलिस अधिकारी को"},
+        "d": {"en": "His neighbour", "hi": "अपने पड़ोसी को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What was Mahendra's job?",
+        "hi": "महेंद्र की नौकरी क्या थी?"
+      },
+      "options": {
+        "a": {"en": "A school teacher", "hi": "एक स्कूल शिक्षक"},
+        "b": {"en": "A junior supervisor in a firm offering on-hire supervisors at construction sites", "hi": "एक फर्म में जूनियर सुपरवाइज़र जो निर्माण स्थलों पर काम की देखरेख करती थी"},
+        "c": {"en": "A chef in a hotel", "hi": "एक होटल में शेफ"},
+        "d": {"en": "A forest officer", "hi": "एक वन अधिकारी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What was Iswaran's relationship to Mahendra?",
+        "hi": "ईश्वरन का महेंद्र से क्या संबंध था?"
+      },
+      "options": {
+        "a": {"en": "His younger brother", "hi": "उसका छोटा भाई"},
+        "b": {"en": "His cook and faithful attendant", "hi": "उसका रसोइया और वफादार सेवक"},
+        "c": {"en": "His senior boss", "hi": "उसका सीनियर बॉस"},
+        "d": {"en": "His college roommate", "hi": "उसका कॉलेज रूममेट"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What made Iswaran Mahendra's greatest asset?",
+        "hi": "किस चीज़ ने ईश्वरन को महेंद्र की सबसे बड़ी संपत्ति (asset) बना दिया था?"
+      },
+      "options": {
+        "a": {"en": "He was very rich", "hi": "वह बहुत अमीर था"},
+        "b": {"en": "He followed Mahendra uncomplainingly wherever he was posted and cooked delicious food", "hi": "वह बिना किसी शिकायत के महेंद्र के हर तबादले पर साथ जाता था और स्वादिष्ट खाना बनाता था"},
+        "c": {"en": "He could drive a helicopter", "hi": "वह हेलीकॉप्टर चला सकता था"},
+        "d": {"en": "He knew magic tricks", "hi": "उसे जादू के करतब आते थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What did Iswaran love to do in the afternoons after finishing his chores?",
+        "hi": "अपने काम खत्म करने के बाद दोपहर में ईश्वरन को क्या करना पसंद था?"
+      },
+      "options": {
+        "a": {"en": "Watch television", "hi": "टेलीविजन देखना"},
+        "b": {"en": "Read popular Tamil thrillers", "hi": "लोकप्रिय तमिल थ्रिलर (रोमांचक) कहानियाँ पढ़ना"},
+        "c": {"en": "Play cricket", "hi": "क्रिकेट खेलना"},
+        "d": {"en": "Go to the cinema", "hi": "सिनेमा देखने जाना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What influence did Tamil thrillers have on Iswaran?",
+        "hi": "तमिल थ्रिलर कहानियों का ईश्वरन पर क्या प्रभाव पड़ा?"
+      },
+      "options": {
+        "a": {"en": "He became scared of the dark", "hi": "वह अंधेरे से डरने लगा"},
+        "b": {"en": "His own descriptions and stories became full of suspense and surprise endings", "hi": "उसकी अपनी कहानियाँ और वर्णन सस्पेंस व चौंकाने वाले अंत से भरे होते थे"},
+        "c": {"en": "He stopped cooking", "hi": "उसने खाना बनाना बंद कर दिया"},
+        "d": {"en": "He left his job", "hi": "उसने अपनी नौकरी छोड़ दी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "How would Iswaran describe a simple fallen tree on a deserted road?",
+        "hi": "ईश्वरन एक सुनसान सड़क पर गिरे हुए साधारण पेड़ का वर्णन कैसे करता था?"
+      },
+      "options": {
+        "a": {"en": "As a broken branch", "hi": "एक टूटी हुई डाली के रूप में"},
+        "b": {"en": "As an enormous bushy beast lying sprawled across the road", "hi": "सड़क पर फैले हुए एक विशाल झाड़ीदार जानवर के रूप में"},
+        "c": {"en": "As firewood for cooking", "hi": "खाना पकाने की लकड़ी के रूप में"},
+        "d": {"en": "As a small bush", "hi": "एक छोटी झाड़ी के रूप में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Where did Iswaran say the famous timber stories came from?",
+        "hi": "ईश्वरन के अनुसार लकड़ी (timber) के जंगल की प्रसिद्ध कहानियाँ कहाँ से आती थीं?"
+      },
+      "options": {
+        "a": {"en": "From a desert", "hi": "एक रेगिस्तान से"},
+        "b": {"en": "From a place richly wooded with timber where elephants helped load logs", "hi": "एक घने लकड़ी वाले जंगल से जहाँ हाथी लट्ठे लादने में मदद करते थे"},
+        "c": {"en": "From a snowy mountain", "hi": "एक बर्फीले पहाड़ से"},
+        "d": {"en": "From a big city", "hi": "एक बड़े शहर से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What happened one day when an elephant went mad in the timber yard?",
+        "hi": "एक दिन लकड़ी के गोदाम (timber yard) में जब एक हाथी पागल हो गया तो क्या हुआ?"
+      },
+      "options": {
+        "a": {"en": "It fell asleep", "hi": "वह सो गया"},
+        "b": {"en": "It stamped on bushes, tore up wild creepers, and entered a school ground", "hi": "उसने झाड़ियों को कुचला, बेलों को उखाड़ा और एक स्कूल के मैदान में घुस गया"},
+        "c": {"en": "It swam across a river", "hi": "वह नदी पार कर गया"},
+        "d": {"en": "It stayed quietly in the corner", "hi": "वह चुपचाप कोने में खड़ा रहा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "How did the teachers and students react when the mad elephant entered the school ground?",
+        "hi": "जब पागल हाथी स्कूल के मैदान में घुसा तो शिक्षकों और छात्रों की क्या प्रतिक्रिया थी?"
+      },
+      "options": {
+        "a": {"en": "They fed it bananas", "hi": "उन्होंने उसे केले खिलाए"},
+        "b": {"en": "They climbed up to the terrace and watched helplessly", "hi": "वे छत पर चढ़ गए और बेबसी से देखने लगे"},
+        "c": {"en": "They chased it with sticks", "hi": "उन्होंने डंडों से उसे भगाया"},
+        "d": {"en": "They kept studying inside", "hi": "वे अंदर पढ़ते रहे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What weapon did young Iswaran grab from one of the teachers to face the mad elephant?",
+        "hi": "पागल हाथी का सामना करने के लिए युवा ईश्वरन ने एक शिक्षक के हाथ से क्या छीना?"
+      },
+      "options": {
+        "a": {"en": "A gun", "hi": "एक बंदूक"},
+        "b": {"en": "A cane", "hi": "एक बेंत (छड़ी)"},
+        "c": {"en": "A bucket of water", "hi": "पानी की एक बाल्टी"},
+        "d": {"en": "A rope", "hi": "एक रस्सी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Where did Iswaran claim to have hit the mad elephant to make it collapse?",
+        "hi": "ईश्वरन ने दावा किया कि उसने पागल हाथी को बेहोश करने के लिए कहाँ मारा था?"
+      },
+      "options": {
+        "a": {"en": "On its trunk", "hi": "उसकी सूंड पर"},
+        "b": {"en": "On its third toenail", "hi": "उसके तीसरे पैर के नाखून पर"},
+        "c": {"en": "On its back", "hi": "उसकी पीठ पर"},
+        "d": {"en": "On its ear", "hi": "उसके कान पर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Which Japanese art did Iswaran claim to have read about to explain how he floored the elephant?",
+        "hi": "हाथी को गिराने की कला समझाने के लिए ईश्वरन ने किस जापानी कला के बारे में पढ़ने का दावा किया?"
+      },
+      "options": {
+        "a": {"en": "Origami", "hi": "ओरिगामी"},
+        "b": {"en": "Karate or ju-jitsu", "hi": "कराटे या जु-जित्सु"},
+        "c": {"en": "Ikebana", "hi": "इकेबाना"},
+        "d": {"en": "Sumo wrestling", "hi": "सूमु कुश्ती"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Who was summoned later to revive the collapsed elephant in Iswaran's story?",
+        "hi": "ईश्वरन की कहानी में बेहोश हाथी को होश में लाने के लिए बाद में किसे बुलाया गया?"
+      },
+      "options": {
+        "a": {"en": "A police officer", "hi": "एक पुलिस अधिकारी"},
+        "b": {"en": "A veterinary doctor", "hi": "एक पशु चिकित्सक (veterinary doctor)"},
+        "c": {"en": "The school principal", "hi": "स्कूल के प्रधानाध्यापक"},
+        "d": {"en": "A circus trainer", "hi": "एक सर्कस ट्रेनर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Why did Iswaran ask Mahendra for permission to cook something special one auspicious day?",
+        "hi": "एक शुभ दिन पर ईश्वरन ने महेंद्र से कुछ खास बनाने की अनुमति क्यों माँगी?"
+      },
+      "options": {
+        "a": {"en": "It was Mahendra's birthday", "hi": "महेंद्र का जन्मदिन था"},
+        "b": {"en": "It was the day to feed the spirits of the ancestors", "hi": "यह पूर्वजों की आत्माओं को भोजन कराने का दिन था"},
+        "c": {"en": "Guests were coming over", "hi": "मेहमान आने वाले थे"},
+        "d": {"en": "It was Diwali", "hi": "दिवाली थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What did Iswaran reveal about the land where their factory site stood?",
+        "hi": "जहाँ उनका फैक्ट्री स्थल बना था, उस ज़मीन के बारे में ईश्वरन ने क्या बताया?"
+      },
+      "options": {
+        "a": {"en": "It used to be a palace", "hi": "वहाँ पहले एक महल था"},
+        "b": {"en": "It was once a burial ground", "hi": "वह कभी एक कब्रिस्तान (श्मशान) हुआ करता था"},
+        "c": {"en": "It was a playground", "hi": "वह एक खेल का मैदान था"},
+        "d": {"en": "It was a river bed", "hi": "वह नदी का तल था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What did Iswaran say he saw lying on the path the very first day he arrived?",
+        "hi": "ईश्वरन ने क्या कहा कि पहले ही दिन रास्ते में उसे क्या पड़ा हुआ दिखा?"
+      },
+      "options": {
+        "a": {"en": "A gold coin", "hi": "एक सोने का सिक्का"},
+        "b": {"en": "A human skull", "hi": "एक मानव खोपड़ी"},
+        "c": {"en": "A dead snake", "hi": "एक मरा हुआ साँप"},
+        "d": {"en": "A silver ring", "hi": "एक चाँदी की अंगूठी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What kind of ghost did Iswaran claim to have seen on full-moon nights?",
+        "hi": "पूर्णिमा की रातों में ईश्वरन ने किस प्रकार का भूत देखने का दावा किया?"
+      },
+      "options": {
+        "a": {"en": "A tall man in black", "hi": "काले कपड़ों में एक लंबा आदमी"},
+        "b": {"en": "An ugly woman with matted hair, a shrivelled face, and holding a foetus", "hi": "उलझे बालों और सिकुड़े चेहरे वाली एक बदसूरत औरत जो एक भ्रूण पकड़े हुए थी"},
+        "c": {"en": "A headless horseman", "hi": "एक बिना सिर वाला घुड़सवार"},
+        "d": {"en": "A glowing white dog", "hi": "एक चमकता हुआ सफेद कुत्ता"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "How did Mahendra react right after hearing Iswaran's ghost story?",
+        "hi": "ईश्वरन की भूत वाली कहानी सुनने के तुरंत बाद महेंद्र की क्या प्रतिक्रिया थी?"
+      },
+      "options": {
+        "a": {"en": "He fainted immediately", "hi": "वह तुरंत बेहोश हो गया"},
+        "b": {"en": "He called Iswaran crazy and said ghosts are figments of the imagination", "hi": "उसने ईश्वरन को पागल कहा और कहा कि भूत केवल कल्पना की उपज हैं"},
+        "c": {"en": "He packed his bags and left at once", "hi": "उसने अपना बैग पैक किया और तुरंत चला गया"},
+        "d": {"en": "He praised Iswaran's courage", "hi": "उसने ईश्वरन के साहस की प्रशंसा की"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "How did Mahendra feel after Iswaran's ghost story when he looked out of his window at night?",
+        "hi": "भूत की कहानी सुनने के बाद रात को खिड़की से बाहर देखते समय महेंद्र को कैसा महसूस होने लगा?"
+      },
+      "options": {
+        "a": {"en": "He enjoyed the moonlight peacefully", "hi": "वह शांति से चाँदनी का आनंद लेता था"},
+        "b": {"en": "He felt uneasy and avoided looking out on full-moon nights", "hi": "वह असहज महसूस करता था और पूर्णिमा की रातों में बाहर देखने से बचता था"},
+        "c": {"en": "He invited friends over to see ghosts", "hi": "उसने भूत देखने के लिए दोस्तों को बुलाया"},
+        "d": {"en": "He slept with the window wide open", "hi": "वह खिड़की पूरी खोलकर सोता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What woke Mahendra up from his sleep one full-moon night?",
+        "hi": "एक पूर्णिमा की रात महेंद्र की नींद किस आवाज़ से खुली?"
+      },
+      "options": {
+        "a": {"en": "Dogs barking loudly", "hi": "कुत्तों के जोर-जोर से भौंकने से"},
+        "b": {"en": "A low moan close to his window", "hi": "उसकी खिड़की के पास एक धीमी कराहने की आवाज़ से"},
+        "c": {"en": "Iswaran knocking on the door", "hi": "ईश्वरन के दरवाजा खटखटाने से"},
+        "d": {"en": "Thunder and lightning", "hi": "बिजली और बादल गरजने से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What did Mahendra think the moaning sound was at first?",
+        "hi": "शुरुआत में महेंद्र को वह कराहने की आवाज़ किसकी लगी?"
+      },
+      "options": {
+        "a": {"en": "A crying baby", "hi": "एक रोते हुए बच्चे की"},
+        "b": {"en": "A cat prowling around for mice", "hi": "चूहों की तलाश में घूमती एक बिल्ली की"},
+        "c": {"en": "The wind blowing through trees", "hi": "पेड़ों से गुजरती हवा की"},
+        "d": {"en": "A watchman whistling", "hi": "चौकीदार की सीटी की"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What did Mahendra see when he looked out of his window that night?",
+        "hi": "उस रात जब महेंद्र ने खिड़की से बाहर देखा तो उसे क्या दिखाई दिया?"
+      },
+      "options": {
+        "a": {"en": "A stray cow", "hi": "एक आवारा गाय"},
+        "b": {"en": "A dark cloudy form clutching a bundle", "hi": "एक काला बादल जैसा आकार जो एक पोटली पकड़े हुए था"},
+        "c": {"en": "A police jeep", "hi": "एक पुलिस जीप"},
+        "d": {"en": "Two thieves running away", "hi": "दो चोर भागते हुए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "How did Mahendra react after seeing the dark form outside his window?",
+        "hi": "खिड़की के बाहर उस काले आकार को देखकर महेंद्र की क्या प्रतिक्रिया हुई?"
+      },
+      "options": {
+        "a": {"en": "He ran outside to catch it", "hi": "वह उसे पकड़ने के लिए बाहर भागा"},
+        "b": {"en": "He broke into a cold sweat and fell back on the pillow, panting", "hi": "उसे ठंडा पसीना आ गया और वह हांफते हुए तकिये पर गिर पड़ा"},
+        "c": {"en": "He laughed out loud", "hi": "वह जोर-जोर से हँसने लगा"},
+        "d": {"en": "He took a photograph of it", "hi": "उसने उसकी एक तस्वीर ली"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What did Iswaran say to Mahendra the next morning as he handed him his tea?",
+        "hi": "अगली सुबह महेंद्र को चाय देते समय ईश्वरन ने उससे क्या कहा?"
+      },
+      "options": {
+        "a": {"en": "Good morning, sir, did you sleep well?", "hi": "सुप्रभात सर, क्या आपको अच्छी नींद आई?"},
+        "b": {"en": "Sir, the other day you were angry when I told you about the ghost, but you saw her yourself last night!", "hi": "सर, उस दिन जब मैंने भूत के बारे में बताया तो आप गुस्सा हुए थे, लेकिन कल रात आपने खुद उसे देखा!"},
+        "c": {"en": "Sir, I am leaving this job today", "hi": "सर, मैं आज यह नौकरी छोड़ रहा हूँ"},
+        "d": {"en": "Sir, there is a cat in the kitchen", "hi": "सर, रसोई में एक बिल्ली है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What did Mahendra do the very next morning after hearing Iswaran's remark?",
+        "hi": "ईश्वरन की बात सुनने के बाद अगली ही सुबह महेंद्र ने क्या किया?"
+      },
+      "options": {
+        "a": {"en": "He fired Iswaran", "hi": "उसने ईश्वरन को नौकरी से निकाल दिया"},
+        "b": {"en": "He handed in his papers at the office and resolved to leave the haunted place", "hi": "उसने दफ्तर में अपना इस्तीफा सौंप दिया और उस भुतहा जगह को छोड़ने का निश्चय किया"},
+        "c": {"en": "He called a priest", "hi": "उसने एक पुजारी को बुलाया"},
+        "d": {"en": "He stayed there for another year", "hi": "वह वहाँ एक और साल तक रहा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Why did Iswaran's storytelling make up for the absence of a TV in Mahendra's living quarters?",
+        "hi": "महेंद्र के घर में टीवी न होने की कमी को ईश्वरन की कहानियाँ कैसे पूरा करती थीं?"
+      },
+      "options": {
+        "a": {"en": "He drew pictures on the wall", "hi": "वह दीवार पर चित्र बनाता था"},
+        "b": {"en": "He narrated endless stories and anecdotes full of adventure, horror, and suspense", "hi": "वह रोमांच, डर और सस्पेंस से भरी अनगिनत कहानियाँ और किस्से सुनाता था"},
+        "c": {"en": "He sang songs all night", "hi": "वह पूरी रात गाने गाता था"},
+        "d": {"en": "He played radio news", "hi": "वह रेडियो समाचार सुनाता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What character trait of Mahendra is highlighted by his reaction at the end of the story?",
+        "hi": "कहानी के अंत में महेंद्र की प्रतिक्रिया उसके किस स्वभाव को दर्शाती है?"
+      },
+      "options": {
+        "a": {"en": "Fearlessness", "hi": "निडरता"},
+        "b": {"en": "Despite claiming to be rational, he was deeply affected and frightened by superstition", "hi": "तर्कसंगत होने का दावा करने के बावजूद, वह अंधविश्वास और डर से गहराई से प्रभावित हो गया था"},
+        "c": {"en": "Scientific curiosity", "hi": "वैज्ञानिक जिज्ञासा"},
+        "d": {"en": "Generosity", "hi": "उदारता"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central theme of 'Iswaran the Storyteller'?",
+        "hi": "'ईश्वरन द स्टोरीटेलर' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "Importance of cooking good food", "hi": "अच्छा खाना बनाने का महत्व"},
+        "b": {"en": "The power of storytelling and how imagination can overcome logic", "hi": "कहानी सुनाने की शक्ति और कैसे कल्पना तर्क पर हावी हो सकती है"},
+        "c": {"en": "How to train elephants", "hi": "हाथियों को कैसे प्रशिक्षित करें"},
+        "d": {"en": "Life at construction sites", "hi": "निर्माण स्थलों पर जीवन"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
