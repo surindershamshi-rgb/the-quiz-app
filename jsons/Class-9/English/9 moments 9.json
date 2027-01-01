@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 9,
+    "chapter_title": "The Beggar",
+    "chapter_title_hindi": "द बेगर (भिखारी)",
+    "subject": "English (Moments) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Moments_Ch9_TheBeggar_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:37:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the plot, characters, transformation, and themes of The Beggar by Anton Chekhov."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of the story 'The Beggar'?",
+        "hi": "'द बेगर' कहानी के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Anton Chekhov", "hi": "एंटन चेखव"},
+        "b": {"en": "O. Henry", "hi": "ओ. हेनरी"},
+        "c": {"en": "Oscar Wilde", "hi": "ऑस्कर वाइल्ड"},
+        "d": {"en": "Zan Gaudioso", "hi": "ज़ैन गौडियोसो"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What is the name of the beggar in the story?",
+        "hi": "कहानी में भिखारी का नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Sergei", "hi": "सर्गेई"},
+        "b": {"en": "Lushkoff", "hi": "लुश्कोफ"},
+        "c": {"en": "Olga", "hi": "ओल्गा"},
+        "d": {"en": "Ivan", "hi": "इवान"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What is Sergei's profession?",
+        "hi": "सर्गेई का पेशा क्या है?"
+      },
+      "options": {
+        "a": {"en": "A doctor", "hi": "एक डॉक्टर"},
+        "b": {"en": "An advocate (lawyer)", "hi": "एक वकील (advocate)"},
+        "c": {"en": "A school teacher", "hi": "एक स्कूल शिक्षक"},
+        "d": {"en": "A notary", "hi": "एक नोटरी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What did Lushkoff falsely claim to be when he first met Sergei on Sadovaya Street?",
+        "hi": "सदोवाया स्ट्रीट पर जब लुश्कोफ पहली बार सर्गेई से मिला, तो उसने खुद को झूठमूठ क्या बताया?"
+      },
+      "options": {
+        "a": {"en": "A former soldier", "hi": "एक पूर्व सैनिक"},
+        "b": {"en": "A former village schoolteacher", "hi": "एक पूर्व ग्राम स्कूल शिक्षक"},
+        "c": {"en": "A doctor", "hi": "एक डॉक्टर"},
+        "d": {"en": "A railway clerk", "hi": "एक रेलवे क्लर्क"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What did Lushkoff claim to have been the day before when Sergei remembered seeing him on Sadovaya Street?",
+        "hi": "सदोवाया स्ट्रीट पर जब सर्गेई ने उसे पहले देखने की बात याद दिलाई, तो लुश्कोफ ने पिछली बार खुद को क्या बताया था?"
+      },
+      "options": {
+        "a": {"en": "A student expelled from college", "hi": "कॉलेज से निकाला गया एक छात्र"},
+        "b": {"en": "A baker", "hi": "एक बेकर"},
+        "c": {"en": "A carpenter", "hi": "एक बढ़ई"},
+        "d": {"en": "A singer", "hi": "एक गायक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "How did Sergei recognize that the beggar was lying?",
+        "hi": "सर्गेई ने कैसे पहचाना कि भिखारी झूठ बोल रहा है?"
+      },
+      "options": {
+        "a": {"en": "By his voice", "hi": "उसकी आवाज़ से"},
+        "b": {"en": "By his overshoes—one was high and the other was low", "hi": "उसके ओवरशूज़ (जूतों) से—एक ऊँचा था और दूसरा नीचा"},
+        "c": {"en": "By his hat", "hi": "उसकी टोपी से"},
+        "d": {"en": "By a scar on his hand", "hi": "उसके हाथ पर बने निशान से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What was Lushkoff's real profession before he turned to begging?",
+        "hi": "भीख माँगने से पहले लुश्कोफ का असली पेशा क्या था?"
+      },
+      "options": {
+        "a": {"en": "He sang in a Russian choir", "hi": "वह एक रूसी गाना मंडली (choir) में गाता था"},
+        "b": {"en": "He was a notary", "hi": "वह एक नोटरी था"},
+        "c": {"en": "He was a policeman", "hi": "वह एक पुलिसकर्मी था"},
+        "d": {"en": "He was a farmer", "hi": "वह एक किसान था"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Why was Lushkoff sent away from the Russian choir?",
+        "hi": "लुश्कोफ को रूसी गाना मंडली (choir) से क्यों निकाल दिया गया था?"
+      },
+      "options": {
+        "a": {"en": "He could not sing well", "hi": "वह अच्छा नहीं गा सकता था"},
+        "b": {"en": "Because of his drunkenness (alcohol addiction)", "hi": "उसकी शराब की लत (नशे) के कारण"},
+        "c": {"en": "He fought with the leader", "hi": "उसने नेता से झगड़ा किया था"},
+        "d": {"en": "He was always late", "hi": "वह हमेशा देर से आता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What work did Sergei offer Lushkoff to help him stop begging?",
+        "hi": "भीख माँगना छुड़वाने के लिए सर्गेई ने लुश्कोफ को क्या काम दिया?"
+      },
+      "options": {
+        "a": {"en": "Cooking food", "hi": "खाना बनाने का"},
+        "b": {"en": "Chopping wood", "hi": "लकड़ी काटने का"},
+        "c": {"en": "Cleaning his office", "hi": "अपना दफ्तर साफ करने का"},
+        "d": {"en": "Washing clothes", "hi": "कपड़े धोने का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Who was Olga in the story?",
+        "hi": "कहानी में ओल्गा कौन थी?"
+      },
+      "options": {
+        "a": {"en": "Sergei's wife", "hi": "सर्गेई की पत्नी"},
+        "b": {"en": "Sergei's cook", "hi": "सर्गेई की रसोइया (cook)"},
+        "c": {"en": "Lushkoff's sister", "hi": "लुश्कोफ की बहन"},
+        "d": {"en": "A neighbour", "hi": "एक पड़ोसी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "How did Lushkoff look when Olga led him to the woodshed?",
+        "hi": "जब ओल्गा लुश्कोफ को लकड़ी के शेड में ले गई, तो वह कैसा दिख रहा था?"
+      },
+      "options": {
+        "a": {"en": "Strong and enthusiastic", "hi": "मजबूत और उत्साहित"},
+        "b": {"en": "Weak, hesitant, and barely able to hold the axe", "hi": "कमजोर, हिचकिचाता हुआ और कुल्हाड़ी मुश्किल से पकड़ पाने वाला"},
+        "c": {"en": "Angry and violent", "hi": "गुस्से में और हिंसक"},
+        "d": {"en": "Very happy", "hi": "बहुत खुश"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "How much money did Sergei give Lushkoff after the wood was chopped?",
+        "hi": "लकड़ियाँ कट जाने के बाद सर्गेई ने लुश्कोफ को कितने पैसे दिए?"
+      },
+      "options": {
+        "a": {"en": "Ten kopecks", "hi": "दस कोपेक"},
+        "b": {"en": "Half a rouble", "hi": "आधा रूबल"},
+        "c": {"en": "Five roubles", "hi": "पाँच रूबल"},
+        "d": {"en": "Thirty-five roubles", "hi": "पैंतीस रूबल"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "When was Lushkoff told he could come back to chop wood again?",
+        "hi": "लुश्कोफ को दोबारा लकड़ी काटने के लिए कब आने को कहा गया?"
+      },
+      "options": {
+        "a": {"en": "Every Sunday", "hi": "हर रविवार को"},
+        "b": {"en": "On the first day of every month", "hi": "हर महीने की पहली तारीख को"},
+        "c": {"en": "Every Friday", "hi": "हर शुक्रवार को"},
+        "d": {"en": "Never again", "hi": "कभी नहीं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What other odd jobs did Lushkoff do for Sergei besides chopping wood?",
+        "hi": "लकड़ी काटने के अलावा लुश्कोफ ने सर्गेई के लिए और कौन से छोटे-मोटे काम किए?"
+      },
+      "options": {
+        "a": {"en": "Driving his car and cooking", "hi": "गाड़ी चलाना और खाना बनाना"},
+        "b": {"en": "Shovelling snow, putting the woodshed in order, and beating dust out of rugs", "hi": "बर्फ हटाना, लकड़ी का शेड ठीक करना और कालीनों की धूल झाड़ना"},
+        "c": {"en": "Painting the walls", "hi": "दीवारें पेंट करना"},
+        "d": {"en": "Buying groceries", "hi": "राशन खरीदना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "How much did Sergei pay Lushkoff every time he came for odd jobs?",
+        "hi": "छोटे-मोटे कामों के लिए आने पर सर्गेई हर बार लुश्कोफ को कितना भुगतान करते थे?"
+      },
+      "options": {
+        "a": {"en": "From twenty to forty kopecks", "hi": "बीस से चालीस कोपेक तक"},
+        "b": {"en": "One rouble", "hi": "एक रूबल"},
+        "c": {"en": "Five roubles", "hi": "पाँच रूबल"},
+        "d": {"en": "Nothing", "hi": "कुछ नहीं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What did Sergei notice about Lushkoff's behavior when Sergei moved to another house?",
+        "hi": "जब सर्गेई दूसरे घर में शिफ्ट हुए, तो उन्होंने लुश्कोफ के व्यवहार में क्या देखा?"
+      },
+      "options": {
+        "a": {"en": "He stole some furniture", "hi": "उसने कुछ फर्नीचर चुरा लिया"},
+        "b": {"en": "He was sober, gloomy, and silent, pretending to be busy", "hi": "वह नशे से दूर (शांत), उदास और चुप था, केवल व्यस्त दिखने का नाटक कर रहा था"},
+        "c": {"en": "He carried all the heavy boxes alone", "hi": "उसने सभी भारी बक्से अकेले उठाए"},
+        "d": {"en": "He laughed and joked with the carters", "hi": "वह गाड़ीवानों के साथ हँसी-मज़ाक कर रहा था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "How did Sergei help Lushkoff get a cleaner and better job?",
+        "hi": "सर्गेई ने लुश्कोफ को एक साफ-सुथरी और बेहतर नौकरी दिलाने में कैसे मदद की?"
+      },
+      "options": {
+        "a": {"en": "By giving him money to open a shop", "hi": "उसे दुकान खोलने के लिए पैसे देकर"},
+        "b": {"en": "By giving him a letter of recommendation to a friend for copying work", "hi": "नकल (copying) के काम के लिए अपने एक दोस्त को सिफारिशी पत्र लिखकर"},
+        "c": {"en": "By teaching him law", "hi": "उसे कानून पढ़ाकर"},
+        "d": {"en": "By hiring him as his driver", "hi": "उसे अपना ड्राइवर रखकर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "How many years later did Sergei meet Lushkoff again?",
+        "hi": "सर्गेई लुश्कोफ से दोबारा कितने साल बाद मिले?"
+      },
+      "options": {
+        "a": {"en": "One year", "hi": "एक साल"},
+        "b": {"en": "Two years", "hi": "दो साल"},
+        "c": {"en": "Five years", "hi": "पाँच साल"},
+        "d": {"en": "Ten years", "hi": "दस साल"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Where did Sergei meet Lushkoff after two years?",
+        "hi": "दो साल बाद सर्गेई की मुलाकात लुश्कोफ से कहाँ हुई?"
+      },
+      "options": {
+        "a": {"en": "On Sadovaya Street", "hi": "सदोवाया स्ट्रीट पर"},
+        "b": {"en": "At the ticket window of a theatre", "hi": "एक थिएटर की टिकट खिड़की पर"},
+        "c": {"en": "In a restaurant", "hi": "एक रेस्तरां में"},
+        "d": {"en": "At a railway station", "hi": "एक रेलवे स्टेशन पर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What was Lushkoff wearing when Sergei saw him at the theatre?",
+        "hi": "जब सर्गेई ने लुश्कोफ को थिएटर में देखा, तो उसने क्या पहना हुआ था?"
+      },
+      "options": {
+        "a": {"en": "Torn rags", "hi": "फटे हुए चिथड़े"},
+        "b": {"en": "A coat collar of curly fur and a worn sealskin cap", "hi": "घुंघराले फर के कॉलर वाला कोट और सील की खाल की टोपी"},
+        "c": {"en": "A police uniform", "hi": "पुलिस की वर्दी"},
+        "d": {"en": "A red jacket", "hi": "लाल जैकेट"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What seat ticket did Lushkoff buy at the theatre?",
+        "hi": "थिएटर में लुश्कोफ ने किस सीट का टिकट खरीदा था?"
+      },
+      "options": {
+        "a": {"en": "A front-row VIP seat", "hi": "आगे की पंक्ति की वीआईपी सीट"},
+        "b": {"en": "A seat in the gallery", "hi": "गैलरी में एक सीट"},
+        "c": {"en": "A standing ticket", "hi": "खड़े होने का टिकट"},
+        "d": {"en": "He got a free pass", "hi": "उसे मुफ्त पास मिला था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What was Lushkoff's new job two years later?",
+        "hi": "दो साल बाद लुश्कोफ की नई नौकरी क्या थी?"
+      },
+      "options": {
+        "a": {"en": "A woodchopper", "hi": "एक लकड़हारा"},
+        "b": {"en": "A notary", "hi": "एक नोटरी"},
+        "c": {"en": "A choir singer", "hi": "गाना मंडली का गायक"},
+        "d": {"en": "A theatre manager", "hi": "एक थिएटर मैनेजर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "How much monthly salary did Lushkoff earn as a notary?",
+        "hi": "एक नोटरी के रूप में लुश्कोफ को प्रति माह कितना वेतन मिलता था?"
+      },
+      "options": {
+        "a": {"en": "Twenty roubles", "hi": "बीस रूबल"},
+        "b": {"en": "Thirty-five roubles", "hi": "पैंतीस रूबल"},
+        "c": {"en": "Fifty roubles", "hi": "पचास रूबल"},
+        "d": {"en": "One hundred roubles", "hi": "सौ रूबल"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What shocking truth did Lushkoff confess to Sergei at the theatre?",
+        "hi": "थिएटर में लुश्कोफ ने सर्गेई के सामने कौन सा चौंकाने वाला सच कबूल किया?"
+      },
+      "options": {
+        "a": {"en": "That he had stolen Sergei's money", "hi": "कि उसने सर्गेई के पैसे चुराए थे"},
+        "b": {"en": "That he had not chopped a single stick of wood for Sergei", "hi": "कि उसने सर्गेई के लिए एक भी लकड़ी नहीं काटी थी"},
+        "c": {"en": "That he was still drinking heavily", "hi": "कि वह अभी भी खूब शराब पी रहा था"},
+        "d": {"en": "That he wanted to go back to begging", "hi": "कि वह वापस भीख माँगना चाहता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Who had actually chopped all the wood for Lushkoff?",
+        "hi": "वास्तव में लुश्कोफ के लिए सारी लकड़ियाँ किसने काटी थीं?"
+      },
+      "options": {
+        "a": {"en": "Sergei himself", "hi": "सर्गेई ने खुद"},
+        "b": {"en": "Olga, the cook", "hi": "ओल्गा, रसोइया ने"},
+        "c": {"en": "A hired carpenter", "hi": "एक किराए के बढ़ई ने"},
+        "d": {"en": "The neighbours", "hi": "पड़ोसियों ने"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "How did Olga treat Lushkoff at first when he sat in the woodshed?",
+        "hi": "जब लुश्कोफ लकड़ी के शेड में बैठा रहता था, तो ओल्गा पहले उसके साथ कैसा व्यवहार करती थी?"
+      },
+      "options": {
+        "a": {"en": "She ignored him completely", "hi": "वह उसे पूरी तरह नज़रअंदाज़ करती थी"},
+        "b": {"en": "She scolded him, called him a drunkard, and then wept for him while chopping wood", "hi": "वह उसे डाँटती थी, शराबी कहती थी, और फिर लकड़ी काटते समय उसके लिए रोती थी"},
+        "c": {"en": "She threw him out of the yard", "hi": "वह उसे आंगन से बाहर फेंक देती थी"},
+        "d": {"en": "She locked him inside the shed", "hi": "वह उसे शेड में बंद कर देती थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What truly changed Lushkoff's heart and made him stop drinking?",
+        "hi": "किस चीज़ ने सच में लुश्कोफ का दिल बदला और उसकी शराब छुड़वाई?"
+      },
+      "options": {
+        "a": {"en": "Sergei's threat to call the police", "hi": "पुलिस को बुलाने की सर्गेई की धमकी"},
+        "b": {"en": "Olga's compassion, noble deeds, and genuine tears for him", "hi": "ओल्गा की करुणा, नेक कार्य और उसके लिए बहाए गए सच्चे आँसू"},
+        "c": {"en": "The theatre performance", "hi": "थिएटर का प्रदर्शन"},
+        "d": {"en": "The high salary of a notary", "hi": "नोटरी का ऊँचा वेतन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "What did Sergei call Lushkoff when he was proud of having reformed him?",
+        "hi": "जब सर्गेई को लुश्कोफ को सुधारने पर गर्व हुआ, तो उसने उसे क्या कहकर बुलाया?"
+      },
+      "options": {
+        "a": {"en": "My servant", "hi": "मेरा नौकर"},
+        "b": {"en": "My godson", "hi": "मेरा धर्मपुत्र (godson)"},
+        "c": {"en": "My brother", "hi": "मेरा भाई"},
+        "d": {"en": "My client", "hi": "मेरा मुवक्किल"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Why did Lushkoff thank both Sergei and Olga?",
+        "hi": "लुश्कोफ ने सर्गेई और ओल्गा दोनों को धन्यवाद क्यों दिया?"
+      },
+      "options": {
+        "a": {"en": "Sergei gave him a job opportunity, and Olga's kindness transformed his soul", "hi": "सर्गेई ने उसे काम का अवसर दिया और ओल्गा की दयालुता ने उसकी आत्मा को बदल दिया"},
+        "b": {"en": "They both gave him free food forever", "hi": "दोनों ने उसे हमेशा के लिए मुफ्त खाना दिया"},
+        "c": {"en": "They bought him a theatre ticket", "hi": "उन्होंने उसे थिएटर का टिकट खरीदकर दिया"},
+        "d": {"en": "They gave him a warm coat", "hi": "उन्होंने उसे एक गर्म कोट दिया"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central theme of 'The Beggar'?",
+        "hi": "'द बेगर' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "How to earn money by chopping wood", "hi": "लकड़ी काटकर पैसे कैसे कमाएँ"},
+        "b": {"en": "The power of kindness, empathy, and sincere compassion to reform a person", "hi": "किसी व्यक्ति को सुधारने में दयालुता, सहानुभूति और सच्ची करुणा की शक्ति"},
+        "c": {"en": "The dangers of going to the theatre", "hi": "थिएटर जाने के खतरे"},
+        "d": {"en": "Why advocates are always rich", "hi": "वकील हमेशा अमीर क्यों होते हैं"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
