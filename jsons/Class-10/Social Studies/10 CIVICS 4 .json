@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "chapter_title": "Sharing Responsibility",
+    "chapter_title_hindi": "जिम्मेदारी बाँटना (सरकार और समुदाय की भूमिका)",
+    "subject": "Disaster Management - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_DisasterManagement_Ch4_Sharing_Responsibility_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:41:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering the role of Central/State/District administration, Panchayati Raj Institutions (PRIs), Urban Local Bodies (ULBs), NGOs, NCC/NSS/NYKS, community, and schools in disaster management."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Why is disaster management considered a 'shared responsibility' rather than only the government's job?",
+        "hi": "आपदा प्रबंधन को केवल सरकार का कार्य मानने के बजाय 'साझा जिम्मेदारी' क्यों माना जाता है?"
+      },
+      "options": {
+        "a": {"en": "Because the scale of disasters requires coordinated action from government, local bodies, NGOs, communities, and citizens", "hi": "क्योंकि आपदाओं के व्यापक स्तर के कारण सरकार, स्थानीय निकायों, गैर-सरकारी संगठनों, समुदायों और नागरिकों के समन्वित प्रयास की आवश्यकता होती है"},
+        "b": {"en": "Because the government has no emergency departments", "hi": "क्योंकि सरकार के पास कोई आपातकालीन विभाग नहीं है"},
+        "c": {"en": "Because only private companies can handle floods", "hi": "क्योंकि केवल निजी कंपनियाँ ही बाढ़ से निपट सकती हैं"},
+        "d": {"en": "Because disasters never affect local neighbourhoods", "hi": "क्योंकि आपदाएँ कभी स्थानीय मोहल्लों को प्रभावित नहीं करतीं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Who are always the 'first responders' immediately when a disaster strikes a village or town?",
+        "hi": "किसी गाँव या शहर में आपदा आने के तुरंत बाद हमेशा 'प्रथम प्रतिक्रियाकर्ता' (First Responders) कौन होते हैं?"
+      },
+      "options": {
+        "a": {"en": "The local community and neighbours", "hi": "स्थानीय समुदाय और पड़ोसी"},
+        "b": {"en": "International relief agencies", "hi": "अंतर्राष्ट्रीय राहत एजेंसियाँ"},
+        "c": {"en": "Foreign embassies", "hi": "विदेशी दूतावास"},
+        "d": {"en": "Central ministry officials from Delhi", "hi": "दिल्ली से आए केंद्रीय मंत्रालय के अधिकारी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Under the Disaster Management Act, 2005, which ministry is the nodal ministry for disaster management at the central level in India (except drought)?",
+        "hi": "आपदा प्रबंधन अधिनियम, 2005 के तहत भारत में केंद्र स्तर पर आपदा प्रबंधन (सूखे को छोड़कर) के लिए नोडल मंत्रालय कौन सा है?"
+      },
+      "options": {
+        "a": {"en": "Ministry of Home Affairs (MHA)", "hi": "गृह मंत्रालय (MHA)"},
+        "b": {"en": "Ministry of Textiles", "hi": "वस्त्र मंत्रालय"},
+        "c": {"en": "Ministry of Culture", "hi": "संस्कृति मंत्रालय"},
+        "d": {"en": "Ministry of Tourism", "hi": "पर्यटन मंत्रालय"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which central ministry generally coordinates drought management in India?",
+        "hi": "भारत में सामान्यतः सूखा प्रबंधन का समन्वय कौन सा केंद्रीय मंत्रालय करता है?"
+      },
+      "options": {
+        "a": {"en": "Ministry of Agriculture and Farmers Welfare", "hi": "कृषि एवं किसान कल्याण मंत्रालय"},
+        "b": {"en": "Ministry of Civil Aviation", "hi": "नागरिक उड्डयन मंत्रालय"},
+        "c": {"en": "Ministry of Railways", "hi": "रेल मंत्रालय"},
+        "d": {"en": "Ministry of Steel", "hi": "इस्पात मंत्रालय"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What is the primary role of the Central Government in disaster management?",
+        "hi": "आपदा प्रबंधन में केंद्र सरकार की प्राथमिक भूमिका क्या होती है?"
+      },
+      "options": {
+        "a": {"en": "Policy formulation, early warning systems, financial/technical support, and deploying central forces like NDRF", "hi": "नीति निर्माण, प्रारंभिक चेतावनी प्रणाली, वित्तीय/तकनीकी सहायता और NDRF जैसे केंद्रीय बलों की तैनाती"},
+        "b": {"en": "Cleaning every individual household's roof", "hi": "प्रत्येक घर की छत की सफाई करना"},
+        "c": {"en": "Collecting village panchayat attendance only", "hi": "केवल ग्राम पंचायत की उपस्थिति दर्ज करना"},
+        "d": {"en": "Running private grocery stores", "hi": "निजी किराना दुकानें चलाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "At the state level, which body is responsible for laying down disaster management policies and plans?",
+        "hi": "राज्य स्तर पर आपदा प्रबंधन नीतियाँ और योजनाएँ बनाने के लिए कौन सा निकाय जिम्मेदार होता है?"
+      },
+      "options": {
+        "a": {"en": "State Disaster Management Authority (SDMA)", "hi": "राज्य आपदा प्रबंधन प्राधिकरण (SDMA)"},
+        "b": {"en": "Village Youth Club", "hi": "ग्राम युवा क्लब"},
+        "c": {"en": "District Transport Office", "hi": "जिला परिवहन कार्यालय"},
+        "d": {"en": "School Parent-Teacher Association", "hi": "विद्यालय अभिभावक-शिक्षक संघ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Which administrative unit acts as the focal point for executing disaster response and relief operations on the ground?",
+        "hi": "जमीनी स्तर पर आपदा प्रतिक्रिया और राहत कार्यों को लागू करने का केंद्र बिंदु कौन सी प्रशासनिक इकाई होती है?"
+      },
+      "options": {
+        "a": {"en": "The District Administration (headed by the DC / District Magistrate)", "hi": "जिला प्रशासन (उपायुक्त / जिला मजिस्ट्रेट के नेतृत्व में)"},
+        "b": {"en": "The Parliament library", "hi": "संसद का पुस्तकालय"},
+        "c": {"en": "Foreign trade offices", "hi": "विदेशी व्यापार कार्यालय"},
+        "d": {"en": "Stock exchange boards", "hi": "शेयर बाजार बोर्ड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What is the role of the District Disaster Management Authority (DDMA) during normal (non-disaster) times?",
+        "hi": "सामान्य (गैर-आपदा) समय में जिला आपदा प्रबंधन प्राधिकरण (DDMA) की क्या भूमिका होती है?"
+      },
+      "options": {
+        "a": {"en": "Preparing district disaster management plans, conducting mock drills, and ensuring preparedness", "hi": "जिला आपदा प्रबंधन योजना तैयार करना, मॉक ड्रिल कराना और तैयारी सुनिश्चित करना"},
+        "b": {"en": "Closing down all hospitals", "hi": "सभी अस्पतालों को बंद रखना"},
+        "c": {"en": "Stopping all weather forecasts", "hi": "सभी मौसम पूर्वानुमान रोक देना"},
+        "d": {"en": "Selling emergency equipment", "hi": "आपातकालीन उपकरण बेचना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which grassroots rural institution plays a key role in local-level disaster preparedness and relief in Indian villages?",
+        "hi": "भारतीय गाँवों में स्थानीय स्तर की आपदा तैयारी और राहत में कौन सी जमीनी ग्रामीण संस्था महत्वपूर्ण भूमिका निभाती है?"
+      },
+      "options": {
+        "a": {"en": "Panchayati Raj Institutions (PRIs / Gram Panchayats)", "hi": "पंचायती राज संस्थाएँ (PRIs / ग्राम पंचायतें)"},
+        "b": {"en": "International Monetary Fund (IMF)", "hi": "अंतर्राष्ट्रीय मुद्रा कोष (IMF)"},
+        "c": {"en": "World Trade Organization (WTO)", "hi": "विश्व व्यापार संगठन (WTO)"},
+        "d": {"en": "Central Bureau of Investigation (CBI)", "hi": "केंद्रीय जाँच ब्यूरो (CBI)"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Which local bodies handle urban disaster preparedness, drainage maintenance, and enforcement of building bye-laws in cities and towns?",
+        "hi": "शहरों और कस्बों में शहरी आपदा तैयारी, जल निकासी के रखरखाव और भवन उपनियमों को लागू करने का कार्य कौन से स्थानीय निकाय करते हैं?"
+      },
+      "options": {
+        "a": {"en": "Urban Local Bodies (ULBs / Municipalities and Municipal Corporations)", "hi": "शहरी स्थानीय निकाय (ULBs / नगरपालिकाएँ और नगर निगम)"},
+        "b": {"en": "Village Gram Sabhas", "hi": "ग्राम सभाएँ"},
+        "c": {"en": "Forest Rangers only", "hi": "केवल वन रेंजर"},
+        "d": {"en": "Railway Ticket Counters", "hi": "रेलवे टिकट काउंटर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What does 'NGO' stand for in the context of disaster management?",
+        "hi": "आपदा प्रबंधन के संदर्भ में 'NGO' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Non-Governmental Organisation", "hi": "गैर-सरकारी संगठन (Non-Governmental Organisation)"},
+        "b": {"en": "National Geological Office", "hi": "राष्ट्रीय भूवैज्ञानिक कार्यालय"},
+        "c": {"en": "New Government Ordinance", "hi": "नया सरकारी अध्यादेश"},
+        "d": {"en": "Nuclear Gas Operation", "hi": "परमाणु गैस संचालन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "How do NGOs typically support disaster-affected communities?",
+        "hi": "गैर-सरकारी संगठन (NGOs) सामान्यतः आपदा प्रभावित समुदायों की सहायता कैसे करते हैं?"
+      },
+      "options": {
+        "a": {"en": "Providing immediate relief, medical aid, temporary shelter, awareness training, and long-term rehabilitation", "hi": "तत्काल राहत, चिकित्सा सहायता, अस्थायी आश्रय, जागरूकता प्रशिक्षण और दीर्घकालिक पुनर्वास प्रदान करके"},
+        "b": {"en": "Passing laws in Parliament", "hi": "संसद में कानून पारित करके"},
+        "c": {"en": "Issuing currency notes", "hi": "करेंसी नोट जारी करके"},
+        "d": {"en": "Collecting state income taxes", "hi": "राज्य आयकर एकत्र करके"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which national youth organisations actively assist in disaster preparedness, awareness, and relief work in India?",
+        "hi": "भारत में कौन से राष्ट्रीय युवा संगठन आपदा तैयारी, जागरूकता और राहत कार्यों में सक्रिय सहायता करते हैं?"
+      },
+      "options": {
+        "a": {"en": "NCC, NSS, and Nehru Yuva Kendra Sangathan (NYKS)", "hi": "NCC, NSS और नेहरू युवा केंद्र संगठन (NYKS)"},
+        "b": {"en": "Only private cricket clubs", "hi": "केवल निजी क्रिकेट क्लब"},
+        "c": {"en": "Only stock market brokers", "hi": "केवल शेयर बाजार ब्रोकर"},
+        "d": {"en": "Only foreign tour operators", "hi": "केवल विदेशी टूर ऑपरेटर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What is the full form of 'NSS'?",
+        "hi": "'NSS' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "National Service Scheme", "hi": "राष्ट्रीय सेवा योजना (National Service Scheme)"},
+        "b": {"en": "National Security Service", "hi": "राष्ट्रीय सुरक्षा सेवा"},
+        "c": {"en": "New School System", "hi": "नई स्कूल प्रणाली"},
+        "d": {"en": "Natural Storm Survey", "hi": "प्राकृतिक तूफान सर्वेक्षण"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What is the full form of 'NCC'?",
+        "hi": "'NCC' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "National Cadet Corps", "hi": "राष्ट्रीय कैडेट कोर (National Cadet Corps)"},
+        "b": {"en": "National Climate Council", "hi": "राष्ट्रीय जलवायु परिषद"},
+        "c": {"en": "Natural Calamity Commission", "hi": "प्राकृतिक आपदा आयोग"},
+        "d": {"en": "New Construction Code", "hi": "नया निर्माण कोड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What is the main role of 'Civil Defence' volunteers in disaster management?",
+        "hi": "आपदा प्रबंधन में 'नागरिक सुरक्षा' (Civil Defence) स्वयंसेवकों की मुख्य भूमिका क्या होती है?"
+      },
+      "options": {
+        "a": {"en": "Helping save lives, minimise property damage, maintain morale, and assist local administration during emergencies", "hi": "जीवन बचाने, संपत्ति के नुकसान को कम करने, मनोबल बनाए रखने और आपातकाल में स्थानीय प्रशासन की सहायता करने में मदद करना"},
+        "b": {"en": "Conducting general elections", "hi": "आम चुनाव कराना"},
+        "c": {"en": "Managing national railways", "hi": "राष्ट्रीय रेलवे का प्रबंधन करना"},
+        "d": {"en": "Issuing driving licences", "hi": "ड्राइविंग लाइसेंस जारी करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What is the full form of 'CBDM' in community-led disaster risk reduction?",
+        "hi": "समुदाय-आधारित आपदा जोखिम न्यूनीकरण में 'CBDM' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Community-Based Disaster Management", "hi": "समुदाय-आधारित आपदा प्रबंधन (Community-Based Disaster Management)"},
+        "b": {"en": "Central Building Design Manual", "hi": "केंद्रीय भवन डिजाइन मैनुअल"},
+        "c": {"en": "Coastal Bridge Development Mission", "hi": "तटीय पुल विकास मिशन"},
+        "d": {"en": "City Bus Department Management", "hi": "सिटी बस विभाग प्रबंधन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which essential document should every school prepare under its disaster safety programme?",
+        "hi": "अपने आपदा सुरक्षा कार्यक्रम के तहत प्रत्येक स्कूल को कौन सा आवश्यक दस्तावेज तैयार करना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "School Disaster Management Plan (SDMP) with evacuation maps and task forces", "hi": "निकासी मानचित्रों और कार्यदलों सहित स्कूल आपदा प्रबंधन योजना (SDMP)"},
+        "b": {"en": "Only a holiday calendar", "hi": "केवल अवकाश कैलेंडर"},
+        "c": {"en": "A list of cinema halls", "hi": "सिनेमाघरों की सूची"},
+        "d": {"en": "A restaurant menu", "hi": "रेस्तरां मेनू"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which student and staff task forces are typically formed inside a School Disaster Management Committee?",
+        "hi": "स्कूल आपदा प्रबंधन समिति के अंतर्गत सामान्यतः कौन से कार्यदल (task forces) बनाए जाते हैं?"
+      },
+      "options": {
+        "a": {"en": "Early warning, evacuation, search & rescue, and first-aid teams", "hi": "प्रारंभिक चेतावनी, निकासी, खोज एवं बचाव तथा प्राथमिक उपचार दल"},
+        "b": {"en": "Tax collection and customs teams", "hi": "कर संग्रह और सीमा शुल्क दल"},
+        "c": {"en": "Foreign policy and defence teams", "hi": "विदेश नीति और रक्षा दल"},
+        "d": {"en": "Banking audit teams", "hi": "बैंकिंग ऑडिट दल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What is the role of the Armed Forces (Army, Navy, Air Force) during major disasters in India?",
+        "hi": "भारत में बड़ी आपदाओं के दौरान सशस्त्र बलों (थलसेना, नौसेना, वायुसेना) की क्या भूमिका होती है?"
+      },
+      "options": {
+        "a": {"en": "Called in to assist civil authorities in large-scale rescue, airlifting relief supplies, and restoring critical communication/bridges", "hi": "बड़े पैमाने पर बचाव, राहत सामग्री एयरलिफ्ट करने और महत्वपूर्ण संचार/पुलों की बहाली में नागरिक प्रशासन की सहायता के लिए बुलाया जाता है"},
+        "b": {"en": "Managing village schools permanently", "hi": "गाँवों के स्कूलों का स्थायी प्रबंधन करना"},
+        "c": {"en": "Collecting municipal water bills", "hi": "नगरपालिका के पानी के बिल वसूलना"},
+        "d": {"en": "Running retail markets", "hi": "खुदरा बाजार चलाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What is the role of the media (radio, TV, newspapers, internet) during a disaster?",
+        "hi": "आपदा के दौरान मीडिया (रेडियो, टीवी, अखबार, इंटरनेट) की क्या भूमिका होती है?"
+      },
+      "options": {
+        "a": {"en": "Broadcasting accurate early warnings, safety instructions, and verified relief information while avoiding rumours", "hi": "अफवाहों से बचते हुए सटीक प्रारंभिक चेतावनी, सुरक्षा निर्देश और सत्यापित राहत जानकारी प्रसारित करना"},
+        "b": {"en": "Spreading panic and unverified rumours", "hi": "घबराहट और असत्यापित अफवाहें फैलाना"},
+        "c": {"en": "Hiding all weather alerts", "hi": "सभी मौसम अलर्ट छिपाना"},
+        "d": {"en": "Blocking emergency helplines", "hi": "आपातकालीन हेल्पलाइन अवरुद्ध करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "How can corporate organisations and private companies contribute to disaster management?",
+        "hi": "कॉर्पोरेट संगठन और निजी कंपनियाँ आपदा प्रबंधन में कैसे योगदान दे सकती हैं?"
+      },
+      "options": {
+        "a": {"en": "Through Corporate Social Responsibility (CSR) funding, supplying relief materials, logistics, and supporting reconstruction", "hi": "कॉर्पोरेट सामाजिक उत्तरदायित्व (CSR) फंडिंग, राहत सामग्री, लॉजिस्टिक्स और पुनर्निर्माण में सहयोग देकर"},
+        "b": {"en": "By ignoring safety codes in factories", "hi": "कारखानों में सुरक्षा कोड की अनदेखी करके"},
+        "c": {"en": "By hoarding essential medicines during crises", "hi": "संकट के समय आवश्यक दवाओं की जमाखोरी करके"},
+        "d": {"en": "By refusing to follow evacuation orders", "hi": "निकासी आदेश मानने से इनकार करके"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which national organisation trains disaster management officials and builds research/capacity across India?",
+        "hi": "कौन सा राष्ट्रीय संगठन भारत भर में आपदा प्रबंधन अधिकारियों को प्रशिक्षित करता है और अनुसंधान/क्षमता निर्माण करता है?"
+      },
+      "options": {
+        "a": {"en": "NIDM (National Institute of Disaster Management)", "hi": "NIDM (राष्ट्रीय आपदा प्रबंधन संस्थान)"},
+        "b": {"en": "Reserve Bank of India (RBI)", "hi": "भारतीय रिजर्व बैंक (RBI)"},
+        "c": {"en": "Food Corporation of India (FCI)", "hi": "भारतीय खाद्य निगम (FCI)"},
+        "d": {"en": "Board of Control for Cricket in India (BCCI)", "hi": "भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI)"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Why is 'coordination' among different agencies (government, NGOs, military, community) critical during relief operations?",
+        "hi": "राहत कार्यों के दौरान विभिन्न एजेंसियों (सरकार, NGO, सेना, समुदाय) के बीच 'समन्वय' (Coordination) क्यों महत्वपूर्ण है?"
+      },
+      "options": {
+        "a": {"en": "To avoid duplication of effort, ensure fair distribution of aid, and reach the most vulnerable quickly", "hi": "प्रयासों के दोहराव से बचने, राहत के न्यायसंगत वितरण और सबसे कमजोर लोगों तक तेजी से पहुँचने के लिए"},
+        "b": {"en": "To delay aid delivery intentionally", "hi": "जानबूझकर राहत वितरण में देरी करने के लिए"},
+        "c": {"en": "To keep relief supplies locked in one town", "hi": "राहत सामग्री को एक ही शहर में बंद रखने के लिए"},
+        "d": {"en": "To stop volunteers from helping", "hi": "स्वयंसेवकों को मदद करने से रोकने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What is the role of the 'Indian Red Cross Society' during disasters?",
+        "hi": "आपदाओं के दौरान 'इंडियन रेड क्रॉस सोसाइटी' की क्या भूमिका होती है?"
+      },
+      "options": {
+        "a": {"en": "Providing first aid, blood donation, emergency medical care, and humanitarian relief supplies", "hi": "प्राथमिक उपचार, रक्तदान, आपातकालीन चिकित्सा देखभाल और मानवीय राहत सामग्री प्रदान करना"},
+        "b": {"en": "Issuing passports", "hi": "पासपोर्ट जारी करना"},
+        "c": {"en": "Collecting toll taxes on highways", "hi": "राजमार्गों पर टोल टैक्स वसूलना"},
+        "d": {"en": "Managing airports", "hi": "हवाई अड्डों का प्रबंधन करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What should responsible citizens do during an emergency to support rescue teams?",
+        "hi": "बचाव दलों की सहायता के लिए एक जिम्मेदार नागरिक को आपातकाल के दौरान क्या करना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Keep roads clear for ambulances/fire engines, follow official advisories, and help neighbours without panicking", "hi": "एम्बुलेंस/फायर ब्रिगेड के लिए सड़कें खाली रखना, आधिकारिक निर्देश मानना और बिना घबराए पड़ोसियों की मदद करना"},
+        "b": {"en": "Block highways to film videos on phones", "hi": "फोन पर वीडियो बनाने के लिए राजमार्ग अवरुद्ध करना"},
+        "c": {"en": "Forward unverified panic messages", "hi": "असत्यापित घबराहट फैलाने वाले संदेश आगे भेजना"},
+        "d": {"en": "Ignore evacuation warnings", "hi": "निकासी चेतावनियों को अनदेखा करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Why should a Village Disaster Management Plan (VDMP) include a 'resource inventory'?",
+        "hi": "ग्राम आपदा प्रबंधन योजना (VDMP) में 'संसाधन सूची' (Resource Inventory) क्यों शामिल होनी चाहिए?"
+      },
+      "options": {
+        "a": {"en": "To know in advance where boats, ladders, doctors, shelters, and volunteers are available locally", "hi": "पहले से यह जानने के लिए कि स्थानीय स्तर पर नावें, सीढ़ियाँ, डॉक्टर, आश्रय और स्वयंसेवक कहाँ उपलब्ध हैं"},
+        "b": {"en": "To calculate election results", "hi": "चुनाव परिणामों की गणना करने के लिए"},
+        "c": {"en": "To record wedding guest lists", "hi": "शादी के मेहमानों की सूची रखने के लिए"},
+        "d": {"en": "To list cinema release dates", "hi": "फिल्म रिलीज की तारीखें लिखने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "What is the role of 'Scouts and Guides' in school-level disaster preparedness?",
+        "hi": "स्कूल स्तर की आपदा तैयारी में 'स्काउट्स एंड गाइड्स' की क्या भूमिका होती है?"
+      },
+      "options": {
+        "a": {"en": "Assisting in first aid, knot-tying, discipline during evacuations, and community awareness", "hi": "प्राथमिक उपचार, गाँठ बाँधने, निकासी के दौरान अनुशासन और सामुदायिक जागरूकता में सहायता करना"},
+        "b": {"en": "Auditing bank loans", "hi": "बैंक ऋण का ऑडिट करना"},
+        "c": {"en": "Building commercial dams", "hi": "व्यावसायिक बाँध बनाना"},
+        "d": {"en": "Running state courts", "hi": "राज्य न्यायालय चलाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which weather/geological agency in India issues cyclone and heavy rainfall warnings?",
+        "hi": "भारत में चक्रवात और भारी वर्षा की चेतावनियाँ कौन सी एजेंसी जारी करती है?"
+      },
+      "options": {
+        "a": {"en": "India Meteorological Department (IMD)", "hi": "भारतीय मौसम विज्ञान विभाग (IMD)"},
+        "b": {"en": "Reserve Bank of India (RBI)", "hi": "भारतीय रिजर्व बैंक (RBI)"},
+        "c": {"en": "Election Commission of India", "hi": "भारत निर्वाचन आयोग"},
+        "d": {"en": "Central Board of Secondary Education (CBSE)", "hi": "केंद्रीय माध्यमिक शिक्षा बोर्ड (CBSE)"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the ultimate goal of sharing responsibility across all stakeholders in disaster management?",
+        "hi": "आपदा प्रबंधन में सभी हितधारकों के बीच जिम्मेदारी साझा करने का अंतिम लक्ष्य क्या है?"
+      },
+      "options": {
+        "a": {"en": "Building a safer, more resilient society with minimal loss of life and property", "hi": "जान-माल की न्यूनतम हानि के साथ एक सुरक्षित और अधिक लचीला (सक्षम) समाज बनाना"},
+        "b": {"en": "Shifting all blame after a disaster occurs", "hi": "आपदा आने के बाद सारा दोष दूसरों पर मढ़ना"},
+        "c": {"en": "Increasing dependency on foreign aid alone", "hi": "केवल विदेशी सहायता पर निर्भरता बढ़ाना"},
+        "d": {"en": "Avoiding community participation", "hi": "सामुदायिक भागीदारी से बचना"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
