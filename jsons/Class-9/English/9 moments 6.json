@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 6,
+    "chapter_title": "Weathering the Storm in Ersama",
+    "chapter_title_hindi": "वेदरिंग द स्टॉर्म इन एरसामा (एरसामा में तूफान का सामना)",
+    "subject": "English (Moments) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Moments_Ch6_WeatheringTheStormInErsama_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:35:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the 1999 Odisha super cyclone, Prashant's survival, leadership, relief work, and themes in Weathering the Storm in Ersama by Harsh Mander."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of 'Weathering the Storm in Ersama'?",
+        "hi": "'वेदरिंग द स्टॉर्म इन एरसामा' के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Harsh Mander", "hi": "हर्ष मंदर"},
+        "b": {"en": "Oscar Wilde", "hi": "ऑस्कर वाइल्ड"},
+        "c": {"en": "R.K. Laxman", "hi": "आर.के. लक्ष्मण"},
+        "d": {"en": "O. Henry", "hi": "ओ. हेनरी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "In which Indian state is Ersama located?",
+        "hi": "एरसामा भारत के किस राज्य में स्थित है?"
+      },
+      "options": {
+        "a": {"en": "West Bengal", "hi": "पश्चिम बंगाल"},
+        "b": {"en": "Odisha", "hi": "ओडिशा"},
+        "c": {"en": "Andhra Pradesh", "hi": "आंध्र प्रदेश"},
+        "d": {"en": "Tamil Nadu", "hi": "तमिलनाडु"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "On what exact date did the super cyclone hit coastal Odisha?",
+        "hi": "तटीय ओडिशा में महाचक्रवात (सुपर साइक्लोन) किस तारीख को आया था?"
+      },
+      "options": {
+        "a": {"en": "27 October 1999", "hi": "27 अक्टूबर 1999"},
+        "b": {"en": "15 August 1999", "hi": "15 अगस्त 1999"},
+        "c": {"en": "26 December 2004", "hi": "26 दिसंबर 2004"},
+        "d": {"en": "10 November 1998", "hi": "10 नवंबर 1998"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "How old was Prashant when the super cyclone struck?",
+        "hi": "जब महाचक्रवात आया था, तो प्रशांत की उम्र कितनी थी?"
+      },
+      "options": {
+        "a": {"en": "16 years", "hi": "16 वर्ष"},
+        "b": {"en": "19 years", "hi": "19 वर्ष"},
+        "c": {"en": "22 years", "hi": "22 वर्ष"},
+        "d": {"en": "25 years", "hi": "25 वर्ष"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Why had Prashant gone to Ersama?",
+        "hi": "प्रशांत एरसामा क्यों गया था?"
+      },
+      "options": {
+        "a": {"en": "For a job interview", "hi": "नौकरी के इंटरव्यू के लिए"},
+        "b": {"en": "To spend the day with a friend", "hi": "एक दोस्त के साथ दिन बिताने के लिए"},
+        "c": {"en": "To visit his grandparents", "hi": "अपने दादा-दादी से मिलने के लिए"},
+        "d": {"en": "To attend a wedding", "hi": "एक शादी में शामिल होने के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "How far was Ersama from Prashant's home village?",
+        "hi": "एरसामा प्रशांत के गाँव से कितनी दूर था?"
+      },
+      "options": {
+        "a": {"en": "10 kilometres", "hi": "10 किलोमीटर"},
+        "b": {"en": "18 kilometres", "hi": "18 किलोमीटर"},
+        "c": {"en": "25 kilometres", "hi": "25 किलोमीटर"},
+        "d": {"en": "5 kilometres", "hi": "5 किलोमीटर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What was the speed of the wind during the super cyclone?",
+        "hi": "महाचक्रवात के दौरान हवा की गति कितनी थी?"
+      },
+      "options": {
+        "a": {"en": "150 km per hour", "hi": "150 किमी प्रति घंटा"},
+        "b": {"en": "350 km per hour", "hi": "350 किमी प्रति घंटा"},
+        "c": {"en": "200 km per hour", "hi": "200 किमी प्रति घंटा"},
+        "d": {"en": "500 km per hour", "hi": "500 किमी प्रति घंटा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Where did Prashant and his friend's family take refuge during the cyclone?",
+        "hi": "चक्रवात के दौरान प्रशांत और उसके दोस्त के परिवार ने कहाँ शरण ली?"
+      },
+      "options": {
+        "a": {"en": "Under a banyan tree", "hi": "एक बरगद के पेड़ के नीचे"},
+        "b": {"en": "On the roof of the brick-and-mortar house", "hi": "पक्के मकान की छत पर"},
+        "c": {"en": "Inside a cave", "hi": "एक गुफा के अंदर"},
+        "d": {"en": "At the railway station", "hi": "रेलवे स्टेशन पर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What fell onto the roof of the house in the middle of the night, keeping them trapped inside?",
+        "hi": "आधी रात को घर की छत पर क्या गिरा था, जो आगे चलकर उनके लिए वरदान भी बना?"
+      },
+      "options": {
+        "a": {"en": "A huge rock", "hi": "एक बड़ा पत्थर"},
+        "b": {"en": "Two coconut trees", "hi": "दो नारियल के पेड़"},
+        "c": {"en": "A wooden boat", "hi": "एक लकड़ी की नाव"},
+        "d": {"en": "An electric pole", "hi": "एक बिजली का खंभा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "How did the fallen coconut trees prove to be a blessing in disguise?",
+        "hi": "गिरे हुए नारियल के पेड़ छिपे हुए वरदान (blessing in disguise) कैसे साबित हुए?"
+      },
+      "options": {
+        "a": {"en": "They built a raft out of them", "hi": "उन्होंने उनसे एक नाव बनाई"},
+        "b": {"en": "Tender coconuts kept the trapped family from starving", "hi": "कच्चे नारियलों ने फंसे हुए परिवार को भूखा मरने से बचाया"},
+        "c": {"en": "They used the wood to make a fire", "hi": "उन्होंने लकड़ी से आग जलाई"},
+        "d": {"en": "They used the leaves to write a message", "hi": "उन्होंने पत्तों पर संदेश लिखा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "How long did Prashant sit huddled on the rooftop before the rain stopped?",
+        "hi": "बारिश रुकने से पहले प्रशांत कितने समय तक छत पर सिमटकर बैठा रहा?"
+      },
+      "options": {
+        "a": {"en": "One day", "hi": "एक दिन"},
+        "b": {"en": "Two days", "hi": "दो दिन"},
+        "c": {"en": "Five days", "hi": "पाँच दिन"},
+        "d": {"en": "One week", "hi": "एक सप्ताह"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What did Prashant carry with him as he set out through the floodwaters to find his family?",
+        "hi": "अपने परिवार को खोजने के लिए बाढ़ के पानी में निकलते समय प्रशांत अपने साथ क्या लेकर चला?"
+      },
+      "options": {
+        "a": {"en": "A flashlight", "hi": "एक टॉर्च"},
+        "b": {"en": "A long, sturdy stick", "hi": "एक लंबी, मजबूत छड़ी"},
+        "c": {"en": "A rubber tube", "hi": "एक रबर ट्यूब"},
+        "d": {"en": "A backpack full of food", "hi": "खाने से भरा बैग"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Why did Prashant use the long stick while wading through the floodwaters?",
+        "hi": "बाढ़ के पानी में चलते समय प्रशांत ने लंबी छड़ी का उपयोग क्यों किया?"
+      },
+      "options": {
+        "a": {"en": "To fight off wild animals", "hi": "जंगली जानवरों को भगाने के लिए"},
+        "b": {"en": "To locate the road and determine where the water was most shallow", "hi": "सड़क का पता लगाने और यह देखने के लिए कि पानी कहाँ सबसे कम गहरा है"},
+        "c": {"en": "To fish for food", "hi": "मछली पकड़ने के लिए"},
+        "d": {"en": "To knock down coconuts", "hi": "नारियल तोड़ने के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What was the name of Prashant's home village?",
+        "hi": "प्रशांत के गाँव का नाम क्या था?"
+      },
+      "options": {
+        "a": {"en": "Ersama", "hi": "एरसामा"},
+        "b": {"en": "Kalikuda", "hi": "कालीकुडा"},
+        "c": {"en": "Puri", "hi": "पुरी"},
+        "d": {"en": "Cuttack", "hi": "कटक"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Where did Prashant finally find his family?",
+        "hi": "प्रशांत को आखिरकार अपना परिवार कहाँ मिला?"
+      },
+      "options": {
+        "a": {"en": "At their home in Kalikuda", "hi": "कालीकुडा में उनके घर पर"},
+        "b": {"en": "At the Red Cross shelter", "hi": "रेड क्रॉस आश्रय (शेल्टर) में"},
+        "c": {"en": "At the railway station", "hi": "रेलवे स्टेशन पर"},
+        "d": {"en": "In a temple", "hi": "एक मंदिर में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Who was the very first family member Prashant saw at the Red Cross shelter?",
+        "hi": "रेड क्रॉस आश्रय में प्रशांत ने अपने परिवार के किस सदस्य को सबसे पहले देखा?"
+      },
+      "options": {
+        "a": {"en": "His father", "hi": "अपने पिता को"},
+        "b": {"en": "His maternal grandmother", "hi": "अपनी नानी को"},
+        "c": {"en": "His younger brother", "hi": "अपने छोटे भाई को"},
+        "d": {"en": "His uncle", "hi": "अपने चाचा को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "How many people were staying in the Red Cross shelter in Kalikuda?",
+        "hi": "कालीकुडा के रेड क्रॉस आश्रय में कितने लोग ठहरे हुए थे?"
+      },
+      "options": {
+        "a": {"en": "Around 500 people", "hi": "लगभग 500 लोग"},
+        "b": {"en": "Around 2500 people", "hi": "लगभग 2500 लोग"},
+        "c": {"en": "Around 1000 people", "hi": "लगभग 1000 लोग"},
+        "d": {"en": "Around 100 people", "hi": "लगभग 100 लोग"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "How many houses had been washed away in Kalikuda village?",
+        "hi": "कालीकुडा गाँव में कितने घर बह गए थे?"
+      },
+      "options": {
+        "a": {"en": "All 86 houses", "hi": "सभी 86 घर"},
+        "b": {"en": "Only 10 houses", "hi": "केवल 10 घर"},
+        "c": {"en": "50 houses", "hi": "50 घर"},
+        "d": {"en": "200 houses", "hi": "200 घर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What was the first thing Prashant organized a group of youths and elders to do?",
+        "hi": "प्रशांत ने युवाओं और बुजुर्गों के समूह को संगठित करके सबसे पहला काम क्या करवाया?"
+      },
+      "options": {
+        "a": {"en": "To rebuild the houses", "hi": "घरों का पुनर्निर्माण करने का"},
+        "b": {"en": "To jointly pressurise the merchant to part with his rice", "hi": "व्यापारी पर अपना चावल देने के लिए संयुक्त रूप से दबाव डालने का"},
+        "c": {"en": "To leave the village immediately", "hi": "तुरंत गाँव छोड़ने का"},
+        "d": {"en": "To dig a well", "hi": "एक कुआँ खोदने का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "How did Prashant and his youth team communicate with passing military helicopters for food?",
+        "hi": "भोजन के लिए प्रशांत और उसकी युवा टीम ने गुजरते सैन्य हेलीकॉप्टरों से कैसे संवाद किया?"
+      },
+      "options": {
+        "a": {"en": "By using a radio", "hi": "रेडियो का उपयोग करके"},
+        "b": {"en": "By making children lie on the sand with empty utensils on their stomachs", "hi": "बच्चों के पेट पर खाली बर्तन रखकर उन्हें रेत पर लिटाकर"},
+        "c": {"en": "By lighting huge bonfires", "hi": "बड़े अलाव जलाकर"},
+        "d": {"en": "By waving red flags", "hi": "लाल झंडे लहराकर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What did Prashant persuade the women of the shelter to do?",
+        "hi": "प्रशांत ने आश्रय की महिलाओं को क्या करने के लिए राजी किया?"
+      },
+      "options": {
+        "a": {"en": "To go back to their ruined homes", "hi": "अपने तबाह घरों में वापस जाने के लिए"},
+        "b": {"en": "To start working in the food-for-work programme started by an NGO", "hi": "एक एनजीओ द्वारा शुरू किए गए 'काम के बदले अनाज' कार्यक्रम में काम करने के लिए"},
+        "c": {"en": "To sew clothes for the village", "hi": "गाँव के लिए कपड़े सिलने के लिए"},
+        "d": {"en": "To move to the city", "hi": "शहर जाने के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What game did Prashant organize for the orphaned children to keep them engaged?",
+        "hi": "अनाथ बच्चों को व्यस्त रखने के लिए प्रशांत ने उनके लिए किस खेल का आयोजन किया?"
+      },
+      "options": {
+        "a": {"en": "Football", "hi": "फुटबॉल"},
+        "b": {"en": "Cricket matches", "hi": "क्रिकेट मैच"},
+        "c": {"en": "Badminton", "hi": "बैडमिंटन"},
+        "d": {"en": "Chess", "hi": "शतरंज"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What did Prashant build to shelter the orphaned children?",
+        "hi": "अनाथ बच्चों को आश्रय देने के लिए प्रशांत ने क्या बनाया?"
+      },
+      "options": {
+        "a": {"en": "A concrete building", "hi": "एक पक्की इमारत"},
+        "b": {"en": "A polythene sheet shelter", "hi": "पॉलिथीन शीट का आश्रय (शेल्टर)"},
+        "c": {"en": "A wooden treehouse", "hi": "एक लकड़ी का ट्रीहाउस"},
+        "d": {"en": "A brick wall", "hi": "एक ईंट की दीवार"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What did the government initially plan to set up for the orphans and widows?",
+        "hi": "सरकार ने शुरू में अनाथ बच्चों और विधवाओं के लिए क्या स्थापित करने की योजना बनाई थी?"
+      },
+      "options": {
+        "a": {"en": "New schools", "hi": "नए स्कूल"},
+        "b": {"en": "Separate institutions", "hi": "अलग संस्थाएँ (अनाथालय/आश्रम)"},
+        "c": {"en": "A large hospital", "hi": "एक बड़ा अस्पताल"},
+        "d": {"en": "A factory", "hi": "एक फैक्ट्री"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Why did Prashant and his group resist the government's plan to set up separate institutions?",
+        "hi": "प्रशांत और उसके समूह ने अलग संस्थाएँ बनाने की सरकारी योजना का विरोध क्यों किया?"
+      },
+      "options": {
+        "a": {"en": "They were too far away", "hi": "वे बहुत दूर थीं"},
+        "b": {"en": "In such institutions, children would grow up without love and widows would suffer from stigma and loneliness", "hi": "ऐसी संस्थाओं में बच्चे बिना प्यार के बड़े होते और विधवाएँ अकेलेपन व कलंक का शिकार होतीं"},
+        "c": {"en": "They cost too much money", "hi": "उनमें बहुत अधिक पैसा खर्च होता"},
+        "d": {"en": "They had no electricity", "hi": "उनमें बिजली नहीं थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "How did Prashant's group decide to resettle the orphaned children?",
+        "hi": "प्रशांत के समूह ने अनाथ बच्चों को फिर से बसाने का क्या निर्णय लिया?"
+      },
+      "options": {
+        "a": {"en": "Send them to another state", "hi": "उन्हें दूसरे राज्य भेजने का"},
+        "b": {"en": "In their own community itself, possibly in new foster families made up of childless widows", "hi": "उन्हीं के समुदाय में, निस्संतान विधवाओं और बच्चों के नए पालक परिवारों के रूप में"},
+        "c": {"en": "Keep them in the Red Cross shelter forever", "hi": "उन्हें हमेशा के लिए रेड क्रॉस शेल्टर में रखने का"},
+        "d": {"en": "Leave them at the temple", "hi": "उन्हें मंदिर में छोड़ देने का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "How many months after the devastation of the super cyclone was Prashant's wounded spirit healed?",
+        "hi": "महाचक्रवात की तबाही के कितने महीने बाद प्रशांत का घायल मन भी ठीक हो गया?"
+      },
+      "options": {
+        "a": {"en": "Two months", "hi": "दो महीने"},
+        "b": {"en": "Six months", "hi": "छह महीने"},
+        "c": {"en": "Twelve months", "hi": "बारह महीने"},
+        "d": {"en": "One month", "hi": "एक महीना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Why did Prashant have no time to bother about his own pain?",
+        "hi": "प्रशांत के पास अपने स्वयं के दर्द के बारे में सोचने का समय क्यों नहीं था?"
+      },
+      "options": {
+        "a": {"en": "He forgot about the cyclone", "hi": "वह चक्रवात के बारे में भूल गया था"},
+        "b": {"en": "He was deeply engaged in helping the widows and orphaned children of his village", "hi": "वह अपने गाँव की विधवाओं और अनाथ बच्चों की मदद करने में पूरी तरह व्यस्त था"},
+        "c": {"en": "He moved to a big city", "hi": "वह एक बड़े शहर में चला गया था"},
+        "d": {"en": "He was busy studying for exams", "hi": "वह परीक्षा की तैयारी में व्यस्त था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What quality of Prashant stands out the most in the story?",
+        "hi": "कहानी में प्रशांत का कौन सा गुण सबसे अधिक उभर कर सामने आता है?"
+      },
+      "options": {
+        "a": {"en": "Selfishness", "hi": "स्वार्थ"},
+        "b": {"en": "Leadership, courage, empathy, and selfless service", "hi": "नेतृत्व, साहस, सहानुभूति और निस्वार्थ सेवा"},
+        "c": {"en": "Laziness", "hi": "आलस्य"},
+        "d": {"en": "Timidity", "hi": "कायरता"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central theme of 'Weathering the Storm in Ersama'?",
+        "hi": "'वेदरिंग द स्टॉर्म इन एरसामा' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "How to predict cyclones", "hi": "चक्रवातों की भविष्यवाणी कैसे करें"},
+        "b": {"en": "The power of resilience, youth leadership, and community solidarity during natural disasters", "hi": "प्राकृतिक आपदाओं के दौरान धैर्य, युवा नेतृत्व और सामुदायिक एकजुटता की शक्ति"},
+        "c": {"en": "How to build brick houses", "hi": "ईंटों के घर कैसे बनाएं"},
+        "d": {"en": "The geography of Odisha", "hi": "ओडिशा का भूगोल"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
