@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 7,
+    "chapter_title": "On Killing a Tree",
+    "chapter_title_hindi": "ऑन किलिंग अ ट्री (एक पेड़ को मारना)",
+    "subject": "English (Beehive Poem) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Poem7_OnKillingATree_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:42:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the poet, stanzas, imagery, poetic devices, free verse structure, and themes of On Killing a Tree by Gieve Patel."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the poet of 'On Killing a Tree'?",
+        "hi": "'ऑन किलिंग अ ट्री' कविता के कवि कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Gieve Patel", "hi": "जीव पटेल"},
+        "b": {"en": "James Kirkup", "hi": "जेम्स किर्कप"},
+        "c": {"en": "Phoebe Cary", "hi": "फीबी कैरी"},
+        "d": {"en": "W.B. Yeats", "hi": "डब्ल्यू.बी. यीट्स"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What does the poet say about killing a tree with a simple jab of the knife?",
+        "hi": "चाकू के एक साधारण वार (jab) से पेड़ को मारने के बारे में कवि क्या कहता है?"
+      },
+      "options": {
+        "a": {"en": "It kills the tree immediately", "hi": "यह पेड़ को तुरंत मार देता है"},
+        "b": {"en": "It will not kill a tree", "hi": "यह एक पेड़ को नहीं मारेगा"},
+        "c": {"en": "It burns the tree", "hi": "यह पेड़ को जला देता है"},
+        "d": {"en": "It dries up the roots", "hi": "यह जड़ों को सुखा देता है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "How has a tree grown to its full size?",
+        "hi": "एक पेड़ अपने पूर्ण आकार तक कैसे बढ़ा है?"
+      },
+      "options": {
+        "a": {"en": "In a single day", "hi": "एक ही दिन में"},
+        "b": {"en": "Slowly consuming the earth and rising out of it", "hi": "धीरे-धीरे धरती से पोषण लेकर और उसमें से ऊपर उठकर"},
+        "c": {"en": "By eating rocks", "hi": "चट्टानें खाकर"},
+        "d": {"en": "Without sunlight", "hi": "बिना धूप के"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What three things does a tree absorb for years to grow strong?",
+        "hi": "मजबूत होने के लिए एक पेड़ वर्षों तक किन तीन चीज़ों को अवशोषित करता है?"
+      },
+      "options": {
+        "a": {"en": "Sunlight, air, and water", "hi": "धूप, हवा और पानी"},
+        "b": {"en": "Fire, smoke, and dust", "hi": "आग, धुआँ और धूल"},
+        "c": {"en": "Iron, wood, and glass", "hi": "लोहा, लकड़ी और काँच"},
+        "d": {"en": "Snow, ice, and wind", "hi": "बर्फ, पाला और हवा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What does the phrase 'leprous hide' refer to in the first stanza?",
+        "hi": "पहले पद में 'लेप्रस हाइड' (leprous hide) वाक्यांश किसका उल्लेख करता है?"
+      },
+      "options": {
+        "a": {"en": "The green leaves", "hi": "हरी पत्तियों का"},
+        "b": {"en": "The rough, discoloured bark of the tree", "hi": "पेड़ की खुरदरी और बेरंग छाल (bark) का"},
+        "c": {"en": "The white roots", "hi": "सफेद जड़ों का"},
+        "d": {"en": "The fruits of the tree", "hi": "पेड़ के फलों का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What sprouts out of the 'leprous hide'?",
+        "hi": "'लेप्रस हाइड' (खुरदरी छाल) से क्या निकलता है?"
+      },
+      "options": {
+        "a": {"en": "Flowers", "hi": "फूल"},
+        "b": {"en": "Leaves", "hi": "पत्तियाँ (Leaves)"},
+        "c": {"en": "Roots", "hi": "जड़ें"},
+        "d": {"en": "Stones", "hi": "पत्थर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "According to the second stanza, what alone will NOT kill the tree?",
+        "hi": "दूसरे पद के अनुसार, केवल क्या करने से पेड़ नहीं मरेगा?"
+      },
+      "options": {
+        "a": {"en": "Uprooting it completely", "hi": "उसे पूरी तरह उखाड़ने से"},
+        "b": {"en": "Hacking and chopping", "hi": "काटने और टुकड़े करने (hacking and chopping) से"},
+        "c": {"en": "Scorching in the sun", "hi": "धूप में झुलसाने से"},
+        "d": {"en": "Drying out the roots", "hi": "जड़ों को सुखाने से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What happens to the 'bleeding bark' after a tree is hacked and chopped?",
+        "hi": "पेड़ को काटने और टुकड़े करने के बाद 'रिसती हुई छाल' (bleeding bark) का क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "It dies immediately", "hi": "वह तुरंत मर जाती है"},
+        "b": {"en": "It will heal", "hi": "वह ठीक (heal) हो जाएगी"},
+        "c": {"en": "It turns black", "hi": "वह काली हो जाती है"},
+        "d": {"en": "It falls into the river", "hi": "वह नदी में गिर जाती है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What rises from close to the ground after the bark heals?",
+        "hi": "छाल ठीक होने के बाद ज़मीन के पास से क्या निकलता है?"
+      },
+      "options": {
+        "a": {"en": "Curled green twigs and miniature boughs", "hi": "मुड़ी हुई हरी टहनियाँ और छोटी शाखाएँ"},
+        "b": {"en": "Dry brown leaves", "hi": "सूखी भूरी पत्तियाँ"},
+        "c": {"en": "Hard stones", "hi": "कठोर पत्थर"},
+        "d": {"en": "Red flowers", "hi": "लाल फूल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What happens if the miniature boughs are left unchecked?",
+        "hi": "यदि छोटी शाखाओं (miniature boughs) को रोका न जाए तो क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "They dry up", "hi": "वे सूख जाती हैं"},
+        "b": {"en": "They will expand again to the tree's former size", "hi": "वे फिर से फैलकर पेड़ के पुराने आकार तक पहुँच जाएंगी"},
+        "c": {"en": "They fall off", "hi": "वे गिर जाती हैं"},
+        "d": {"en": "They turn into roots", "hi": "वे जड़ों में बदल जाती हैं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What is necessary to truly kill a tree, according to the third stanza?",
+        "hi": "तीसरे पद के अनुसार, एक पेड़ को वास्तव में मारने के लिए क्या करना आवश्यक है?"
+      },
+      "options": {
+        "a": {"en": "Watering it daily", "hi": "उसे रोज़ पानी देना"},
+        "b": {"en": "Pulling out the root entirely from the anchoring earth", "hi": "जड़ को सहारा देने वाली धरती से पूरी तरह बाहर खींचना"},
+        "c": {"en": "Trimming the top branches", "hi": "ऊपरी शाखाओं की छँटाई करना"},
+        "d": {"en": "Painting the trunk", "hi": "तने को पेंट करना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What does 'anchoring earth' mean?",
+        "hi": "'एंकरिंग अर्थ' (anchoring earth) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "The earth that holds the tree firmly in place", "hi": "वह धरती जो पेड़ को मजबूती से थामे रखती है"},
+        "b": {"en": "A moving boat", "hi": "एक चलती हुई नाव"},
+        "c": {"en": "The top of the tree", "hi": "पेड़ का ऊपरी हिस्सा"},
+        "d": {"en": "A dry desert", "hi": "एक सूखा रेगिस्तान"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What is described as 'the earth-cave' in the poem?",
+        "hi": "कविता में 'अर्थ-केव' (earth-cave) किसे कहा गया है?"
+      },
+      "options": {
+        "a": {"en": "A lion's den", "hi": "शेर की गुफा"},
+        "b": {"en": "The deep hole left in the soil after the tree's root is pulled out", "hi": "पेड़ की जड़ उखाड़ने के बाद मिट्टी में बचा गहरा गड्ढा"},
+        "c": {"en": "A mountain tunnel", "hi": "एक पहाड़ी सुरंग"},
+        "d": {"en": "A bird's nest", "hi": "एक पक्षी का घोंसला"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What is described as 'the strength of the tree'?",
+        "hi": "'पेड़ की शक्ति' (the strength of the tree) किसे बताया गया है?"
+      },
+      "options": {
+        "a": {"en": "Its tall trunk", "hi": "इसका लंबा तना"},
+        "b": {"en": "The root", "hi": "जड़ (The root)"},
+        "c": {"en": "The green leaves", "hi": "हरी पत्तियाँ"},
+        "d": {"en": "The twigs", "hi": "टहनियाँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "How is the root of the tree described when it is pulled out?",
+        "hi": "जब पेड़ की जड़ को बाहर खींचा जाता है, तो उसका वर्णन कैसे किया गया है?"
+      },
+      "options": {
+        "a": {"en": "Dry and hard", "hi": "सूखी और कठोर"},
+        "b": {"en": "White and wet", "hi": "सफेद और गीली (White and wet)"},
+        "c": {"en": "Black and burnt", "hi": "काली और जली हुई"},
+        "d": {"en": "Green and sharp", "hi": "हरी और नुकीली"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Why is the root white and wet?",
+        "hi": "पेड़ की जड़ सफेद और गीली क्यों होती है?"
+      },
+      "options": {
+        "a": {"en": "Because it was painted", "hi": "क्योंकि उसे पेंट किया गया था"},
+        "b": {"en": "Because it remained hidden inside the damp earth for years, away from sunlight", "hi": "क्योंकि यह वर्षों तक धूप से दूर नम धरती के अंदर छिपी रही"},
+        "c": {"en": "Because it rained that day", "hi": "क्योंकि उस दिन बारिश हुई थी"},
+        "d": {"en": "Because of snow", "hi": "बर्फ के कारण"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What is the final process that completely kills the tree after its root is exposed?",
+        "hi": "जड़ के बाहर निकलने के बाद कौन सी अंतिम प्रक्रिया पेड़ को पूरी तरह मार देती है?"
+      },
+      "options": {
+        "a": {"en": "Watering it with cold water", "hi": "उसे ठंडे पानी से सींचना"},
+        "b": {"en": "Scorching and choking in sun and air, browning, hardening, twisting, and withering", "hi": "धूप और हवा में झुलसना, दम घुटना, भूरा पड़ना, सख्त होना, मुड़ना और मुरझाना"},
+        "c": {"en": "Covering it with soil again", "hi": "उसे फिर से मिट्टी से ढक देना"},
+        "d": {"en": "Putting it in the shade", "hi": "उसे छाया में रखना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What are the two words at the very end of the poem?",
+        "hi": "कविता के बिल्कुल अंत में कौन से दो शब्द हैं?"
+      },
+      "options": {
+        "a": {"en": "It heals", "hi": "यह ठीक हो जाता है"},
+        "b": {"en": "It is done", "hi": "यह पूरा हुआ (It is done)"},
+        "c": {"en": "It grows again", "hi": "यह फिर से उगता है"},
+        "d": {"en": "It is safe", "hi": "यह सुरक्षित है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What does 'bleeding bark' mean in the poem?",
+        "hi": "कविता में 'ब्लीडिंग बार्क' (bleeding bark) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Bark painted red", "hi": "लाल रंग से रंगी छाल"},
+        "b": {"en": "The sap oozing out from the cut bark of the tree, like blood from a wound", "hi": "पेड़ की कटी हुई छाल से घाव के खून की तरह निकलता हुआ रस (sap)"},
+        "c": {"en": "Red leaves on the trunk", "hi": "तने पर लाल पत्तियाँ"},
+        "d": {"en": "A barking dog", "hi": "भौंकता हुआ कुत्ता"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which poetic device is used in 'bleeding bark'?",
+        "hi": "'ब्लीडिंग बार्क' (bleeding bark) में कौन सा काव्य अलंकार है?"
+      },
+      "options": {
+        "a": {"en": "Alliteration and Metaphor", "hi": "अनुप्रास और रूपक (Alliteration and Metaphor)"},
+        "b": {"en": "Simile", "hi": "उपमा"},
+        "c": {"en": "Onomatopoeia", "hi": "ध्वन्यात्मकता"},
+        "d": {"en": "Oxymoron", "hi": "विरोधाभास"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which poetic device is used when the poet calls the root 'white and wet' (repeating 'w' sound)?",
+        "hi": "'व्हाइट एंड वेट' (white and wet) में कौन सा अलंकार है?"
+      },
+      "options": {
+        "a": {"en": "Alliteration", "hi": "अनुप्रास (Alliteration)"},
+        "b": {"en": "Simile", "hi": "उपमा"},
+        "c": {"en": "Hyperbole", "hi": "अतिशयोक्ति"},
+        "d": {"en": "Irony", "hi": "विडंबना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What is the poetic device used in the repetition of the words 'pulled out'?",
+        "hi": "'पुल्ड आउट' (pulled out) शब्दों के दोहराव में कौन सा अलंकार है?"
+      },
+      "options": {
+        "a": {"en": "Repetition", "hi": "पुनरावृत्ति (Repetition)"},
+        "b": {"en": "Simile", "hi": "उपमा"},
+        "c": {"en": "Metaphor", "hi": "रूपक"},
+        "d": {"en": "Oxymoron", "hi": "विरोधाभास"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What is the rhyme scheme of 'On Killing a Tree'?",
+        "hi": "'ऑन किलिंग अ ट्री' कविता की तुकबंदी योजना (rhyme scheme) क्या है?"
+      },
+      "options": {
+        "a": {"en": "ABAB", "hi": "ABAB"},
+        "b": {"en": "AABB", "hi": "AABB"},
+        "c": {"en": "Free verse (no rhyme scheme)", "hi": "मुक्त छंद (कोई निश्चित तुकबंदी योजना नहीं)"},
+        "d": {"en": "ABCB", "hi": "ABCB"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "How many stanzas are there in the poem 'On Killing a Tree'?",
+        "hi": "'ऑन किलिंग अ ट्री' कविता में कुल कितने पद (stanzas) हैं?"
+      },
+      "options": {
+        "a": {"en": "Three", "hi": "तीन"},
+        "b": {"en": "Four", "hi": "चार"},
+        "c": {"en": "Five", "hi": "पाँच"},
+        "d": {"en": "Six", "hi": "छह"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What does 'jab' mean in 'a simple jab of the knife'?",
+        "hi": "'अ सिंपल जैब ऑफ द नाइफ' में 'जैब' (jab) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "A gentle touch", "hi": "एक हल्का स्पर्श"},
+        "b": {"en": "A sudden rough blow or stab", "hi": "एक अचानक और तेज़ वार या चुभन"},
+        "c": {"en": "Cleaning", "hi": "सफाई करना"},
+        "d": {"en": "Watering", "hi": "पानी देना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What does 'withering' mean in the last stanza?",
+        "hi": "अंतिम पद में 'विदरिंग' (withering) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Blooming brightly", "hi": "चमककर खिलना"},
+        "b": {"en": "Becoming dry, shrivelled, and lifeless", "hi": "सूखकर मुरझा जाना और निर्जीव हो जाना"},
+        "c": {"en": "Growing taller", "hi": "लंबा होना"},
+        "d": {"en": "Turning green", "hi": "हरा होना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What does 'snapped out' mean?",
+        "hi": "'स्नैप्ड आउट' (snapped out) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Gently placed inside", "hi": "धीरे से अंदर रखा गया"},
+        "b": {"en": "Broken or pulled out forcefully and suddenly", "hi": "अचानक और ज़ोर से तोड़कर या खींचकर बाहर निकालना"},
+        "c": {"en": "Watered heavily", "hi": "खूब पानी दिया गया"},
+        "d": {"en": "Painted carefully", "hi": "सावधानी से पेंट किया गया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "What is the tone of the poem 'On Killing a Tree'?",
+        "hi": "'ऑन किलिंग अ ट्री' कविता का स्वर (tone) कैसा है?"
+      },
+      "options": {
+        "a": {"en": "Cheerful and playful", "hi": "खुशमिज़ाज और चंचल"},
+        "b": {"en": "Ironic and sarcastic (criticizing human cruelty toward nature)", "hi": "व्यंग्यात्मक (ironic and sarcastic) — प्रकृति के प्रति मानव की क्रूरता की आलोचना"},
+        "c": {"en": "Romantic", "hi": "रोमांटिक"},
+        "d": {"en": "Humorous", "hi": "हास्यास्पद"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Why does the poet compare killing a tree to killing a living being?",
+        "hi": "कवि पेड़ को मारने की तुलना एक जीवित प्राणी की हत्या से क्यों करता है?"
+      },
+      "options": {
+        "a": {"en": "To teach people how to cut firewood", "hi": "लोगों को जलावन लकड़ी काटना सिखाने के लिए"},
+        "b": {"en": "To highlight that trees are living organisms and cutting them down is an act of violence", "hi": "यह उजागर करने के लिए कि पेड़ भी जीवित प्राणी हैं और उन्हें काटना एक हिंसक कार्य है"},
+        "c": {"en": "Because trees can walk", "hi": "क्योंकि पेड़ चल सकते हैं"},
+        "d": {"en": "To make a joke", "hi": "मज़ाक करने के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central theme of 'On Killing a Tree'?",
+        "hi": "'ऑन किलिंग अ ट्री' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "How to plant a garden", "hi": "बगीचा कैसे लगाएँ"},
+        "b": {"en": "The deep resilience of nature and a strong protest against deforestation", "hi": "प्रकृति की गहरी जिजीविषा (सहनशक्ति) और वनों की कटाई (deforestation) का कड़ा विरोध"},
+        "c": {"en": "The uses of sharp knives", "hi": "तेज़ चाकुओं के उपयोग"},
+        "d": {"en": "How to make wooden furniture", "hi": "लकड़ी का फर्नीचर कैसे बनाएँ"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
