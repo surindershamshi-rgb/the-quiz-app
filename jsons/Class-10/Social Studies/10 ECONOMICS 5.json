@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "chapter_title": "Consumer Rights",
+    "chapter_title_hindi": "उपभोक्ता अधिकार",
+    "subject": "Economics (Understanding Economic Development) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Economics_Ch5_Consumer_Rights_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:30:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering consumer exploitation, COPRA 1986, six consumer rights, RTI Act 2005, three-tier quasi-judicial machinery, and quality marks (ISI, Agmark, Hallmark)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "When did the consumer movement begin as a 'social force' in India?",
+        "hi": "भारत में उपभोक्ता आंदोलन एक 'सामाजिक बल' के रूप में कब शुरू हुआ?"
+      },
+      "options": {
+        "a": {"en": "In the 1960s, due to rampant food shortages, hoarding, black marketing, and adulteration", "hi": "1960 के दशक में अत्यधिक खाद्य कमी, जमाखोरी, कालाबाजारी और मिलावट के कारण"},
+        "b": {"en": "In 1947, right after Independence", "hi": "1947 में स्वतंत्रता के तुरंत बाद"},
+        "c": {"en": "In 1991, after liberalisation", "hi": "1991 में उदारीकरण के बाद"},
+        "d": {"en": "In 2005, after the RTI Act", "hi": "2005 में RTI अधिनियम के बाद"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "In which year was the Consumer Protection Act (COPRA) originally enacted by the Indian government?",
+        "hi": "भारत सरकार द्वारा उपभोक्ता संरक्षण अधिनियम (COPRA) मूल रूप से किस वर्ष लागू किया गया था?"
+      },
+      "options": {
+        "a": {"en": "1986", "hi": "1986"},
+        "b": {"en": "1976", "hi": "1976"},
+        "c": {"en": "1991", "hi": "1991"},
+        "d": {"en": "2005", "hi": "2005"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "When is National Consumers' Day celebrated in India every year?",
+        "hi": "भारत में प्रत्येक वर्ष राष्ट्रीय उपभोक्ता दिवस कब मनाया जाता है?"
+      },
+      "options": {
+        "a": {"en": "24 December", "hi": "24 दिसंबर"},
+        "b": {"en": "15 March", "hi": "15 मार्च"},
+        "c": {"en": "2 October", "hi": "2 अक्टूबर"},
+        "d": {"en": "26 January", "hi": "26 जनवरी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "In which year did the United Nations adopt the UN Guidelines for Consumer Protection?",
+        "hi": "संयुक्त राष्ट्र ने उपभोक्ता संरक्षण के लिए दिशा-निर्देश किस वर्ष अपनाए थे?"
+      },
+      "options": {
+        "a": {"en": "1985", "hi": "1985"},
+        "b": {"en": "1945", "hi": "1945"},
+        "c": {"en": "1995", "hi": "1995"},
+        "d": {"en": "2000", "hi": "2000"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which right protects consumers against the marketing of goods and services that are hazardous to life and property?",
+        "hi": "कौन सा अधिकार उपभोक्ताओं को जीवन और संपत्ति के लिए खतरनाक वस्तुओं और सेवाओं के विपणन से बचाता है?"
+      },
+      "options": {
+        "a": {"en": "Right to Safety", "hi": "सुरक्षा का अधिकार"},
+        "b": {"en": "Right to Choose", "hi": "चुनने का अधिकार"},
+        "c": {"en": "Right to Seek Redressal", "hi": "क्षतिपूर्ति निवारण का अधिकार"},
+        "d": {"en": "Right to Represent", "hi": "प्रतिनिधित्व का अधिकार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Which details must be displayed on the packaging of goods under the Right to be Informed?",
+        "hi": "सूचना पाने के अधिकार के तहत वस्तुओं की पैकेजिंग पर कौन सा विवरण दिया जाना आवश्यक है?"
+      },
+      "options": {
+        "a": {"en": "Ingredients, price (MRP), batch number, date of manufacture, expiry date, and manufacturer's address", "hi": "अवयव, मूल्य (MRP), बैच संख्या, निर्माण तिथि, अंतिम तिथि और निर्माता का पता"},
+        "b": {"en": "Only the shopkeeper's home address", "hi": "केवल दुकानदार का घर का पता"},
+        "c": {"en": "Only the colour of the packet", "hi": "केवल पैकेट का रंग"},
+        "d": {"en": "The manufacturer's personal phone password", "hi": "निर्माता का निजी फोन पासवर्ड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What does 'MRP' printed on a product package stand for?",
+        "hi": "किसी उत्पाद के पैकेट पर छपे 'MRP' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Maximum Retail Price", "hi": "अधिकतम खुदरा मूल्य (Maximum Retail Price)"},
+        "b": {"en": "Minimum Rural Price", "hi": "न्यूनतम ग्रामीण मूल्य"},
+        "c": {"en": "Monthly Rate Policy", "hi": "मासिक दर नीति"},
+        "d": {"en": "Market Reserve Price", "hi": "बाजार आरक्षित मूल्य"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Can a consumer bargain to buy a product at a price lower than the printed MRP?",
+        "hi": "क्या कोई उपभोक्ता छपे हुए MRP से कम कीमत पर उत्पाद खरीदने के लिए मोल-भाव कर सकता है?"
+      },
+      "options": {
+        "a": {"en": "Yes, a seller cannot charge above MRP, and consumers can bargain to buy below it", "hi": "हाँ, विक्रेता MRP से अधिक नहीं ले सकता, और उपभोक्ता उससे कम पर खरीदने के लिए मोल-भाव कर सकते हैं"},
+        "b": {"en": "No, bargaining below MRP is illegal", "hi": "नहीं, MRP से कम पर मोल-भाव अवैध है"},
+        "c": {"en": "Only on Sundays", "hi": "केवल रविवार को"},
+        "d": {"en": "Only for medicines", "hi": "केवल दवाओं के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "In which year was the Right to Information (RTI) Act enacted in India?",
+        "hi": "भारत में सूचना का अधिकार (RTI) अधिनियम किस वर्ष लागू किया गया था?"
+      },
+      "options": {
+        "a": {"en": "2005 (October 2005)", "hi": "2005 (अक्टूबर 2005)"},
+        "b": {"en": "1986", "hi": "1986"},
+        "c": {"en": "1991", "hi": "1991"},
+        "d": {"en": "2010", "hi": "2010"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "If a shopkeeper forces a customer to buy a toothbrush along with a toothpaste, which consumer right is violated?",
+        "hi": "यदि कोई दुकानदार ग्राहक को टूथपेस्ट के साथ टूथब्रश खरीदने के लिए मजबूर करता है, तो किस उपभोक्ता अधिकार का उल्लंघन होता है?"
+      },
+      "options": {
+        "a": {"en": "Right to Choose", "hi": "चुनने का अधिकार"},
+        "b": {"en": "Right to Safety", "hi": "सुरक्षा का अधिकार"},
+        "c": {"en": "Right to Information", "hi": "सूचना पाने का अधिकार"},
+        "d": {"en": "Right to Constitutional Remedies", "hi": "संवैधानिक उपचारों का अधिकार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "If a consumer is harmed by a defective product or unfair trade practice, which right allows them to get compensation?",
+        "hi": "यदि किसी उपभोक्ता को दोषपूर्ण उत्पाद या अनुचित व्यापार व्यवहार से नुकसान पहुँचता है, तो कौन सा अधिकार उसे मुआवजा पाने की अनुमति देता है?"
+      },
+      "options": {
+        "a": {"en": "Right to Seek Redressal", "hi": "क्षतिपूर्ति निवारण का अधिकार"},
+        "b": {"en": "Right to Vote", "hi": "मतदान का अधिकार"},
+        "c": {"en": "Right to Property", "hi": "संपत्ति का अधिकार"},
+        "d": {"en": "Right to Freedom of Religion", "hi": "धार्मिक स्वतंत्रता का अधिकार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Under COPRA, how many tiers are there in the quasi-judicial machinery for redressing consumer disputes?",
+        "hi": "COPRA के अंतर्गत उपभोक्ता विवादों के निपटारे के लिए अर्ध-न्यायिक तंत्र के कितने स्तर हैं?"
+      },
+      "options": {
+        "a": {"en": "Three tiers (District, State, and National levels)", "hi": "तीन स्तर (जिला, राज्य और राष्ट्रीय स्तर)"},
+        "b": {"en": "Two tiers only", "hi": "केवल दो स्तर"},
+        "c": {"en": "One single court in Delhi", "hi": "दिल्ली में केवल एक न्यायालय"},
+        "d": {"en": "Five tiers", "hi": "पाँच स्तर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Under COPRA 1986 (as taught in NCERT), the District Consumer Forum deals with claims up to...",
+        "hi": "COPRA 1986 (NCERT के अनुसार) के तहत जिला उपभोक्ता मंच कितनी राशि तक के दावों से निपटता था?"
+      },
+      "options": {
+        "a": {"en": "Rs. 20 lakh", "hi": "20 लाख रुपये तक"},
+        "b": {"en": "Rs. 1 crore", "hi": "1 करोड़ रुपये तक"},
+        "c": {"en": "Rs. 50,000", "hi": "50,000 रुपये तक"},
+        "d": {"en": "Rs. 5 lakh", "hi": "5 लाख रुपये तक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Under COPRA 1986 (as taught in NCERT), the State Consumer Commission handles claims between...",
+        "hi": "COPRA 1986 (NCERT के अनुसार) के तहत राज्य उपभोक्ता आयोग कितनी राशि के बीच के दावों को देखता था?"
+      },
+      "options": {
+        "a": {"en": "Rs. 20 lakh and Rs. 1 crore", "hi": "20 लाख रुपये से 1 करोड़ रुपये के बीच"},
+        "b": {"en": "Rs. 1 lakh and Rs. 5 lakh", "hi": "1 लाख रुपये से 5 लाख रुपये के बीच"},
+        "c": {"en": "Above Rs. 10 crore", "hi": "10 करोड़ रुपये से ऊपर"},
+        "d": {"en": "Below Rs. 10,000", "hi": "10,000 रुपये से कम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Under COPRA 1986 (as taught in NCERT), the National Consumer Commission handles claims exceeding...",
+        "hi": "COPRA 1986 (NCERT के अनुसार) के तहत राष्ट्रीय उपभोक्ता आयोग कितनी राशि से अधिक के दावों को देखता था?"
+      },
+      "options": {
+        "a": {"en": "Rs. 1 crore", "hi": "1 करोड़ रुपये से अधिक"},
+        "b": {"en": "Rs. 20 lakh", "hi": "20 लाख रुपये से अधिक"},
+        "c": {"en": "Rs. 5 lakh", "hi": "5 लाख रुपये से अधिक"},
+        "d": {"en": "Rs. 50,000", "hi": "50,000 रुपये से अधिक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "If a case is dismissed at the District Level Consumer Forum, where can the consumer appeal?",
+        "hi": "यदि किसी उपभोक्ता का मुकदमा जिला स्तर के न्यायालय में खारिज हो जाता है, तो वह कहाँ अपील कर सकता है?"
+      },
+      "options": {
+        "a": {"en": "State-level and then National-level courts", "hi": "राज्य स्तर और फिर राष्ट्रीय स्तर के न्यायालयों में"},
+        "b": {"en": "The Gram Panchayat only", "hi": "केवल ग्राम पंचायत में"},
+        "c": {"en": "The local police station only", "hi": "केवल स्थानीय थाने में"},
+        "d": {"en": "Nowhere; appeal is banned", "hi": "कहीं नहीं; अपील पर रोक है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which quality certification mark should a consumer look for when buying electrical appliances and LPG cylinders?",
+        "hi": "विद्युत उपकरण और LPG सिलेंडर खरीदते समय उपभोक्ता को किस गुणवत्ता प्रमाणन चिह्न को देखना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "ISI mark", "hi": "ISI चिह्न"},
+        "b": {"en": "Hallmark", "hi": "हॉलमार्क"},
+        "c": {"en": "Agmark", "hi": "एगमार्क"},
+        "d": {"en": "FPO mark", "hi": "FPO चिह्न"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which quality mark certifies the purity of gold and silver jewellery in India?",
+        "hi": "भारत में सोने और चाँदी के आभूषणों की शुद्धता को कौन सा गुणवत्ता चिह्न प्रमाणित करता है?"
+      },
+      "options": {
+        "a": {"en": "Hallmark", "hi": "हॉलमार्क"},
+        "b": {"en": "ISI mark", "hi": "ISI चिह्न"},
+        "c": {"en": "Agmark", "hi": "एगमार्क"},
+        "d": {"en": "Eco mark", "hi": "इको मार्क"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which certification mark is used for agricultural products like pulses, spices, honey, and edible oils in India?",
+        "hi": "भारत में दालों, मसालों, शहद और खाद्य तेलों जैसे कृषि उत्पादों के लिए किस प्रमाणन चिह्न का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Agmark", "hi": "एगमार्क (Agmark)"},
+        "b": {"en": "Hallmark", "hi": "हॉलमार्क"},
+        "c": {"en": "ISI mark", "hi": "ISI चिह्न"},
+        "d": {"en": "ISBN", "hi": "ISBN"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which two organisations are responsible for developing quality standards and certification in India?",
+        "hi": "भारत में गुणवत्ता मानकों और प्रमाणन को विकसित करने के लिए कौन से दो संगठन जिम्मेदार हैं?"
+      },
+      "options": {
+        "a": {"en": "Bureau of Indian Standards (BIS) and Agmark", "hi": "भारतीय मानक ब्यूरो (BIS) और एगमार्क (Agmark)"},
+        "b": {"en": "RBI and Election Commission", "hi": "RBI और निर्वाचन आयोग"},
+        "c": {"en": "UPSC and NCERT", "hi": "UPSC और NCERT"},
+        "d": {"en": "WHO and UNESCO", "hi": "WHO और UNESCO"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which slogan was widely used in India's government awareness campaign to educate consumers about their rights?",
+        "hi": "उपभोक्ताओं को उनके अधिकारों के प्रति जागरूक करने के लिए भारत के सरकारी अभियान में किस नारे का व्यापक उपयोग किया गया?"
+      },
+      "options": {
+        "a": {"en": "'Jago Grahak Jago'", "hi": "'जागो ग्राहक जागो'"},
+        "b": {"en": "'Do or Die'", "hi": "'करो या मरो'"},
+        "c": {"en": "'Jai Jawan Jai Kisan'", "hi": "'जय जवान जय किसान'"},
+        "d": {"en": "'Back to the Vedas'", "hi": "'वेदों की ओर लौटो'"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Why are rules and regulations required in the marketplace?",
+        "hi": "बाजार में नियमों और विनियमों की आवश्यकता क्यों होती है?"
+      },
+      "options": {
+        "a": {"en": "To protect individual consumers who are often in a weak position against large companies and unfair sellers", "hi": "व्यक्तिगत उपभोक्ताओं की सुरक्षा के लिए जो अक्सर बड़ी कंपनियों और अनुचित विक्रेताओं के सामने कमजोर स्थिति में होते हैं"},
+        "b": {"en": "To allow sellers to sell expired medicines freely", "hi": "विक्रेताओं को समाप्त हो चुकी दवाएँ खुलकर बेचने की अनुमति देने के लिए"},
+        "c": {"en": "To stop consumers from asking for bills", "hi": "उपभोक्ताओं को बिल माँगने से रोकने के लिए"},
+        "d": {"en": "To promote hoarding and black marketing", "hi": "जमाखोरी और कालाबाजारी को बढ़ावा देने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What is the role of 'Consumer Protection Councils' (Consumer Forums) in India?",
+        "hi": "भारत में 'उपभोक्ता संरक्षण परिषदों' (उपभोक्ता मंचों) की क्या भूमिका होती है?"
+      },
+      "options": {
+        "a": {"en": "They guide consumers on how to file cases in consumer courts and sometimes represent individual consumers", "hi": "वे उपभोक्ताओं को न्यायालयों में मुकदमे दर्ज करने का मार्गदर्शन देते हैं और कभी-कभी व्यक्तिगत उपभोक्ता का प्रतिनिधित्व करते हैं"},
+        "b": {"en": "They run private retail malls", "hi": "वे निजी रिटेल मॉल चलाते हैं"},
+        "c": {"en": "They manufacture LPG cylinders", "hi": "वे LPG सिलेंडर बनाते हैं"},
+        "d": {"en": "They print currency notes", "hi": "वे करेंसी नोट छापते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What is a common shortcoming in the consumer redressal process in India?",
+        "hi": "भारत में उपभोक्ता निवारण प्रक्रिया की एक आम कमी क्या है?"
+      },
+      "options": {
+        "a": {"en": "The process can be cumbersome, expensive, and time-consuming, and cash memos are often not issued for small purchases", "hi": "यह प्रक्रिया जटिल, खर्चीली और समय लेने वाली हो सकती है, और छोटी खरीद के लिए अक्सर कैश मेमो नहीं दिए जाते"},
+        "b": {"en": "Consumer courts never accept written complaints", "hi": "उपभोक्ता अदालतें लिखित शिकायतें कभी स्वीकार नहीं करतीं"},
+        "c": {"en": "Every case is settled in 5 minutes", "hi": "हर मामला 5 मिनट में निपट जाता है"},
+        "d": {"en": "There are no consumer laws in India", "hi": "भारत में कोई उपभोक्ता कानून नहीं है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which document serves as essential proof of purchase when filing a complaint in a consumer court?",
+        "hi": "उपभोक्ता न्यायालय में शिकायत दर्ज करते समय खरीद के आवश्यक प्रमाण के रूप में कौन सा दस्तावेज काम आता है?"
+      },
+      "options": {
+        "a": {"en": "Cash memo / bill / receipt", "hi": "कैश मेमो / बिल / रसीद"},
+        "b": {"en": "Newspaper advertisement only", "hi": "केवल अखबार का विज्ञापन"},
+        "c": {"en": "Bus ticket from another city", "hi": "दूसरे शहर का बस टिकट"},
+        "d": {"en": "A handwritten poem", "hi": "एक हस्तलिखित कविता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Which international body coordinates consumer groups worldwide?",
+        "hi": "दुनिया भर के उपभोक्ता समूहों के बीच समन्वय कौन सी अंतर्राष्ट्रीय संस्था करती है?"
+      },
+      "options": {
+        "a": {"en": "Consumers International", "hi": "कंज्यूमर्स इंटरनेशनल"},
+        "b": {"en": "FIFA", "hi": "फीफा (FIFA)"},
+        "c": {"en": "NATO", "hi": "नाटो (NATO)"},
+        "d": {"en": "ISRO", "hi": "इसरो (ISRO)"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which consumer right enables citizens to be heard and represented in consumer courts?",
+        "hi": "कौन सा उपभोक्ता अधिकार नागरिकों को उपभोक्ता न्यायालयों में सुने जाने और प्रतिनिधित्व पाने का अधिकार देता है?"
+      },
+      "options": {
+        "a": {"en": "Right to Represent", "hi": "प्रतिनिधित्व का अधिकार"},
+        "b": {"en": "Right to Safety", "hi": "सुरक्षा का अधिकार"},
+        "c": {"en": "Right to Choose", "hi": "चुनने का अधिकार"},
+        "d": {"en": "Right to Free Travel", "hi": "मुफ्त यात्रा का अधिकार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "When a seller gives less weight than promised or mixes stones in grains, it is an example of...",
+        "hi": "जब कोई विक्रेता बताए गए वजन से कम तौलता है या अनाज में कंकड़ मिलाता है, तो यह किसका उदाहरण है?"
+      },
+      "options": {
+        "a": {"en": "Unfair trade practice / Consumer exploitation", "hi": "अनुचित व्यापार व्यवहार / उपभोक्ता शोषण"},
+        "b": {"en": "Fair pricing policy", "hi": "उचित मूल्य निर्धारण नीति"},
+        "c": {"en": "Consumer awareness", "hi": "उपभोक्ता जागरूकता"},
+        "d": {"en": "Quality certification", "hi": "गुणवत्ता प्रमाणन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which consumer example in NCERT highlights the importance of the 'Right to Choose'?",
+        "hi": "NCERT में उपभोक्ता का कौन सा उदाहरण 'चुनने के अधिकार' के महत्व को उजागर करता है?"
+      },
+      "options": {
+        "a": {"en": "Abirami's case where a coaching institute refused to refund fees for a 2-year course she left after 1 year", "hi": "अबिरामी का मामला जहाँ कोचिंग संस्थान ने 1 वर्ष बाद छोड़े गए 2 वर्षीय कोर्स की फीस लौटाने से मना कर दिया"},
+        "b": {"en": "A farmer buying seeds with cash", "hi": "एक किसान द्वारा नकद में बीज खरीदना"},
+        "c": {"en": "A student reading a library book", "hi": "एक छात्र द्वारा पुस्तकालय की पुस्तक पढ़ना"},
+        "d": {"en": "A family travelling by train", "hi": "एक परिवार द्वारा ट्रेन से यात्रा करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the key responsibility of a consumer in the marketplace?",
+        "hi": "बाजार में एक उपभोक्ता की प्रमुख जिम्मेदारी क्या है?"
+      },
+      "options": {
+        "a": {"en": "Stay alert, check expiry dates/quality marks, insist on cash memos, and speak up against exploitation", "hi": "सतर्क रहना, अंतिम तिथि व गुणवत्ता चिह्न जाँचना, कैश मेमो लेना और शोषण के खिलाफ आवाज उठाना"},
+        "b": {"en": "Pay more than MRP voluntarily", "hi": "अपनी मर्जी से MRP से अधिक भुगतान करना"},
+        "c": {"en": "Throw away bills immediately", "hi": "बिल तुरंत फेंक देना"},
+        "d": {"en": "Ignore ISI and Agmark logos", "hi": "ISI और एगमार्क चिह्नों की अनदेखी करना"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
