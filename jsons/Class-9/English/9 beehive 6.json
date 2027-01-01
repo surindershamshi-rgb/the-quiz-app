@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 6,
+    "chapter_title": "My Childhood",
+    "chapter_title_hindi": "माई चाइल्डहुड (मेरा बचपन)",
+    "subject": "English (Beehive) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Ch6_MyChildhood_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:30:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering A.P.J. Abdul Kalam's childhood, family, friends, school experiences, and themes from My Childhood (Wings of Fire)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Whose autobiography is the chapter 'My Childhood' taken from?",
+        "hi": "'माई चाइल्डहुड' अध्याय किसकी आत्मकथा से लिया गया है?"
+      },
+      "options": {
+        "a": {"en": "Mahatma Gandhi", "hi": "महात्मा गांधी"},
+        "b": {"en": "A.P.J. Abdul Kalam", "hi": "ए.पी.जे. अब्दुल कलाम"},
+        "c": {"en": "Jawaharlal Nehru", "hi": "जवाहरलाल नेहरू"},
+        "d": {"en": "Vikram Sarabhai", "hi": "विक्रम साराभाई"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What is the name of A.P.J. Abdul Kalam's autobiography?",
+        "hi": "ए.पी.जे. अब्दुल कलाम की आत्मकथा का नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "My Experiments with Truth", "hi": "सत्य के साथ मेरे प्रयोग"},
+        "b": {"en": "Wings of Fire", "hi": "विंग्स ऑफ फायर (अग्नि की उड़ान)"},
+        "c": {"en": "Ignited Minds", "hi": "इग्नाइटेड माइंड्स"},
+        "d": {"en": "India 2020", "hi": "इंडिया 2020"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Where was A.P.J. Abdul Kalam born?",
+        "hi": "ए.पी.जे. अब्दुल कलाम का जन्म कहाँ हुआ था?"
+      },
+      "options": {
+        "a": {"en": "Chennai", "hi": "चेन्नई"},
+        "b": {"en": "Rameswaram", "hi": "रामेश्वरम"},
+        "c": {"en": "Madurai", "hi": "मदुरै"},
+        "d": {"en": "Ramanathapuram", "hi": "रामनाथपुरम"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What was the name of Abdul Kalam's father?",
+        "hi": "अब्दुल कलाम के पिता का नाम क्या था?"
+      },
+      "options": {
+        "a": {"en": "Jainulabdeen", "hi": "जैनुलाबदीन"},
+        "b": {"en": "Samsuddin", "hi": "समसुद्दीन"},
+        "c": {"en": "Lakshmana Sastry", "hi": "लक्ष्मण शास्त्री"},
+        "d": {"en": "Ahmed Jallaluddin", "hi": "अहमद जलालुद्दीन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What was the name of Abdul Kalam's mother?",
+        "hi": "अब्दुल कलाम की माँ का नाम क्या था?"
+      },
+      "options": {
+        "a": {"en": "Zohra", "hi": "ज़ोहरा"},
+        "b": {"en": "Ashiamma", "hi": "आशियम्मा"},
+        "c": {"en": "Fatima", "hi": "फातिमा"},
+        "d": {"en": "Amina", "hi": "अमीना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Which street was Kalam's ancestral house located on?",
+        "hi": "कलाम का पैतृक घर किस गली में स्थित था?"
+      },
+      "options": {
+        "a": {"en": "Temple Street", "hi": "टेंपल स्ट्रीट"},
+        "b": {"en": "Mosque Street", "hi": "मॉस्क स्ट्रीट (मस्जिद गली)"},
+        "c": {"en": "Market Street", "hi": "मार्केट स्ट्रीट"},
+        "d": {"en": "Station Road", "hi": "स्टेशन रोड"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What did Abdul Kalam inherit from his father?",
+        "hi": "अब्दुल कलाम को अपने पिता से विरासत में क्या मिला?"
+      },
+      "options": {
+        "a": {"en": "Great wealth", "hi": "अत्यधिक धन"},
+        "b": {"en": "Honesty and self-discipline", "hi": "ईमानदारी और आत्म-अनुशासन"},
+        "c": {"en": "Faith in goodness", "hi": "अच्छाई में विश्वास"},
+        "d": {"en": "A large business", "hi": "एक बड़ा व्यवसाय"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What did Abdul Kalam inherit from his mother?",
+        "hi": "अब्दुल कलाम को अपनी माँ से विरासत में क्या मिला?"
+      },
+      "options": {
+        "a": {"en": "Strict discipline", "hi": "सख्त अनुशासन"},
+        "b": {"en": "Faith in goodness and deep kindness", "hi": "अच्छाई में विश्वास और गहरी दयालुता"},
+        "c": {"en": "Scientific knowledge", "hi": "वैज्ञानिक ज्ञान"},
+        "d": {"en": "Political skills", "hi": "राजनीतिक कौशल"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "In which year did the Second World War break out, when Kalam was eight years old?",
+        "hi": "द्वितीय विश्व युद्ध किस वर्ष शुरू हुआ था, जब कलाम आठ वर्ष के थे?"
+      },
+      "options": {
+        "a": {"en": "1935", "hi": "1935"},
+        "b": {"en": "1939", "hi": "1939"},
+        "c": {"en": "1942", "hi": "1942"},
+        "d": {"en": "1945", "hi": "1945"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What suddenly had a great demand in the market during the Second World War?",
+        "hi": "द्वितीय विश्व युद्ध के दौरान बाजार में किस चीज़ की अचानक भारी माँग बढ़ गई थी?"
+      },
+      "options": {
+        "a": {"en": "Rice", "hi": "चावल"},
+        "b": {"en": "Tamarind seeds", "hi": "इमली के बीज"},
+        "c": {"en": "Coconuts", "hi": "नारियल"},
+        "d": {"en": "Cotton", "hi": "कपास"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "How much did Kalam earn by selling a day's collection of tamarind seeds to a provision shop?",
+        "hi": "किराने की दुकान पर एक दिन के इमली के बीज बेचकर कलाम ने कितना कमाया?"
+      },
+      "options": {
+        "a": {"en": "One rupee", "hi": "एक रुपया"},
+        "b": {"en": "One anna", "hi": "एक आना"},
+        "c": {"en": "Five annas", "hi": "पाँच आने"},
+        "d": {"en": "Two annas", "hi": "दो आने"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What was the name of the newspaper that Kalam's cousin Samsuddin distributed in Rameswaram?",
+        "hi": "रामेश्वरम में कलाम के चचेरे भाई समसुद्दीन किस अखबार का वितरण करते थे?"
+      },
+      "options": {
+        "a": {"en": "The Hindu", "hi": "द हिंदू"},
+        "b": {"en": "Dinamani", "hi": "दिनामणि"},
+        "c": {"en": "Times of India", "hi": "टाइम्स ऑफ इंडिया"},
+        "d": {"en": "Indian Express", "hi": "इंडियन एक्सप्रेस"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "How did Abdul Kalam earn his very first wages?",
+        "hi": "अब्दुल कलाम ने अपनी सबसे पहली कमाई (मजदूरी) कैसे की?"
+      },
+      "options": {
+        "a": {"en": "By selling tamarind seeds", "hi": "इमली के बीज बेचकर"},
+        "b": {"en": "By helping his cousin Samsuddin catch bundles of newspapers", "hi": "अपने चचेरे भाई समसुद्दीन को अखबारों के बंडल पकड़ने में मदद करके"},
+        "c": {"en": "By working in a shop", "hi": "एक दुकान में काम करके"},
+        "d": {"en": "By teaching younger kids", "hi": "छोटे बच्चों को पढ़ाकर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Who was Abdul Kalam's brother-in-law who told him stories about the Second World War?",
+        "hi": "अब्दुल कलाम के जीजा (बहनोई) कौन थे जो उन्हें द्वितीय विश्व युद्ध की कहानियाँ सुनाते थे?"
+      },
+      "options": {
+        "a": {"en": "Samsuddin", "hi": "समसुद्दीन"},
+        "b": {"en": "Jallaluddin", "hi": "जलालुद्दीन"},
+        "c": {"en": "Ramanadha Sastry", "hi": "रामनाथ शास्त्री"},
+        "d": {"en": "Aravindan", "hi": "अरविंदन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Who were the three close friends of Abdul Kalam in his childhood?",
+        "hi": "बचपन में अब्दुल कलाम के तीन घनिष्ठ मित्र कौन थे?"
+      },
+      "options": {
+        "a": {"en": "Ramanadha Sastry, Aravindan, and Sivaprakasan", "hi": "रामनाथ शास्त्री, अरविंदन और शिवप्रकाशन"},
+        "b": {"en": "Samsuddin, Jallaluddin, and Ramanadha", "hi": "समसुद्दीन, जलालुद्दीन और रामनाथ"},
+        "c": {"en": "Ramesh, Suresh, and Aravindan", "hi": "रमेश, सुरेश और अरविंदन"},
+        "d": {"en": "Sivaprakasan, Ramesh, and Jallaluddin", "hi": "शिवप्रकाशन, रमेश और जलालुद्दीन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Who was Ramanadha Sastry's father?",
+        "hi": "रामनाथ शास्त्री के पिता कौन थे?"
+      },
+      "options": {
+        "a": {"en": "Sivasubramania Iyer", "hi": "शिवसुब्रमण्यम अय्यर"},
+        "b": {"en": "Pakshi Lakshmana Sastry", "hi": "पक्षी लक्ष्मण शास्त्री"},
+        "c": {"en": "The school headmaster", "hi": "स्कूल के प्रधानाध्यापक"},
+        "d": {"en": "A railway officer", "hi": "एक रेलवे अधिकारी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What business did Aravindan go into when he grew up?",
+        "hi": "बड़े होकर अरविंदन किस व्यवसाय में गए?"
+      },
+      "options": {
+        "a": {"en": "Catering contractor for railways", "hi": "रेलवे के लिए कैटरिंग ठेकेदार"},
+        "b": {"en": "Arranging transport for visiting pilgrims", "hi": "तीर्थयात्रियों के लिए परिवहन की व्यवस्था करना"},
+        "c": {"en": "Priesthood in the temple", "hi": "मंदिर में पुजारी"},
+        "d": {"en": "Teaching science", "hi": "विज्ञान पढ़ाना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What did Sivaprakasan become when he grew up?",
+        "hi": "बड़े होकर शिवप्रकाशन क्या बने?"
+      },
+      "options": {
+        "a": {"en": "A doctor", "hi": "एक डॉक्टर"},
+        "b": {"en": "A catering contractor for the Southern Railways", "hi": "दक्षिणी रेलवे के लिए एक कैटरिंग ठेकेदार"},
+        "c": {"en": "A scientist", "hi": "एक वैज्ञानिक"},
+        "d": {"en": "A journalist", "hi": "एक पत्रकार"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "During which annual event did Kalam's family arrange boats with a special platform for carrying idols?",
+        "hi": "किस वार्षिक उत्सव के दौरान कलाम का परिवार मूर्तियों को ले जाने के लिए विशेष मंच वाली नावें व्यवस्थित करता था?"
+      },
+      "options": {
+        "a": {"en": "Diwali", "hi": "दिवाली"},
+        "b": {"en": "Shri Sita Rama Kalyanam ceremony", "hi": "श्री सीता राम कल्याणम समारोह"},
+        "c": {"en": "Pongal", "hi": "पोंगल"},
+        "d": {"en": "Navaratri", "hi": "नवरात्रि"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What made Abdul Kalam easily identifiable as a Muslim boy in the fifth standard?",
+        "hi": "पाँचवीं कक्षा में अब्दुल कलाम की एक मुस्लिम लड़के के रूप में पहचान किस चीज़ से होती थी?"
+      },
+      "options": {
+        "a": {"en": "His school bag", "hi": "उनका स्कूल बैग"},
+        "b": {"en": "A cap which marked him as a Muslim", "hi": "एक टोपी जो उन्हें मुस्लिम के रूप में चिह्नित करती थी"},
+        "c": {"en": "His shoes", "hi": "उनके जूते"},
+        "d": {"en": "His sacred thread", "hi": "उनका पवित्र धागा (जनेऊ)"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Why did the new teacher ask Abdul Kalam to go and sit on the back bench?",
+        "hi": "नए शिक्षक ने अब्दुल कलाम को पीछे की बेंच पर जाकर बैठने के लिए क्यों कहा?"
+      },
+      "options": {
+        "a": {"en": "Because Kalam was talking in class", "hi": "क्योंकि कलाम कक्षा में बातें कर रहे थे"},
+        "b": {"en": "Because he could not stomach a Hindu priest's son sitting with a Muslim boy", "hi": "क्योंकि वह एक हिंदू पुजारी के बेटे को एक मुस्लिम लड़के के साथ बैठा नहीं देख सका"},
+        "c": {"en": "Because Kalam came late", "hi": "क्योंकि कलाम देर से आए थे"},
+        "d": {"en": "Because Kalam forgot his homework", "hi": "क्योंकि कलाम अपना होमवर्क भूल गए थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "How did Ramanadha Sastry react when Kalam was shifted to the last row?",
+        "hi": "जब कलाम को आखिरी पंक्ति में भेज दिया गया तो रामनाथ शास्त्री की क्या प्रतिक्रिया थी?"
+      },
+      "options": {
+        "a": {"en": "He laughed", "hi": "वह हँसने लगे"},
+        "b": {"en": "He looked utterly downcast and wept", "hi": "वह बहुत उदास हो गए और रोने लगे"},
+        "c": {"en": "He left the school immediately", "hi": "उन्होंने तुरंत स्कूल छोड़ दिया"},
+        "d": {"en": "He did not care", "hi": "उन्हें कोई परवाह नहीं हुई"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Who summoned the new teacher and warned him not to spread social inequality and communal intolerance?",
+        "hi": "नए शिक्षक को किसने बुलाया और सामाजिक असमानता व सांप्रदायिक असहिष्णुता न फैलाने की चेतावनी दी?"
+      },
+      "options": {
+        "a": {"en": "Abdul Kalam's father", "hi": "अब्दुल कलाम के पिता"},
+        "b": {"en": "Pakshi Lakshmana Sastry", "hi": "पक्षी लक्ष्मण शास्त्री"},
+        "c": {"en": "Sivasubramania Iyer", "hi": "शिवसुब्रमण्यम अय्यर"},
+        "d": {"en": "The District Collector", "hi": "जिला कलेक्टर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Who was Kalam's science teacher in school?",
+        "hi": "स्कूल में कलाम के विज्ञान शिक्षक कौन थे?"
+      },
+      "options": {
+        "a": {"en": "Pakshi Lakshmana Sastry", "hi": "पक्षी लक्ष्मण शास्त्री"},
+        "b": {"en": "Sivasubramania Iyer", "hi": "शिवसुब्रमण्यम अय्यर"},
+        "c": {"en": "Ramanadha Sastry", "hi": "रामनाथ शास्त्री"},
+        "d": {"en": "Jainulabdeen", "hi": "जैनुलाबदीन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Why did Sivasubramania Iyer's wife refuse to serve Abdul Kalam in her kitchen the first time?",
+        "hi": "शिवसुब्रमण्यम अय्यर की पत्नी ने पहली बार अपनी रसोई में अब्दुल कलाम को खाना परोसने से क्यों मना कर दिया?"
+      },
+      "options": {
+        "a": {"en": "Because she was busy cooking", "hi": "क्योंकि वह खाना बनाने में व्यस्त थीं"},
+        "b": {"en": "Because she was horrified at the idea of a Muslim boy dining in her ritually pure kitchen", "hi": "क्योंकि वह अपनी धार्मिक रूप से शुद्ध रसोई में एक मुस्लिम लड़के के भोजन करने के विचार से डर गई थीं"},
+        "c": {"en": "Because there was not enough food", "hi": "क्योंकि पर्याप्त खाना नहीं था"},
+        "d": {"en": "Because Kalam did not like the food", "hi": "क्योंकि कलाम को खाना पसंद नहीं था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What did Sivasubramania Iyer tell Kalam when he invited him to dinner again the next weekend?",
+        "hi": "जब शिवसुब्रमण्यम अय्यर ने कलाम को अगले सप्ताहांत फिर से खाने पर बुलाया, तो उन्होंने कलाम से क्या कहा?"
+      },
+      "options": {
+        "a": {"en": "Don't come again", "hi": "दोबारा मत आना"},
+        "b": {"en": "Once you decide to change the system, such problems have to be confronted", "hi": "एक बार जब आप व्यवस्था को बदलने का निर्णय ले लेते हैं, तो ऐसी समस्याओं का सामना करना पड़ता है"},
+        "c": {"en": "Bring your own plate", "hi": "अपनी थाली खुद लाना"},
+        "d": {"en": "Ask your father for permission", "hi": "अपने पिता से अनुमति लो"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What happened when Abdul Kalam visited Sivasubramania Iyer's house the second time?",
+        "hi": "जब अब्दुल कलाम दूसरी बार शिवसुब्रमण्यम अय्यर के घर गए तो क्या हुआ?"
+      },
+      "options": {
+        "a": {"en": "His wife refused again", "hi": "उनकी पत्नी ने फिर मना कर दिया"},
+        "b": {"en": "His wife took Kalam inside her kitchen and served him food with her own hands", "hi": "उनकी पत्नी कलाम को अपनी रसोई के अंदर ले गईं और अपने हाथों से खाना परोसा"},
+        "c": {"en": "He ate outside in the garden", "hi": "उसने बाहर बगीचे में खाना खाया"},
+        "d": {"en": "Nobody was home", "hi": "घर पर कोई नहीं था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Where did Kalam ask his father for permission to go for higher studies?",
+        "hi": "कलाम ने अपने पिता से उच्च शिक्षा के लिए कहाँ जाने की अनुमति माँगी?"
+      },
+      "options": {
+        "a": {"en": "Chennai", "hi": "चेन्नई"},
+        "b": {"en": "District headquarters in Ramanathapuram", "hi": "रामनाथपुरम में जिला मुख्यालय"},
+        "c": {"en": "Delhi", "hi": "दिल्ली"},
+        "d": {"en": "Bengaluru", "hi": "बेंगलुरु"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which bird did Kalam's father use as an example while allowing him to leave home?",
+        "hi": "कलाम को घर छोड़ने की अनुमति देते समय उनके पिता ने किस पक्षी का उदाहरण दिया?"
+      },
+      "options": {
+        "a": {"en": "Eagle", "hi": "गरुड़ (Eagle)"},
+        "b": {"en": "Seagull", "hi": "समुद्री पक्षी (Seagull)"},
+        "c": {"en": "Pigeon", "hi": "कबूतर"},
+        "d": {"en": "Sparrow", "hi": "गौरैया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Whose lines did Kalam's father quote to his hesitant wife when Kalam was leaving?",
+        "hi": "जब कलाम जा रहे थे, तो उनके पिता ने अपनी हिचकिचाती पत्नी को किसकी पंक्तियाँ सुनाईं?"
+      },
+      "options": {
+        "a": {"en": "Rabindranath Tagore", "hi": "रवींद्रनाथ टैगोर"},
+        "b": {"en": "Khalil Gibran", "hi": "खलील जिब्रान"},
+        "c": {"en": "Robert Frost", "hi": "रॉबर्ट फ्रॉस्ट"},
+        "d": {"en": "William Wordsworth", "hi": "विलियम वर्ड्सवर्थ"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
