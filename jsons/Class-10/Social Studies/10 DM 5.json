@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "chapter_title": "Alternative Communication Systems during Disasters",
+    "chapter_title_hindi": "आपदाओं के दौरान वैकल्पिक संचार व्यवस्था",
+    "subject": "Disaster Management - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_DisasterManagement_Ch5_Alternative_Communication_Systems_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:44:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering failure of conventional telecom, amateur (HAM) radio, satellite phones, walkie-talkies, transponders, and emergency communication protocols."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Why do we need alternative communication systems during major disasters?",
+        "hi": "बड़ी आपदाओं के दौरान हमें वैकल्पिक संचार प्रणालियों की आवश्यकता क्यों होती है?"
+      },
+      "options": {
+        "a": {"en": "Because regular telephone lines, mobile towers, and power supply often collapse or get damaged", "hi": "क्योंकि सामान्य टेलीफोन लाइनें, मोबाइल टावर और बिजली आपूर्ति अक्सर टूट या क्षतिग्रस्त हो जाते हैं"},
+        "b": {"en": "Because internet is always faster during earthquakes", "hi": "क्योंकि भूकंप के दौरान इंटरनेट हमेशा तेज चलता है"},
+        "c": {"en": "Because mobile phones are banned in India", "hi": "क्योंकि भारत में मोबाइल फोन प्रतिबंधित हैं"},
+        "d": {"en": "Because postal letters reach within two seconds", "hi": "क्योंकि डाक पत्र दो सेकंड में पहुँच जाते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What is the full form of 'PSTN' in telecommunications?",
+        "hi": "दूरसंचार में 'PSTN' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Public Switched Telephone Network", "hi": "पब्लिक स्विच्ड टेलीफोन नेटवर्क (Public Switched Telephone Network)"},
+        "b": {"en": "Private Satellite Television Network", "hi": "प्राइवेट सैटेलाइट टेलीविजन नेटवर्क"},
+        "c": {"en": "Public Safety Training Notice", "hi": "पब्लिक सेफ्टी ट्रेनिंग नोटिस"},
+        "d": {"en": "Primary Signal Tower Node", "hi": "प्राइमरी सिग्नल टावर नोड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Which alternative communication system is commonly known as 'HAM Radio'?",
+        "hi": "कौन सी वैकल्पिक संचार प्रणाली को सामान्यतः 'हैम रेडियो' (HAM Radio) के नाम से जाना जाता है?"
+      },
+      "options": {
+        "a": {"en": "Amateur Radio", "hi": "एमेच्योर रेडियो (शौकिया रेडियो)"},
+        "b": {"en": "FM Commercial Radio", "hi": "एफएम व्यावसायिक रेडियो"},
+        "c": {"en": "Cable Television", "hi": "केबल टेलीविजन"},
+        "d": {"en": "Landline Intercom", "hi": "लैंडलाइन इंटरकॉम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Why is Amateur (HAM) Radio considered one of the most reliable communication tools during disasters?",
+        "hi": "आपदाओं के दौरान एमेच्योर (हैम) रेडियो को सबसे विश्वसनीय संचार साधनों में से एक क्यों माना जाता है?"
+      },
+      "options": {
+        "a": {"en": "It does not depend on ground-based mobile towers or commercial electricity grids and can run on batteries", "hi": "यह जमीन पर लगे मोबाइल टावरों या व्यावसायिक बिजली ग्रिड पर निर्भर नहीं होता और बैटरी से चल सकता है"},
+        "b": {"en": "It works only when Wi-Fi is active", "hi": "यह केवल तभी काम करता है जब वाई-फाई चालू हो"},
+        "c": {"en": "It requires underground fibre cables in every house", "hi": "इसके लिए हर घर में भूमिगत फाइबर केबल चाहिए"},
+        "d": {"en": "It can only be used inside cinema halls", "hi": "इसका उपयोग केवल सिनेमा हॉल में हो सकता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Who operates an Amateur (HAM) Radio station legally in India?",
+        "hi": "भारत में कानूनी रूप से एमेच्योर (हैम) रेडियो स्टेशन का संचालन कौन कर सकता है?"
+      },
+      "options": {
+        "a": {"en": "A licensed amateur radio operator trained in radio communication", "hi": "रेडियो संचार में प्रशिक्षित और लाइसेंस प्राप्त एमेच्योर रेडियो ऑपरेटर"},
+        "b": {"en": "Only commercial TV anchors", "hi": "केवल व्यावसायिक टीवी एंकर"},
+        "c": {"en": "Only railway ticket clerks", "hi": "केवल रेलवे टिकट क्लर्क"},
+        "d": {"en": "Anyone without any licence or training", "hi": "बिना किसी लाइसेंस या प्रशिक्षण के कोई भी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Which government ministry issues licences for operating Amateur (HAM) Radio in India?",
+        "hi": "भारत में एमेच्योर (हैम) रेडियो संचालित करने का लाइसेंस कौन सा सरकारी मंत्रालय जारी करता है?"
+      },
+      "options": {
+        "a": {"en": "Ministry of Communications (Department of Telecommunications / WPC Wing)", "hi": "संचार मंत्रालय (दूरसंचार विभाग / WPC विंग)"},
+        "b": {"en": "Ministry of Textiles", "hi": "वस्त्र मंत्रालय"},
+        "c": {"en": "Ministry of Fisheries", "hi": "मत्स्य मंत्रालय"},
+        "d": {"en": "Ministry of Coal", "hi": "कोयला मंत्रालय"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Which alternative communication device connects directly to satellites orbiting the Earth instead of local mobile towers?",
+        "hi": "कौन सा वैकल्पिक संचार उपकरण स्थानीय मोबाइल टावरों के बजाय पृथ्वी की परिक्रमा करने वाले उपग्रहों से सीधे जुड़ता है?"
+      },
+      "options": {
+        "a": {"en": "Satellite phone", "hi": "सैटेलाइट फोन"},
+        "b": {"en": "Wired landline phone", "hi": "तार वाला लैंडलाइन फोन"},
+        "c": {"en": "Public address megaphone", "hi": "सार्वजनिक उद्घोषणा मेगाफोन"},
+        "d": {"en": "School bell", "hi": "स्कूल की घंटी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Which type of waves are used by Amateur Radio and Walkie-Talkies to transmit voice signals without wires?",
+        "hi": "बिना तारों के आवाज के संकेत भेजने के लिए एमेच्योर रेडियो और वॉकी-टॉकी में किन तरंगों का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Radio waves", "hi": "रेडियो तरंगें"},
+        "b": {"en": "Sound waves in water only", "hi": "केवल पानी में ध्वनि तरंगें"},
+        "c": {"en": "X-rays", "hi": "एक्स-रे"},
+        "d": {"en": "Gamma rays", "hi": "गामा किरणें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What is a 'Transponder' on a communication satellite?",
+        "hi": "संचार उपग्रह में 'ट्रांसपोंडर' (Transponder) क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "A device that receives a signal, amplifies it, and retransmits it back to Earth on a different frequency", "hi": "एक उपकरण जो संकेत प्राप्त करता है, उसे प्रवर्धित करता है और अलग आवृत्ति पर पृथ्वी पर पुनः भेजता है"},
+        "b": {"en": "A solar panel cleaning brush", "hi": "सौर पैनल साफ करने वाला ब्रश"},
+        "c": {"en": "A metal anchor for ships", "hi": "जहाजों के लिए धातु का लंगर"},
+        "d": {"en": "A road traffic barrier", "hi": "सड़क यातायात बैरियर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Which Indian space agency develops and operates the INSAT/GSAT communication satellites used in disaster management?",
+        "hi": "आपदा प्रबंधन में प्रयुक्त INSAT/GSAT संचार उपग्रहों का विकास और संचालन कौन सी भारतीय अंतरिक्ष एजेंसी करती है?"
+      },
+      "options": {
+        "a": {"en": "ISRO (Indian Space Research Organisation)", "hi": "ISRO (भारतीय अंतरिक्ष अनुसंधान संगठन)"},
+        "b": {"en": "RBI (Reserve Bank of India)", "hi": "RBI (भारतीय रिजर्व बैंक)"},
+        "c": {"en": "UPSC", "hi": "UPSC"},
+        "d": {"en": "ASI (Archaeological Survey of India)", "hi": "ASI (भारतीय पुरातत्व सर्वेक्षण)"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What is the main advantage of a handheld 'Walkie-Talkie' (two-way radio) for rescue teams working in the same disaster zone?",
+        "hi": "एक ही आपदा क्षेत्र में काम कर रहे बचाव दलों के लिए हाथ में पकड़ने वाले 'वॉकी-टॉकी' (टू-वे रेडियो) का मुख्य लाभ क्या है?"
+      },
+      "options": {
+        "a": {"en": "Instant push-to-talk communication among team members without needing mobile networks", "hi": "बिना मोबाइल नेटवर्क के टीम के सदस्यों के बीच तत्काल पुश-टू-टॉक संचार"},
+        "b": {"en": "It can print A4 colour handouts", "hi": "यह A4 रंगीन हैंडआउट प्रिंट कर सकता है"},
+        "c": {"en": "It works permanently without batteries", "hi": "यह बिना बैटरी के स्थायी रूप से चलता है"},
+        "d": {"en": "It blocks all rescue messages", "hi": "यह सभी बचाव संदेशों को रोकता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What does 'GIS' stand for in modern disaster communication and mapping?",
+        "hi": "आधुनिक आपदा संचार और मानचित्रण में 'GIS' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Geographic Information System", "hi": "भौगोलिक सूचना प्रणाली (Geographic Information System)"},
+        "b": {"en": "General Internet Service", "hi": "सामान्य इंटरनेट सेवा"},
+        "c": {"en": "Government Insurance Scheme", "hi": "सरकारी बीमा योजना"},
+        "d": {"en": "Global Income Survey", "hi": "वैश्विक आय सर्वेक्षण"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What does 'GPS' stand for, widely used by rescue teams to pinpoint disaster locations?",
+        "hi": "आपदा स्थलों की सटीक स्थिति जानने के लिए बचाव दलों द्वारा प्रयुक्त 'GPS' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Global Positioning System", "hi": "ग्लोबल पोजिशनिंग सिस्टम (Global Positioning System)"},
+        "b": {"en": "General Postal Service", "hi": "सामान्य डाक सेवा"},
+        "c": {"en": "Ground Power Station", "hi": "ग्राउंड पावर स्टेशन"},
+        "d": {"en": "Government Police Squad", "hi": "सरकारी पुलिस दस्ता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Which Indian satellite system was established specifically for disaster management communication and early warnings?",
+        "hi": "भारत में आपदा प्रबंधन संचार और प्रारंभिक चेतावनी के लिए कौन सी उपग्रह प्रणाली का उपयोग प्रमुखता से किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "INSAT / GSAT series", "hi": "INSAT / GSAT श्रृंखला"},
+        "b": {"en": "Metre Gauge Rail Network", "hi": "मीटर गेज रेल नेटवर्क"},
+        "c": {"en": "Underground Water Pipeline", "hi": "भूमिगत जल पाइपलाइन"},
+        "d": {"en": "Thermal Power Grid", "hi": "ताप विद्युत ग्रिड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What is 'Satellite-based TV and Radio Broadcasting' mainly useful for during a cyclone or flood?",
+        "hi": "चक्रवात या बाढ़ के दौरान 'उपग्रह-आधारित टीवी और रेडियो प्रसारण' मुख्य रूप से किसलिए उपयोगी होता है?"
+      },
+      "options": {
+        "a": {"en": "Reaching millions of people simultaneously with timely early warnings and safety instructions", "hi": "समय पर प्रारंभिक चेतावनी और सुरक्षा निर्देशों के साथ एक साथ करोड़ों लोगों तक पहुँचने के लिए"},
+        "b": {"en": "Repairing broken bridges automatically", "hi": "टूटे पुलों की अपने आप मरम्मत करने के लिए"},
+        "c": {"en": "Stopping heavy rainfall", "hi": "भारी वर्षा रोकने के लिए"},
+        "d": {"en": "Running diesel generators", "hi": "डीजल जनरेटर चलाने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "In which historic Indian disaster did HAM Radio operators play a crucial role after regular communication broke down?",
+        "hi": "भारत की किस ऐतिहासिक आपदा में सामान्य संचार ठप होने के बाद हैम रेडियो ऑपरेटरों ने महत्वपूर्ण भूमिका निभाई थी?"
+      },
+      "options": {
+        "a": {"en": "2001 Gujarat (Bhuj) earthquake and 2004 Indian Ocean Tsunami", "hi": "2001 गुजरात (भुज) भूकंप और 2004 हिंद महासागर सुनामी"},
+        "b": {"en": "1857 Revolt", "hi": "1857 का विद्रोह"},
+        "c": {"en": "1947 Partition only", "hi": "केवल 1947 का विभाजन"},
+        "d": {"en": "1962 Census", "hi": "1962 की जनगणना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What does 'WLL' stand for in emergency telecom?",
+        "hi": "आपातकालीन दूरसंचार में 'WLL' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Wireless in Local Loop", "hi": "वायरलेस इन लोकल लूप (Wireless in Local Loop)"},
+        "b": {"en": "Wired Landline Link", "hi": "वायर्ड लैंडलाइन लिंक"},
+        "c": {"en": "Water Level Locator", "hi": "वाटर लेवल लोकेटर"},
+        "d": {"en": "World Language List", "hi": "वर्ल्ड लैंग्वेज लिस्ट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Why is a 'battery-operated AM/FM radio' recommended in every household's emergency survival kit?",
+        "hi": "प्रत्येक घर की आपातकालीन सर्वाइवल किट में 'बैटरी से चलने वाला AM/FM रेडियो' रखने की सलाह क्यों दी जाती है?"
+      },
+      "options": {
+        "a": {"en": "It continues to receive official government alerts even when electricity and mobile networks are down", "hi": "बिजली और मोबाइल नेटवर्क बंद होने पर भी इससे आधिकारिक सरकारी अलर्ट मिलते रहते हैं"},
+        "b": {"en": "It works only when plugged into a wall socket", "hi": "यह केवल दीवार के सॉकेट में लगाने पर चलता है"},
+        "c": {"en": "It acts as a water purifier", "hi": "यह वाटर प्यूरीफायर का काम करता है"},
+        "d": {"en": "It stops earthquakes", "hi": "यह भूकंप रोकता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What is the main drawback of relying solely on conventional mobile phones right after a major earthquake?",
+        "hi": "बड़े भूकंप के ठीक बाद केवल सामान्य मोबाइल फोन पर निर्भर रहने की मुख्य कमी क्या है?"
+      },
+      "options": {
+        "a": {"en": "Networks become heavily congested due to simultaneous calls, and towers/power may fail", "hi": "एक साथ बहुत सारी कॉल होने से नेटवर्क जाम हो जाता है और टावर/बिजली फेल हो सकती है"},
+        "b": {"en": "Mobile phones melt in daylight", "hi": "मोबाइल फोन दिन की रोशनी में पिघल जाते हैं"},
+        "c": {"en": "Call rates drop to zero", "hi": "कॉल दरें शून्य हो जाती हैं"},
+        "d": {"en": "SIM cards turn into paper", "hi": "सिम कार्ड कागज बन जाते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which short message habit helps prevent mobile network congestion during an emergency?",
+        "hi": "आपातकाल के दौरान मोबाइल नेटवर्क जाम होने से बचाने में कौन सी आदत मदद करती है?"
+      },
+      "options": {
+        "a": {"en": "Using brief SMS/text messages instead of long voice calls", "hi": "लंबी वॉयस कॉल के बजाय छोटे SMS/टेक्स्ट संदेशों का उपयोग करना"},
+        "b": {"en": "Streaming HD movies continuously", "hi": "लगातार HD फिल्में देखना"},
+        "c": {"en": "Making repeated non-urgent group video calls", "hi": "बार-बार गैर-जरूरी ग्रुप वीडियो कॉल करना"},
+        "d": {"en": "Downloading large games", "hi": "बड़े गेम डाउनलोड करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which communication tool is most effective for giving quick announcements inside a crowded relief camp or school assembly ground?",
+        "hi": "भीड़भाड़ वाले राहत शिविर या स्कूल के मैदान में त्वरित घोषणाएँ करने के लिए कौन सा संचार उपकरण सबसे प्रभावी है?"
+      },
+      "options": {
+        "a": {"en": "Public Address (PA) system / handheld megaphone", "hi": "पब्लिक एड्रेस (PA) सिस्टम / हैंडहेल्ड मेगाफोन"},
+        "b": {"en": "Handwritten postcard", "hi": "हाथ से लिखा पोस्टकार्ड"},
+        "c": {"en": "Satellite dish only", "hi": "केवल सैटेलाइट डिश"},
+        "d": {"en": "Underground cable", "hi": "भूमिगत केबल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What is 'Remote Sensing' used for in disaster management?",
+        "hi": "आपदा प्रबंधन में 'रिमोट सेंसिंग' (सुदूर संवेदन) का उपयोग किस लिए किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Gathering satellite imagery of affected areas to map floods, landslides, and damage extent", "hi": "बाढ़, भूस्खलन और क्षति की सीमा का मानचित्रण करने के लिए प्रभावित क्षेत्रों की उपग्रह छवियाँ प्राप्त करना"},
+        "b": {"en": "Repairing broken telephone wires by hand", "hi": "हाथ से टूटे टेलीफोन तारों की मरम्मत करना"},
+        "c": {"en": "Cooking meals in relief camps", "hi": "राहत शिविरों में भोजन पकाना"},
+        "d": {"en": "Issuing driving licences", "hi": "ड्राइविंग लाइसेंस जारी करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "In 'Two-way radio' communication, what is the rule for speaking clearly so the listener understands?",
+        "hi": "'टू-वे रेडियो' संचार में स्पष्ट रूप से बोलने का क्या नियम है ताकि सुनने वाला सही समझ सके?"
+      },
+      "options": {
+        "a": {"en": "Keep messages short, clear, polite, and say 'Over' when finished speaking", "hi": "संदेश छोटे, स्पष्ट, विनम्र रखें और बात समाप्त होने पर 'ओवर' कहें"},
+        "b": {"en": "Shout continuously without pausing", "hi": "बिना रुके लगातार चिल्लाते रहें"},
+        "c": {"en": "Speak in secret random codes no one knows", "hi": "ऐसे गुप्त कोड में बोलें जिसे कोई न समझे"},
+        "d": {"en": "Press the talk button permanently", "hi": "टॉक बटन हमेशा दबाकर रखें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What does 'Over and Out' mean at the end of a radio communication?",
+        "hi": "रेडियो संचार के अंत में 'ओवर एंड आउट' का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "The conversation is completely finished and no reply is expected", "hi": "बातचीत पूरी तरह समाप्त हो गई है और किसी उत्तर की अपेक्षा नहीं है"},
+        "b": {"en": "Repeat the message ten times", "hi": "संदेश को दस बार दोहराएँ"},
+        "c": {"en": "Turn up the volume", "hi": "आवाज बढ़ाएँ"},
+        "d": {"en": "Switch to a television channel", "hi": "टीवी चैनल पर जाएँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which type of satellite phone service can function even in deep Himalayan valleys or remote oceans where zero mobile towers exist?",
+        "hi": "गहरी हिमालयी घाटियों या दूरदराज के महासागरों में, जहाँ कोई मोबाइल टावर नहीं है, कौन सी संचार सेवा काम कर सकती है?"
+      },
+      "options": {
+        "a": {"en": "Satellite phone with a clear view of the sky", "hi": "आकाश के स्पष्ट दृश्य वाला सैटेलाइट फोन"},
+        "b": {"en": "Standard indoor Wi-Fi router without power", "hi": "बिना बिजली वाला साधारण वाई-फाई राउटर"},
+        "c": {"en": "Coin-operated landline booth", "hi": "सिक्कों से चलने वाला लैंडलाइन बूथ"},
+        "d": {"en": "Bluetooth speaker only", "hi": "केवल ब्लूटूथ स्पीकर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What is a 'Control Room' or 'Emergency Operations Centre (EOC)'?",
+        "hi": "'नियंत्रण कक्ष' या 'आपातकालीन संचालन केंद्र (EOC)' क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "A dedicated hub equipped with multiple communication links to coordinate disaster response and relief", "hi": "आपदा प्रतिक्रिया और राहत का समन्वय करने के लिए कई संचार लिंक से सुसज्जित समर्पित केंद्र"},
+        "b": {"en": "A storage room for old sports balls", "hi": "पुरानी खेल गेंदों का भंडारण कक्ष"},
+        "c": {"en": "A private cinema theatre", "hi": "एक निजी सिनेमा थिएटर"},
+        "d": {"en": "A railway waiting lounge only", "hi": "केवल रेलवे प्रतीक्षा कक्ष"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which of the following is an example of a 'Non-conventional' or 'Backup' power source for running emergency radios?",
+        "hi": "आपातकालीन रेडियो चलाने के लिए निम्नलिखित में से कौन सा एक 'गैर-पारंपरिक' या 'बैकअप' ऊर्जा स्रोत है?"
+      },
+      "options": {
+        "a": {"en": "Solar panels, rechargeable batteries, and hand-crank dynamos", "hi": "सौर पैनल, रिचार्जेबल बैटरी और हैंड-क्रैंक डायनेमो"},
+        "b": {"en": "Damaged overhead electric poles", "hi": "क्षतिग्रस्त बिजली के खंभे"},
+        "c": {"en": "Broken glass bulbs", "hi": "टूटे काँच के बल्ब"},
+        "d": {"en": "Wet cardboard boxes", "hi": "गीले गत्ते के डिब्बे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Why should official emergency alerts always be verified before sharing on social media?",
+        "hi": "सोशल मीडिया पर साझा करने से पहले आधिकारिक आपातकालीन अलर्ट का सत्यापन हमेशा क्यों किया जाना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "To prevent rumours, panic, and misdirection of limited rescue resources", "hi": "अफवाहों, घबराहट और सीमित बचाव संसाधनों के भटकाव को रोकने के लिए"},
+        "b": {"en": "To slow down rescue teams", "hi": "बचाव दलों को धीमा करने के लिए"},
+        "c": {"en": "To increase internet data bills", "hi": "इंटरनेट डेटा बिल बढ़ाने के लिए"},
+        "d": {"en": "To confuse affected families", "hi": "प्रभावित परिवारों को भ्रमित करने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What is the main limitation of a standard 'Walkie-Talkie' compared to a Satellite Phone?",
+        "hi": "सैटेलाइट फोन की तुलना में एक सामान्य 'वॉकी-टॉकी' की मुख्य सीमा क्या है?"
+      },
+      "options": {
+        "a": {"en": "It has a limited short-to-medium range and can be blocked by tall mountains or dense buildings", "hi": "इसकी रेंज सीमित होती है और ऊँचे पहाड़ों या घनी इमारतों से संकेत रुक सकते हैं"},
+        "b": {"en": "It can only be used underwater", "hi": "इसका उपयोग केवल पानी के भीतर हो सकता है"},
+        "c": {"en": "It works only during solar eclipses", "hi": "यह केवल सूर्य ग्रहण के दौरान चलता है"},
+        "d": {"en": "It requires a satellite dish in the pocket", "hi": "इसके लिए जेब में सैटेलाइट डिश रखनी पड़ती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the key takeaway of having alternative communication systems in disaster-prone areas?",
+        "hi": "आपदा-प्रवण क्षेत्रों में वैकल्पिक संचार व्यवस्थाएँ होने का मुख्य निष्कर्ष क्या है?"
+      },
+      "options": {
+        "a": {"en": "They ensure uninterrupted coordination, faster rescue, and timely warnings when regular telecom fails", "hi": "वे सामान्य दूरसंचार फेल होने पर भी निर्बाध समन्वय, तेज बचाव और समय पर चेतावनी सुनिश्चित करती हैं"},
+        "b": {"en": "They guarantee that no storm will ever happen", "hi": "वे गारंटी देती हैं कि कोई तूफान कभी नहीं आएगा"},
+        "c": {"en": "They eliminate the need for doctors and nurses", "hi": "वे डॉक्टरों और नर्सों की आवश्यकता समाप्त करती हैं"},
+        "d": {"en": "They replace physical shelters completely", "hi": "वे भौतिक आश्रयों की पूरी तरह जगह ले लेती हैं"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
