@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 8,
+    "chapter_title": "A House Is Not a Home",
+    "chapter_title_hindi": "अ हाउस इज़ नॉट अ होम (मकान घर नहीं होता)",
+    "subject": "English (Moments) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Moments_Ch8_AHouseIsNotAHome_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:36:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the plot, characters, emotional journey, and themes of A House Is Not a Home by Zan Gaudioso."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of 'A House Is Not a Home'?",
+        "hi": "'अ हाउस इज़ नॉट अ होम' के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Zan Gaudioso", "hi": "ज़ैन गौडियोसो"},
+        "b": {"en": "O. Henry", "hi": "ओ. हेनरी"},
+        "c": {"en": "Harsh Mander", "hi": "हर्ष मंदर"},
+        "d": {"en": "Oscar Wilde", "hi": "ऑस्कर वाइल्ड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Why did the narrator feel awkward and isolated at the beginning of the story?",
+        "hi": "कहानी की शुरुआत में कथावाचक को अजीब और अकेलापन क्यों महसूस हो रहा था?"
+      },
+      "options": {
+        "a": {"en": "He failed his exams", "hi": "वह अपनी परीक्षा में फेल हो गया था"},
+        "b": {"en": "He had just started high school in a new school without his old friends", "hi": "उसने अपने पुराने दोस्तों के बिना एक नए हाई स्कूल में प्रवेश लिया था"},
+        "c": {"en": "His cat had run away", "hi": "उसकी बिल्ली भाग गई थी"},
+        "d": {"en": "He had a fight with his mother", "hi": "उसका अपनी माँ से झगड़ा हो गया था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Who encouraged the narrator to get involved in school activities at his new high school?",
+        "hi": "नए हाई स्कूल में कथावाचक को स्कूल की गतिविधियों में भाग लेने के लिए किसने प्रोत्साहित किया?"
+      },
+      "options": {
+        "a": {"en": "His mother", "hi": "उसकी माँ ने"},
+        "b": {"en": "His old teachers from junior high", "hi": "जूनियर हाई स्कूल के उसके पुराने शिक्षकों ने"},
+        "c": {"en": "His new classmates", "hi": "उसके नए सहपाठियों ने"},
+        "d": {"en": "His grandparents", "hi": "उसके दादा-दादी ने"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What was the narrator doing at the dining table on a windy Sunday afternoon?",
+        "hi": "एक हवादार रविवार की दोपहर को कथावाचक डाइनिंग टेबल पर क्या कर रहा था?"
+      },
+      "options": {
+        "a": {"en": "Eating dinner", "hi": "रात का खाना खा रहा था"},
+        "b": {"en": "Doing his homework", "hi": "अपना होमवर्क कर रहा था"},
+        "c": {"en": "Painting a picture", "hi": "एक चित्र बना रहा था"},
+        "d": {"en": "Playing chess", "hi": "शतरंज खेल रहा था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which pet animal lay on top of the narrator's papers, purring loudly?",
+        "hi": "कौन सा पालतू जानवर कथावाचक के कागज़ों के ऊपर लेटकर जोर-जोर से गुर्रा रहा था?"
+      },
+      "options": {
+        "a": {"en": "A puppy", "hi": "एक पिल्ला"},
+        "b": {"en": "A red tabby cat", "hi": "एक लाल टैबी बिल्ली"},
+        "c": {"en": "A rabbit", "hi": "एक खरगोश"},
+        "d": {"en": "A parrot", "hi": "एक तोता"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What happened suddenly in the narrator's house on that Sunday afternoon?",
+        "hi": "उस रविवार की दोपहर को कथावाचक के घर में अचानक क्या हुआ?"
+      },
+      "options": {
+        "a": {"en": "A thief broke in", "hi": "एक चोर घुस आया"},
+        "b": {"en": "The house caught fire", "hi": "घर में आग लग गई"},
+        "c": {"en": "There was a flood", "hi": "बाढ़ आ गई"},
+        "d": {"en": "The roof collapsed due to wind", "hi": "हवा से छत गिर गई"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Where did the narrator first notice smoke pouring in from?",
+        "hi": "कथावाचक ने सबसे पहले धुआँ कहाँ से आता हुआ देखा?"
+      },
+      "options": {
+        "a": {"en": "The kitchen", "hi": "रसोई से"},
+        "b": {"en": "The seams of the ceiling", "hi": "छत की दरारों से"},
+        "c": {"en": "The bedroom window", "hi": "बेडरूम की खिड़की से"},
+        "d": {"en": "The front door", "hi": "सामने के दरवाजे से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What did the narrator's mother tell him to do as soon as they ran into the front yard?",
+        "hi": "सामने के आंगन में भागते ही कथावाचक की माँ ने उसे क्या करने को कहा?"
+      },
+      "options": {
+        "a": {"en": "Save the cat", "hi": "बिल्ली को बचाने को"},
+        "b": {"en": "Run to the neighbours to call the fire department", "hi": "पड़ोसियों के पास जाकर फायर ब्रिगेड को बुलाने को"},
+        "c": {"en": "Bring buckets of water", "hi": "पानी की बाल्टियाँ लाने को"},
+        "d": {"en": "Take out the furniture", "hi": "फर्नीचर बाहर निकालने को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Why did the narrator's mother run back into the burning house?",
+        "hi": "कथावाचक की माँ जलते हुए घर में वापस क्यों भागी?"
+      },
+      "options": {
+        "a": {"en": "To get her jewellery", "hi": "अपने गहने लाने के लिए"},
+        "b": {"en": "To save important documents, pictures, and letters of his late father", "hi": "महत्वपूर्ण दस्तावेज, तस्वीरें और उसके स्वर्गीय पिता के पत्र बचाने के लिए"},
+        "c": {"en": "To bring his schoolbooks", "hi": "उसकी स्कूल की किताबें लाने के लिए"},
+        "d": {"en": "To look for the cat", "hi": "बिल्ली को खोजने के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Who stopped the narrator from running into the burning house after his mother?",
+        "hi": "अपनी माँ के पीछे जलते हुए घर में भागने से कथावाचक को किसने रोका?"
+      },
+      "options": {
+        "a": {"en": "A neighbour", "hi": "एक पड़ोसी ने"},
+        "b": {"en": "A fireman", "hi": "एक फायरमैन (दमकलकर्मी) ने"},
+        "c": {"en": "A police officer", "hi": "एक पुलिस अधिकारी ने"},
+        "d": {"en": "His friend", "hi": "उसके दोस्त ने"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "How long did it take the firefighters to finally put out the fire?",
+        "hi": "दमकलकर्मियों को आखिरकार आग बुझाने में कितना समय लगा?"
+      },
+      "options": {
+        "a": {"en": "One hour", "hi": "एक घंटा"},
+        "b": {"en": "Five hours", "hi": "पाँच घंटे"},
+        "c": {"en": "Two days", "hi": "दो दिन"},
+        "d": {"en": "Ten minutes", "hi": "दस मिनट"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Where did the narrator and his mother spend the night after the fire?",
+        "hi": "आग लगने के बाद कथावाचक और उसकी माँ ने रात कहाँ बिताई?"
+      },
+      "options": {
+        "a": {"en": "In a hotel", "hi": "एक होटल में"},
+        "b": {"en": "At his grandparents' house", "hi": "उसके दादा-दादी के घर"},
+        "c": {"en": "In a neighbour's car", "hi": "पड़ोसी की कार में"},
+        "d": {"en": "At a school hall", "hi": "एक स्कूल हॉल में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What did the narrator realize was missing right after the fire was put out?",
+        "hi": "आग बुझने के ठीक बाद कथावाचक को एहसास हुआ कि क्या गायब था?"
+      },
+      "options": {
+        "a": {"en": "His bicycle", "hi": "उसकी साइकिल"},
+        "b": {"en": "His pet cat", "hi": "उसकी पालतू बिल्ली"},
+        "c": {"en": "His watch", "hi": "उसकी घड़ी"},
+        "d": {"en": "His wallet", "hi": "उसका बटुआ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What was the narrator wearing when he went to school the next day?",
+        "hi": "अगले दिन स्कूल जाते समय कथावाचक ने क्या पहना हुआ था?"
+      },
+      "options": {
+        "a": {"en": "His new school uniform", "hi": "अपनी नई स्कूल यूनिफॉर्म"},
+        "b": {"en": "A dress he had worn to church and his aunt's borrowed tennis shoes", "hi": "चर्च में पहनने वाले कपड़े और अपनी आंटी के उधार दिए टेनिस जूते"},
+        "c": {"en": "His night pyjamas", "hi": "अपना नाइट पजामा"},
+        "d": {"en": "A formal suit", "hi": "एक फॉर्मल सूट"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "How did the narrator feel while walking to school the day after the fire?",
+        "hi": "आग के अगले दिन स्कूल जाते समय कथावाचक को कैसा महसूस हो रहा था?"
+      },
+      "options": {
+        "a": {"en": "Excited and proud", "hi": "उत्साहित और गर्वित"},
+        "b": {"en": "Like a zombie / an outcast and a geek", "hi": "एक ज़ॉम्बी / बहिष्कृत और अजीब (outcast and geek) जैसा"},
+        "c": {"en": "Angry at his teachers", "hi": "अपने शिक्षकों पर नाराज़"},
+        "d": {"en": "Completely normal", "hi": "बिल्कुल सामान्य"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Where did the narrator and his mother move temporarily while their house was being rebuilt?",
+        "hi": "जब तक उनका घर दोबारा बन रहा था, तब तक कथावाचक और उसकी माँ अस्थायी रूप से कहाँ शिफ्ट हो गए?"
+      },
+      "options": {
+        "a": {"en": "To another city", "hi": "दूसरे शहर में"},
+        "b": {"en": "Into a rented apartment nearby", "hi": "पास के ही एक किराए के अपार्टमेंट में"},
+        "c": {"en": "To his uncle's farm", "hi": "उसके चाचा के खेत पर"},
+        "d": {"en": "In a school hostel", "hi": "एक स्कूल हॉस्टल में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What surprised the narrator in the school gym a day after the fire?",
+        "hi": "आग लगने के एक दिन बाद स्कूल के जिम में कथावाचक को क्या देखकर आश्चर्य हुआ?"
+      },
+      "options": {
+        "a": {"en": "A surprise test", "hi": "एक सरप्राइज़ टेस्ट"},
+        "b": {"en": "A big table loaded with school supplies, clothes, and gifts collected by his schoolmates", "hi": "उसके सहपाठियों द्वारा इकट्ठा किए गए स्कूल के सामान, कपड़ों और उपहारों से भरी एक बड़ी मेज़"},
+        "c": {"en": "A basketball match", "hi": "एक बास्केटबॉल मैच"},
+        "d": {"en": "His cat sitting on a bench", "hi": "बेंच पर बैठी उसकी बिल्ली"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What items did the narrator's classmates donate for him?",
+        "hi": "कथावाचक के सहपाठियों ने उसके लिए क्या चीज़ें दान कीं?"
+      },
+      "options": {
+        "a": {"en": "Toys and video games", "hi": "खिलौने और वीडियो गेम"},
+        "b": {"en": "Notebooks, school supplies, jeans, tops, and sweatsuits", "hi": "नोटबुक, स्कूल का सामान, जींस, टॉप और स्वेटसूट"},
+        "c": {"en": "A new bicycle and laptop", "hi": "एक नई साइकिल और लैपटॉप"},
+        "d": {"en": "Furniture for the house", "hi": "घर के लिए फर्नीचर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "How did the narrator feel after receiving the kindness and gifts from his schoolmates?",
+        "hi": "अपने सहपाठियों से दयालुता और उपहार प्राप्त करने के बाद कथावाचक को कैसा महसूस हुआ?"
+      },
+      "options": {
+        "a": {"en": "Ashamed and angry", "hi": "शर्मिंदा और नाराज़"},
+        "b": {"en": "Touched, grateful, and he realized he had made new friends", "hi": "भावुक, आभारी और उसे एहसास हुआ कि उसने नए दोस्त बना लिए हैं"},
+        "c": {"en": "Indifferent", "hi": "उदासीन"},
+        "d": {"en": "Still completely isolated", "hi": "अभी भी पूरी तरह अकेला"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Who accompanied the narrator when he watched his house being rebuilt a month later?",
+        "hi": "एक महीने बाद जब कथावाचक अपने घर को दोबारा बनते देख रहा था, तो उसके साथ कौन था?"
+      },
+      "options": {
+        "a": {"en": "His grandparents", "hi": "उसके दादा-दादी"},
+        "b": {"en": "Two friends from his new school", "hi": "उसके नए स्कूल के दो दोस्त"},
+        "c": {"en": "The fireman", "hi": "फायरमैन"},
+        "d": {"en": "He was all alone", "hi": "वह बिल्कुल अकेला था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Who walked up to the narrator while he was watching his house being rebuilt?",
+        "hi": "जब कथावाचक अपने घर को बनते देख रहा था, तो उसके पास कौन चलकर आई?"
+      },
+      "options": {
+        "a": {"en": "His old teacher", "hi": "उसकी पुरानी शिक्षिका"},
+        "b": {"en": "A woman holding his missing cat", "hi": "उसकी खोई हुई बिल्ली को पकड़े हुए एक महिला"},
+        "c": {"en": "A journalist", "hi": "एक पत्रकार"},
+        "d": {"en": "The school principal", "hi": "स्कूल की प्रधानाध्यापिका"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "How had the woman managed to find the narrator and his house?",
+        "hi": "उस महिला ने कथावाचक और उसके घर का पता कैसे लगाया?"
+      },
+      "options": {
+        "a": {"en": "Through a newspaper ad", "hi": "अखबार के विज्ञापन के ज़रिए"},
+        "b": {"en": "From the phone number written on the cat's collar", "hi": "बिल्ली के पट्टे (collar) पर लिखे फोन नंबर से"},
+        "c": {"en": "By asking the police", "hi": "पुलिस से पूछकर"},
+        "d": {"en": "By seeing a poster on a tree", "hi": "पेड़ पर पोस्टर देखकर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "How far away from the house had the frightened cat run during the fire?",
+        "hi": "आग लगने के दौरान डरी हुई बिल्ली घर से कितनी दूर भाग गई थी?"
+      },
+      "options": {
+        "a": {"en": "Over a mile away", "hi": "एक मील से भी अधिक दूर"},
+        "b": {"en": "Ten miles away", "hi": "दस मील दूर"},
+        "c": {"en": "Into the neighbour's garden", "hi": "पड़ोसी के बगीचे में"},
+        "d": {"en": "To the school ground", "hi": "स्कूल के मैदान में"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Why had the woman not been able to reach the narrator by phone immediately?",
+        "hi": "महिला तुरंत फोन पर कथावाचक से संपर्क क्यों नहीं कर पाई थी?"
+      },
+      "options": {
+        "a": {"en": "Her phone was broken", "hi": "उसका फोन खराब था"},
+        "b": {"en": "The narrator's phone had been disconnected because of the fire", "hi": "आग के कारण कथावाचक का फोन कट गया था"},
+        "c": {"en": "The number was written wrongly", "hi": "नंबर गलत लिखा था"},
+        "d": {"en": "She forgot to call", "hi": "वह फोन करना भूल गई थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "How did the narrator react when he got his cat back?",
+        "hi": "अपनी बिल्ली को वापस पाकर कथावाचक की क्या प्रतिक्रिया थी?"
+      },
+      "options": {
+        "a": {"en": "He stayed quiet", "hi": "वह चुप रहा"},
+        "b": {"en": "He grabbed her, cried happily, and held her close as she purred", "hi": "उसने उसे गले लगाया, खुशी से रोया और बिल्ली के गुर्राने पर उसे कसकर थामे रखा"},
+        "c": {"en": "He gave her away to his friend", "hi": "उसने उसे अपने दोस्त को दे दिया"},
+        "d": {"en": "He scolded her for running away", "hi": "उसने भाग जाने के लिए उसे डाँटा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What does the title 'A House Is Not a Home' mean?",
+        "hi": "'अ हाउस इज़ नॉट अ होम' शीर्षक का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "A house is only for animals", "hi": "एक मकान केवल जानवरों के लिए होता है"},
+        "b": {"en": "A house is just a building, while a home is made of love, family, and caring friends", "hi": "मकान केवल ईंट-पत्थर की इमारत है, जबकि घर प्यार, परिवार और देखभाल करने वाले दोस्तों से बनता है"},
+        "c": {"en": "Rented apartments are better than houses", "hi": "किराए के अपार्टमेंट मकानों से बेहतर होते हैं"},
+        "d": {"en": "Old houses always catch fire", "hi": "पुराने घरों में हमेशा आग लग जाती है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What did the narrator realize about his feelings of loss and tragedy at the end?",
+        "hi": "अंत में कथावाचक को अपनी हानि और त्रासदी की भावनाओं के बारे में क्या एहसास हुआ?"
+      },
+      "options": {
+        "a": {"en": "They would never go away", "hi": "वे कभी दूर नहीं होंगी"},
+        "b": {"en": "They seemed to diminish as gratitude for life, friends, and his cat filled his heart", "hi": "वे कम होने लगीं क्योंकि जीवन, दोस्तों और बिल्ली के प्रति कृतज्ञता उसके दिल में भर गई थी"},
+        "c": {"en": "He hated his new school even more", "hi": "वह अपने नए स्कूल से और अधिक नफरत करने लगा"},
+        "d": {"en": "He wanted to move back to junior high", "hi": "वह वापस जूनियर हाई स्कूल जाना चाहता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Why did the narrator's mother have to borrow money from his grandparents?",
+        "hi": "कथावाचक की माँ को उसके दादा-दादी से पैसे क्यों उधार लेने पड़े?"
+      },
+      "options": {
+        "a": {"en": "To buy a new car", "hi": "एक नई कार खरीदने के लिए"},
+        "b": {"en": "Because her credit cards, cash, and IDs were lost in the fire", "hi": "क्योंकि आग में उसके क्रेडिट कार्ड, नकदी और पहचान पत्र जल गए थे"},
+        "c": {"en": "To go on a vacation", "hi": "छुट्टियों पर जाने के लिए"},
+        "d": {"en": "To pay school fees", "hi": "स्कूल की फीस भरने के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "How did the narrator's friends sit with him when his cat was returned?",
+        "hi": "जब कथावाचक की बिल्ली वापस मिली तो उसके दोस्त उसके साथ कैसे बैठे?"
+      },
+      "options": {
+        "a": {"en": "They left immediately", "hi": "वे तुरंत चले गए"},
+        "b": {"en": "They sat around the curb hugging the narrator and the cat", "hi": "वे सड़क के किनारे बैठ गए और कथावाचक व बिल्ली को गले लगाया"},
+        "c": {"en": "They stood across the street", "hi": "वे सड़क के दूसरी ओर खड़े रहे"},
+        "d": {"en": "They went inside the building", "hi": "वे इमारत के अंदर चले गए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central theme of 'A House Is Not a Home'?",
+        "hi": "'अ हाउस इज़ नॉट अ होम' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "Fire safety tips for homes", "hi": "घरों के लिए अग्नि सुरक्षा के उपाय"},
+        "b": {"en": "Overcoming adversity through love, community support, and new friendships", "hi": "प्यार, सामुदायिक समर्थन और नई मित्रता के माध्यम से कठिन परिस्थितियों पर काबू पाना"},
+        "c": {"en": "How to take care of pet cats", "hi": "पालतू बिल्लियों की देखभाल कैसे करें"},
+        "d": {"en": "The difficulty of doing homework", "hi": "होमवर्क करने की कठिनाई"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
