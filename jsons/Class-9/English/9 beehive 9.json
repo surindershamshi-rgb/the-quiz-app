@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 9,
+    "chapter_title": "If I Were You",
+    "chapter_title_hindi": "इफ आई वर यू (यदि मैं तुम्हारी जगह होता)",
+    "subject": "English (Beehive) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Ch9_IfIWereYou_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:32:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the plot, characters, dialogue, suspense, and wit of the play If I Were You by Douglas James."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of the play 'If I Were You'?",
+        "hi": "'इफ आई वर यू' नाटक के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Douglas James", "hi": "डगलस जेम्स"},
+        "b": {"en": "Vikram Seth", "hi": "विक्रम सेठ"},
+        "c": {"en": "Katherine Mansfield", "hi": "कैथरीन मैन्सफील्ड"},
+        "d": {"en": "Isaac Asimov", "hi": "आइजैक असिमोव"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Who are the two main characters in the play 'If I Were You'?",
+        "hi": "'इफ आई वर यू' नाटक के दो मुख्य पात्र कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Gerrard and the Intruder", "hi": "जेरार्ड और घुसपैठिया (Intruder)"},
+        "b": {"en": "Tommy and Margie", "hi": "टॉमी और मार्जी"},
+        "c": {"en": "Gerrard and a police sergeant", "hi": "जेरार्ड और एक पुलिस सार्जेंट"},
+        "d": {"en": "Charles and the Intruder", "hi": "चार्ल्स और घुसपैठिया"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What is Gerrard's profession in the play?",
+        "hi": "नाटक में जेरार्ड का पेशा क्या है?"
+      },
+      "options": {
+        "a": {"en": "A detective", "hi": "एक जासूस"},
+        "b": {"en": "A playwright / theatre man", "hi": "एक नाटककार / रंगमंच कर्मी"},
+        "c": {"en": "A doctor", "hi": "एक डॉक्टर"},
+        "d": {"en": "A bank manager", "hi": "एक बैंक प्रबंधक"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Where does Gerrard live?",
+        "hi": "जेरार्ड कहाँ रहते हैं?"
+      },
+      "options": {
+        "a": {"en": "In a busy London flat", "hi": "लंदन के एक व्यस्त फ्लैट में"},
+        "b": {"en": "In a lonely cottage in the wilds of Essex", "hi": "एसेक्स के सुनसान इलाके में एक एकांत कॉटेज में"},
+        "c": {"en": "In a big mansion in Paris", "hi": "पेरिस की एक बड़ी हवेली में"},
+        "d": {"en": "In a hotel room", "hi": "एक होटल के कमरे में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What was Gerrard doing when the Intruder entered his cottage?",
+        "hi": "जब घुसपैठिया जेरार्ड के कॉटेज में दाखिल हुआ तो वह क्या कर रहे थे?"
+      },
+      "options": {
+        "a": {"en": "Sleeping on the divan", "hi": "दीवान पर सो रहे थे"},
+        "b": {"en": "Talking on the phone and packing a travelling bag", "hi": "फोन पर बात कर रहे थे और यात्रा का बैग पैक कर रहे थे"},
+        "c": {"en": "Cooking dinner", "hi": "रात का खाना बना रहे थे"},
+        "d": {"en": "Reading a newspaper", "hi": "अखबार पढ़ रहे थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "How did the Intruder look when he entered the room?",
+        "hi": "जब घुसपैठिया कमरे में आया तो वह कैसा दिख रहा था?"
+      },
+      "options": {
+        "a": {"en": "Like a police officer", "hi": "एक पुलिस अधिकारी की तरह"},
+        "b": {"en": "Flashily dressed in an overcoat and a soft hat, similar in build to Gerrard", "hi": "ओवरकोट और सॉफ्ट हैट में भड़कीले कपड़े पहने, कद-काठी में जेरार्ड के समान"},
+        "c": {"en": "In torn rags", "hi": "फटे हुए चिथड़ों में"},
+        "d": {"en": "Wearing a mask and cape", "hi": "मास्क और लबादा पहने हुए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What weapon was the Intruder carrying in his hand?",
+        "hi": "घुसपैठिए के हाथ में कौन सा हथियार था?"
+      },
+      "options": {
+        "a": {"en": "A knife", "hi": "एक चाकू"},
+        "b": {"en": "A revolver", "hi": "एक रिवॉल्वर"},
+        "c": {"en": "A wooden stick", "hi": "एक लकड़ी की छड़ी"},
+        "d": {"en": "A sword", "hi": "एक तलवार"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What was Gerrard's reaction upon seeing the Intruder with a gun?",
+        "hi": "बंदूक लिए घुसपैठिए को देखकर जेरार्ड की क्या प्रतिक्रिया थी?"
+      },
+      "options": {
+        "a": {"en": "He screamed and begged for mercy", "hi": "वह चिल्लाए और दया की भीख माँगी"},
+        "b": {"en": "He stayed calm and coolly greeted him", "hi": "वह शांत रहे और सहजता से उसका अभिवादन किया"},
+        "c": {"en": "He fainted on the floor", "hi": "वह फर्श पर बेहोश हो गए"},
+        "d": {"en": "He jumped out of the window", "hi": "वह खिड़की से बाहर कूद गए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What was Gerrard's full name?",
+        "hi": "जेरार्ड का पूरा नाम क्या था?"
+      },
+      "options": {
+        "a": {"en": "Charles Gerrard", "hi": "चार्ल्स जेरार्ड"},
+        "b": {"en": "Vincent Charles Gerrard", "hi": "विंसेंट चार्ल्स जेरार्ड"},
+        "c": {"en": "Arthur Vincent Gerrard", "hi": "आर्थर विंसेंट जेरार्ड"},
+        "d": {"en": "Douglas Gerrard", "hi": "डगलस जेरार्ड"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What was the Intruder's specialty in crime?",
+        "hi": "अपराध में घुसपैठिए की क्या विशेषज्ञता थी?"
+      },
+      "options": {
+        "a": {"en": "Bank robbery", "hi": "बैंक डकैती"},
+        "b": {"en": "Jewel robbery", "hi": "गहनों की चोरी (Jewel robbery)"},
+        "c": {"en": "Car theft", "hi": "कार चोरी"},
+        "d": {"en": "Smuggling", "hi": "तस्करी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Why was the police chasing the Intruder?",
+        "hi": "पुलिस घुसपैठिए का पीछा क्यों कर रही थी?"
+      },
+      "options": {
+        "a": {"en": "He had stolen a car", "hi": "उसने एक कार चुराई थी"},
+        "b": {"en": "He had murdered a cop", "hi": "उसने एक पुलिस वाले की हत्या कर दी थी"},
+        "c": {"en": "He broke out of school", "hi": "वह स्कूल से भाग गया था"},
+        "d": {"en": "He didn't pay his taxes", "hi": "उसने टैक्स नहीं भरा था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Why did the Intruder choose Gerrard to kill and impersonate?",
+        "hi": "घुसपैठिए ने मारने और नकल करने के लिए जेरार्ड को ही क्यों चुना?"
+      },
+      "options": {
+        "a": {"en": "Gerrard was very rich", "hi": "जेरार्ड बहुत अमीर थे"},
+        "b": {"en": "Gerrard looked like him, lived alone, and rarely met people", "hi": "जेरार्ड उसके जैसे दिखते थे, अकेले रहते थे और कम लोगों से मिलते थे"},
+        "c": {"en": "Gerrard was his old enemy", "hi": "जेरार्ड उसके पुराने दुश्मन थे"},
+        "d": {"en": "Gerrard had a lot of jewels", "hi": "जेरार्ड के पास बहुत सारे गहने थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "How did the Intruder plan to escape the police after killing Gerrard?",
+        "hi": "जेरार्ड को मारने के बाद घुसपैठिए ने पुलिस से बचने की क्या योजना बनाई थी?"
+      },
+      "options": {
+        "a": {"en": "By hiding in a forest", "hi": "जंगल में छिपकर"},
+        "b": {"en": "By taking on Gerrard's identity and living peacefully as him", "hi": "जेरार्ड की पहचान अपनाकर और शांति से उसके रूप में रहकर"},
+        "c": {"en": "By flying to another country immediately", "hi": "तुरंत दूसरे देश भागकर"},
+        "d": {"en": "By surrendering to the police", "hi": "पुलिस के सामने आत्मसमर्पण करके"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What does the phrase 'a mystery man' refer to in the play?",
+        "hi": "नाटक में 'एक रहस्यमयी आदमी' (a mystery man) वाक्यांश किसके लिए प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "The Intruder", "hi": "घुसपैठिए के लिए"},
+        "b": {"en": "Gerrard", "hi": "जेरार्ड के लिए"},
+        "c": {"en": "The tradespeople", "hi": "व्यापारियों के लिए"},
+        "d": {"en": "The police sergeant", "hi": "पुलिस सार्जेंट के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Why did the Intruder say he knew Gerrard had a car?",
+        "hi": "घुसपैठिए ने ऐसा क्यों कहा कि वह जानता था जेरार्ड के पास कार है?"
+      },
+      "options": {
+        "a": {"en": "He saw it in the garage", "hi": "उसने उसे गैराज में देखा था"},
+        "b": {"en": "He had watched Gerrard and visited Aylesbury earlier", "hi": "उसने जेरार्ड पर नज़र रखी थी और पहले एल्सबरी गया था"},
+        "c": {"en": "Gerrard told him on the phone", "hi": "जेरार्ड ने उसे फोन पर बताया था"},
+        "d": {"en": "A neighbour told him", "hi": "एक पड़ोसी ने उसे बताया था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which town did the Intruder mention where he first heard about Gerrard?",
+        "hi": "घुसपैठिए ने किस शहर का उल्लेख किया जहाँ उसने पहली बार जेरार्ड के बारे में सुना था?"
+      },
+      "options": {
+        "a": {"en": "London", "hi": "लंदन"},
+        "b": {"en": "Aylesbury", "hi": "एल्सबरी (Aylesbury)"},
+        "c": {"en": "Manchester", "hi": "मैनचेस्टर"},
+        "d": {"en": "Oxford", "hi": "ऑक्सफोर्ड"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What false story did Gerrard make up to trick the Intruder?",
+        "hi": "घुसपैठिए को धोखा देने के लिए जेरार्ड ने कौन सी झूठी कहानी बनाई?"
+      },
+      "options": {
+        "a": {"en": "That he was a police officer himself", "hi": "कि वह खुद एक पुलिस अधिकारी है"},
+        "b": {"en": "That he too was a criminal on the run after killing someone", "hi": "कि वह भी किसी की हत्या करके भागा हुआ एक अपराधी है"},
+        "c": {"en": "That the cottage was haunted", "hi": "कि कॉटेज में भूत है"},
+        "d": {"en": "That his house was on fire", "hi": "कि उसके घर में आग लगी है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "According to Gerrard's false story, why was he carrying a packed bag with a false moustache and clothes?",
+        "hi": "जेरार्ड की झूठी कहानी के अनुसार, वह पैक किया हुआ बैग, नकली मूँछ और कपड़े क्यों रखे हुए था?"
+      },
+      "options": {
+        "a": {"en": "For a stage play rehearsal", "hi": "एक नाटक के रिहर्सल के लिए"},
+        "b": {"en": "As a disguise to escape from the police", "hi": "पुलिस से बचने के लिए भेष बदलने के सामान के रूप में"},
+        "c": {"en": "For a fancy dress party", "hi": "एक फैंसी ड्रेस पार्टी के लिए"},
+        "d": {"en": "To sell them in the market", "hi": "उन्हें बाजार में बेचने के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What did Gerrard claim happened to one of his men that night?",
+        "hi": "जेरार्ड ने दावा किया कि उस रात उसके एक आदमी के साथ क्या हुआ?"
+      },
+      "options": {
+        "a": {"en": "He got married", "hi": "उसकी शादी हो गई"},
+        "b": {"en": "He was caught by the police and things went wrong", "hi": "वह पुलिस द्वारा पकड़ा गया और स्थिति बिगड़ गई"},
+        "c": {"en": "He went on a holiday", "hi": "वह छुट्टी पर चला गया"},
+        "d": {"en": "He broke his leg", "hi": "उसका पैर टूट गया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Who did Gerrard say had been posted on the road to warn him when the police arrived?",
+        "hi": "जेरार्ड ने कहा कि पुलिस आने पर चेतावनी देने के लिए सड़क पर किसे तैनात किया गया था?"
+      },
+      "options": {
+        "a": {"en": "His brother", "hi": "उसके भाई को"},
+        "b": {"en": "A lookout / one of his men who would ring the phone", "hi": "एक पहरेदार (lookout) को जो फोन करेगा"},
+        "c": {"en": "The postman", "hi": "डाकिए को"},
+        "d": {"en": "His servant", "hi": "उसके नौकर को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What signal suddenly occurred right as Gerrard was convincing the Intruder?",
+        "hi": "ठीक उसी समय जब जेरार्ड घुसपैठिए को मना रहे थे, तो कौन सा संकेत हुआ?"
+      },
+      "options": {
+        "a": {"en": "A siren blew outside", "hi": "बाहर एक सायरन बजा"},
+        "b": {"en": "The telephone bell rang", "hi": "टेलीफोन की घंटी बजी"},
+        "c": {"en": "Someone knocked on the window", "hi": "किसी ने खिड़की पर दस्तक दी"},
+        "d": {"en": "The lights went out", "hi": "बिजली चली गई"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What did Gerrard say the door beside them led to?",
+        "hi": "जेरार्ड ने कहा कि उनके बगल वाला दरवाजा कहाँ जाता है?"
+      },
+      "options": {
+        "a": {"en": "To the kitchen", "hi": "रसोई में"},
+        "b": {"en": "Straight to the garage", "hi": "सीधे गैराज में"},
+        "c": {"en": "To the bedroom", "hi": "बेडरूम में"},
+        "d": {"en": "To the basement", "hi": "तहखाने में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Where did the door actually lead when Gerrard pushed the Intruder inside?",
+        "hi": "जब जेरार्ड ने घुसपैठिए को अंदर धकेला तो वह दरवाजा वास्तव में कहाँ खुलता था?"
+      },
+      "options": {
+        "a": {"en": "To the garden", "hi": "बगीचे में"},
+        "b": {"en": "Into a cupboard", "hi": "एक अलमारी (cupboard) में"},
+        "c": {"en": "To the main road", "hi": "मुख्य सड़क पर"},
+        "d": {"en": "Into the bathroom", "hi": "बाथरूम में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "How did Gerrard finally defeat and trap the Intruder?",
+        "hi": "जेरार्ड ने अंततः घुसपैठिए को कैसे हराया और फंसाया?"
+      },
+      "options": {
+        "a": {"en": "By shooting him with his own gun", "hi": "अपनी बंदूक से उसे गोली मारकर"},
+        "b": {"en": "By knocking the revolver from his hand and locking him in the cupboard", "hi": "उसके हाथ से रिवॉल्वर गिराकर और उसे अलमारी में बंद करके"},
+        "c": {"en": "By tying him with a rope while he slept", "hi": "जब वह सो रहा था तब रस्सी से बांधकर"},
+        "d": {"en": "By running away and leaving him", "hi": "भागकर और उसे वहीं छोड़कर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What did Gerrard do immediately after locking the Intruder inside the cupboard?",
+        "hi": "घुसपैठिए को अलमारी में बंद करने के तुरंत बाद जेरार्ड ने क्या किया?"
+      },
+      "options": {
+        "a": {"en": "He went back to packing", "hi": "वह वापस पैकिंग करने लगे"},
+        "b": {"en": "He picked up the revolver, answered the phone, and asked to send the sergeant", "hi": "उन्होंने रिवॉल्वर उठाई, फोन का जवाब दिया और सार्जेंट को भेजने के लिए कहा"},
+        "c": {"en": "He drove away to London", "hi": "वह गाड़ी चलाकर लंदन चले गए"},
+        "d": {"en": "He shouted for the neighbours", "hi": "उन्होंने पड़ोसियों के लिए चिल्लाया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Who was calling Gerrard on the phone at the end of the play?",
+        "hi": "नाटक के अंत में जेरार्ड को फोन पर कौन बुला रहा था?"
+      },
+      "options": {
+        "a": {"en": "The police commissioner", "hi": "पुलिस कमिश्नर"},
+        "b": {"en": "Someone expecting him to deliver the disguise outfit for a rehearsal", "hi": "कोई व्यक्ति जो रिहर्सल के लिए उनसे भेष बदलने के कपड़ों का इंतज़ार कर रहा था"},
+        "c": {"en": "The Intruder's boss", "hi": "घुसपैठिए का बॉस"},
+        "d": {"en": "His mother", "hi": "उसकी माँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What does Gerrard mean when he says 'I think I'll put it in my next play'?",
+        "hi": "जब जेरार्ड कहते हैं 'मुझे लगता है मैं इसे अपने अगले नाटक में डालूंगा', तो उनका क्या मतलब है?"
+      },
+      "options": {
+        "a": {"en": "The revolver", "hi": "रिवॉल्वर"},
+        "b": {"en": "The whole thrilling incident with the Intruder", "hi": "घुसपैठिए के साथ हुई पूरी रोमांचक घटना"},
+        "c": {"en": "The telephone", "hi": "टेलीफोन"},
+        "d": {"en": "His cottage", "hi": "उनका कॉटेज"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Which quality of Gerrard saved his life from the Intruder?",
+        "hi": "जेरार्ड के किस गुण ने घुसपैठिए से उनकी जान बचाई?"
+      },
+      "options": {
+        "a": {"en": "His physical strength", "hi": "उनकी शारीरिक ताकत"},
+        "b": {"en": "His presence of mind, calmness, and wit", "hi": "उनकी सूझबूझ, धैर्य और बुद्धिमत्ता (wit)"},
+        "c": {"en": "His loud voice", "hi": "उनकी तेज़ आवाज़"},
+        "d": {"en": "His wealth", "hi": "उनका धन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What does the title 'If I Were You' refer to?",
+        "hi": "'इफ आई वर यू' शीर्षक किस ओर संकेत करता है?"
+      },
+      "options": {
+        "a": {"en": "The Intruder wanting to swap identities and become Gerrard", "hi": "घुसपैठिए की जेरार्ड की पहचान अपनाकर उसकी जगह लेने की इच्छा"},
+        "b": {"en": "Gerrard wanting to become a jewel thief", "hi": "जेरार्ड की गहनों का चोर बनने की इच्छा"},
+        "c": {"en": "A famous book Gerrard was reading", "hi": "एक प्रसिद्ध किताब जो जेरार्ड पढ़ रहे थे"},
+        "d": {"en": "A conversation between two police officers", "hi": "दो पुलिस अधिकारियों के बीच की बातचीत"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the main moral or message of 'If I Were You'?",
+        "hi": "'इफ आई वर यू' का मुख्य संदेश या शिक्षा क्या है?"
+      },
+      "options": {
+        "a": {"en": "Never live alone in a cottage", "hi": "कभी भी कॉटेज में अकेले न रहें"},
+        "b": {"en": "Presence of mind and intelligence can overcome even dangerous situations", "hi": "सूझबूझ और बुद्धिमत्ता से खतरनाक स्थितियों पर भी काबू पाया जा सकता है"},
+        "c": {"en": "Always keep a gun at home", "hi": "घर में हमेशा बंदूक रखें"},
+        "d": {"en": "Avoid becoming a playwright", "hi": "नाटककार बनने से बचें"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
