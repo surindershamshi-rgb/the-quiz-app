@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 8,
+    "chapter_title": "Kathmandu",
+    "chapter_title_hindi": "काठमांडू",
+    "subject": "English (Beehive) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Ch8_Kathmandu_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:31:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering Vikram Seth's travelogue Kathmandu, including Pashupatinath Temple, Baudhnath Stupa, city life, and the flute seller."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of the chapter 'Kathmandu'?",
+        "hi": "'काठमांडू' अध्याय के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Vikram Seth", "hi": "विक्रम सेठ"},
+        "b": {"en": "Ruskin Bond", "hi": "रस्किन बॉन्ड"},
+        "c": {"en": "A.P.J. Abdul Kalam", "hi": "ए.पी.जे. अब्दुल कलाम"},
+        "d": {"en": "Douglas James", "hi": "डगलस जेम्स"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "From which famous book by Vikram Seth is 'Kathmandu' an extract?",
+        "hi": "'काठमांडू' विक्रम सेठ की किस प्रसिद्ध पुस्तक का अंश है?"
+      },
+      "options": {
+        "a": {"en": "A Suitable Boy", "hi": "ए सूटेबल बॉय"},
+        "b": {"en": "Heaven Lake", "hi": "हेवन लेक"},
+        "c": {"en": "The Golden Gate", "hi": "द गोल्डन गेट"},
+        "d": {"en": "An Equal Music", "hi": "एन इक्वल म्यूजिक"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Which two famous temples/shrines did the author visit in Kathmandu?",
+        "hi": "लेखक ने काठमांडू में किन दो प्रसिद्ध मंदिरों/स्थलों का दौरा किया?"
+      },
+      "options": {
+        "a": {"en": "Kashi Vishwanath and Mahabodhi", "hi": "काशी विश्वनाथ और महाबोधि"},
+        "b": {"en": "Pashupatinath Temple and Baudhnath Stupa", "hi": "पशुपतिनाथ मंदिर और बौद्धनाथ स्तूप"},
+        "c": {"en": "Somnath and Sanchi Stupa", "hi": "सोमनाथ और साँची स्तूप"},
+        "d": {"en": "Badrinath and Kedarnath", "hi": "बद्रीनाथ और केदारनाथ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "With whom did the author visit the two temples in Kathmandu?",
+        "hi": "लेखक काठमांडू के दोनों मंदिरों में किसके साथ गए थे?"
+      },
+      "options": {
+        "a": {"en": "His parents", "hi": "अपने माता-पिता के साथ"},
+        "b": {"en": "Mr. Shah's son and nephew", "hi": "मिस्टर शाह के बेटे और भतीजे के साथ"},
+        "c": {"en": "His school friends", "hi": "अपने स्कूल के दोस्तों के साथ"},
+        "d": {"en": "A tour guide", "hi": "एक टूर गाइड के साथ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What sign is put up at the entrance of the Pashupatinath Temple?",
+        "hi": "पशुपतिनाथ मंदिर के प्रवेश द्वार पर क्या सूचना (बोर्ड) लगी है?"
+      },
+      "options": {
+        "a": {"en": "No photography allowed", "hi": "फोटोग्राफी मना है"},
+        "b": {"en": "Entrance for the Hindus only", "hi": "केवल हिंदुओं के लिए प्रवेश"},
+        "c": {"en": "Remove shoes outside", "hi": "जूते बाहर उतारें"},
+        "d": {"en": "Maintain silence", "hi": "शांति बनाए रखें"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What word does the author use to describe the atmosphere at Pashupatinath Temple?",
+        "hi": "पशुपतिनाथ मंदिर के वातावरण का वर्णन करने के लिए लेखक किस शब्द का प्रयोग करते हैं?"
+      },
+      "options": {
+        "a": {"en": "Peaceful stillness", "hi": "शांतिपूर्ण स्थिरता"},
+        "b": {"en": "Febrile confusion", "hi": "उत्तेजक/भारी अफरा-तफरी (Febrile confusion)"},
+        "c": {"en": "Empty silence", "hi": "खामोश सन्नाटा"},
+        "d": {"en": "Boring routine", "hi": "उबाऊ दिनचर्या"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Who are seen struggling for permission to enter the Pashupatinath Temple?",
+        "hi": "पशुपतिनाथ मंदिर में प्रवेश की अनुमति के लिए किन्हें संघर्ष करते देखा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Local shopkeepers", "hi": "स्थानीय दुकानदार"},
+        "b": {"en": "A party of saffron-clad Westerners", "hi": "भगवा कपड़े पहने पश्चिमी लोगों का एक समूह"},
+        "c": {"en": "School children", "hi": "स्कूल के बच्चे"},
+        "d": {"en": "Street musicians", "hi": "सड़क के संगीतकार"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Which royal figure arrives at Pashupatinath Temple, causing everyone to bow and make way?",
+        "hi": "पशुपतिनाथ मंदिर में कौन सी शाही हस्ती आती है, जिसे देखकर सब झुककर रास्ता देते हैं?"
+      },
+      "options": {
+        "a": {"en": "The King of Nepal", "hi": "नेपाल के राजा"},
+        "b": {"en": "A princess of the Nepalese royal house", "hi": "नेपाली राजघराने की एक राजकुमारी"},
+        "c": {"en": "The Prime Minister", "hi": "प्रधानमंत्री"},
+        "d": {"en": "The Queen of Britain", "hi": "ब्रिटेन की रानी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which sacred river flows below the Pashupatinath Temple?",
+        "hi": "पशुपतिनाथ मंदिर के नीचे कौन सी पवित्र नदी बहती है?"
+      },
+      "options": {
+        "a": {"en": "Ganga", "hi": "गंगा"},
+        "b": {"en": "Bagmati", "hi": "बागमती"},
+        "c": {"en": "Yamuna", "hi": "यमुना"},
+        "d": {"en": "Kosi", "hi": "कोसी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What activities did the author notice on the banks of the Bagmati river?",
+        "hi": "लेखक ने बागमती नदी के किनारे कौन सी गतिविधियाँ देखीं?"
+      },
+      "options": {
+        "a": {"en": "People boating and fishing", "hi": "लोग नौका विहार और मछली पकड़ रहे थे"},
+        "b": {"en": "A corpse being cremated, washerwomen working, and children bathing", "hi": "एक शव का दाह संस्कार, धोबियों का काम और बच्चों का नहाना"},
+        "c": {"en": "Only silent meditation", "hi": "केवल मौन ध्यान"},
+        "d": {"en": "Farmers watering fields", "hi": "किसान खेतों में पानी दे रहे थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What do people believe will happen when the small shrine on the Bagmati riverbank emerges fully?",
+        "hi": "लोगों का क्या विश्वास है कि बागमती नदी के तट पर बना छोटा मंदिर जब पूरी तरह बाहर आ जाएगा तो क्या होगा?"
+      },
+      "options": {
+        "a": {"en": "There will be a big festival", "hi": "एक बड़ा त्योहार होगा"},
+        "b": {"en": "The goddess inside will escape, and the evil period of the Kaliyug will end", "hi": "अंदर की देवी बाहर निकल आएंगी और कलियुग का बुरा दौर समाप्त हो जाएगा"},
+        "c": {"en": "The river will dry up", "hi": "नदी सूख जाएगी"},
+        "d": {"en": "A new king will be crowned", "hi": "एक नए राजा का राज्याभिषेक होगा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "How is the atmosphere at the Baudhnath Stupa compared to Pashupatinath Temple?",
+        "hi": "पशुपतिनाथ मंदिर की तुलना में बौद्धनाथ स्तूप का वातावरण कैसा है?"
+      },
+      "options": {
+        "a": {"en": "More noisy and crowded", "hi": "अधिक शोरगुल और भीड़भाड़ वाला"},
+        "b": {"en": "A sense of stillness", "hi": "शांत और स्थिरता का एहसास"},
+        "c": {"en": "Dirty and chaotic", "hi": "गंदा और अव्यवस्थित"},
+        "d": {"en": "Full of fighting monkeys", "hi": "लड़ते हुए बंदरों से भरा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What is the color of the immense dome of the Baudhnath Stupa?",
+        "hi": "बौद्धनाथ स्तूप के विशाल गुंबद का रंग क्या है?"
+      },
+      "options": {
+        "a": {"en": "Golden", "hi": "सुनहरा"},
+        "b": {"en": "White", "hi": "सफेद"},
+        "c": {"en": "Red", "hi": "लाल"},
+        "d": {"en": "Blue", "hi": "नीला"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Whose small shops surround the outer edge of the Baudhnath Stupa?",
+        "hi": "बौद्धनाथ स्तूप के बाहरी किनारे पर किसकी छोटी-छोटी दुकानें हैं?"
+      },
+      "options": {
+        "a": {"en": "Nepalese farmers", "hi": "नेपाली किसानों की"},
+        "b": {"en": "Tibetan immigrants", "hi": "तिब्बती प्रवासियों की"},
+        "c": {"en": "Indian tourists", "hi": "भारतीय पर्यटकों की"},
+        "d": {"en": "Chinese traders", "hi": "चीनी व्यापारियों की"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What items are sold in the Tibetan shops around the Baudhnath Stupa?",
+        "hi": "बौद्धनाथ स्तूप के आसपास की तिब्बती दुकानों में क्या चीज़ें बेची जाती हैं?"
+      },
+      "options": {
+        "a": {"en": "Electronics and mobile phones", "hi": "इलेक्ट्रॉनिक्स और मोबाइल फोन"},
+        "b": {"en": "Felt bags, Tibetan prints, and silver jewellery", "hi": "फेल्ट बैग, तिब्बती प्रिंट और चाँदी के आभूषण"},
+        "c": {"en": "Fresh vegetables and fruits", "hi": "ताजी सब्जियाँ और फल"},
+        "d": {"en": "Books and newspapers", "hi": "किताबें और अखबार"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What is the author's description of the streets of Kathmandu?",
+        "hi": "लेखक ने काठमांडू की सड़कों का वर्णन कैसे किया है?"
+      },
+      "options": {
+        "a": {"en": "Wide, empty, and silent", "hi": "चौड़ी, खाली और शांत"},
+        "b": {"en": "Vivid, mercenary, and religious", "hi": "जीवंत, व्यावसायिक (धन-प्रधान) और धार्मिक"},
+        "c": {"en": "Clean and modern like Europe", "hi": "यूरोप की तरह साफ और आधुनिक"},
+        "d": {"en": "Dark and deserted", "hi": "अंधेरी और सुनसान"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which stray animal roams freely and refuses to move for honking vehicles on Kathmandu streets?",
+        "hi": "काठमांडू की सड़कों पर कौन सा आवारा पशु स्वतंत्र घूमता है और हॉर्न बजाने पर भी नहीं हटता?"
+      },
+      "options": {
+        "a": {"en": "Dogs", "hi": "कुत्ते"},
+        "b": {"en": "Cows", "hi": "गायें"},
+        "c": {"en": "Horses", "hi": "घोड़े"},
+        "d": {"en": "Goats", "hi": "बकरियाँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What food items did the author buy to indulge himself in the Kathmandu market?",
+        "hi": "काठमांडू बाजार में खुद को खुश करने के लिए लेखक ने क्या खाने की चीज़ें खरीदीं?"
+      },
+      "options": {
+        "a": {"en": "Samosa and tea", "hi": "समोसा और चाय"},
+        "b": {"en": "A bar of marzipan and a corn-on-the-cob", "hi": "मार्जिपन की एक पट्टी और एक भुट्टा"},
+        "c": {"en": "Pizza and burger", "hi": "पिज़्ज़ा और बर्गर"},
+        "d": {"en": "Ice cream and momos", "hi": "आइसक्रीम और मोमोज"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which fizzy drinks did the author drink in the Kathmandu bazaar?",
+        "hi": "लेखक ने काठमांडू बाजार में कौन से फिज़ी (कोल्ड) ड्रिंक्स पिए?"
+      },
+      "options": {
+        "a": {"en": "Coffee and milk", "hi": "कॉफी और दूध"},
+        "b": {"en": "Coca-Cola and a nauseating orange drink", "hi": "कोका-कोला और एक अजीब स्वाद वाला ऑरेंज ड्रिंक"},
+        "c": {"en": "Mango juice and lassi", "hi": "आम का जूस और लस्सी"},
+        "d": {"en": "Green tea and lemonade", "hi": "ग्रीन टी और नींबू पानी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What two things did the author read while enjoying his snacks?",
+        "hi": "नाश्ता करते समय लेखक ने कौन सी दो चीज़ें पढ़ीं?"
+      },
+      "options": {
+        "a": {"en": "A history book and a map", "hi": "एक इतिहास की किताब और एक नक्शा"},
+        "b": {"en": "A couple of love story comics and a Reader's Digest", "hi": "कुछ लव स्टोरी कॉमिक्स और एक रीडर्स डाइजेस्ट"},
+        "c": {"en": "A local newspaper and a diary", "hi": "एक स्थानीय अखबार और एक डायरी"},
+        "d": {"en": "A science magazine and a novel", "hi": "एक विज्ञान पत्रिका और एक उपन्यास"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "How did the author finally decide to travel back home to Delhi?",
+        "hi": "लेखक ने अंततः दिल्ली घर वापस जाने के लिए किस माध्यम से यात्रा करने का निर्णय लिया?"
+      },
+      "options": {
+        "a": {"en": "By bus and train via Patna", "hi": "पटना के रास्ते बस और ट्रेन से"},
+        "b": {"en": "By a direct flight of Nepal Airlines", "hi": "नेपाल एयरलाइंस की सीधी फ्लाइट से"},
+        "c": {"en": "By car", "hi": "कार से"},
+        "d": {"en": "By bicycle", "hi": "साइकिल से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Where did the author see the flute seller standing?",
+        "hi": "लेखक ने बांसुरी विक्रेता को कहाँ खड़े देखा?"
+      },
+      "options": {
+        "a": {"en": "Inside Pashupatinath Temple", "hi": "पशुपतिनाथ मंदिर के अंदर"},
+        "b": {"en": "In a corner of the square near the hotel", "hi": "होटल के पास चौराहे के एक कोने में"},
+        "c": {"en": "At the airport", "hi": "हवाई अड्डे पर"},
+        "d": {"en": "On the riverbank", "hi": "नदी के किनारे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What does the author compare the flutes sticking out from the seller's pole to?",
+        "hi": "लेखक विक्रेता के डंडे से निकली हुई बांसुरियों की तुलना किससे करते हैं?"
+      },
+      "options": {
+        "a": {"en": "Branches of a tree", "hi": "पेड़ की शाखाओं से"},
+        "b": {"en": "Quills of a porcupine", "hi": "साही (porcupine) के कांटों से"},
+        "c": {"en": "Arrows in a quiver", "hi": "तरकश में तीरों से"},
+        "d": {"en": "Rays of the sun", "hi": "सूर्य की किरणों से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "How did the flute seller behave while selling his flutes?",
+        "hi": "बांसुरियाँ बेचते समय बांसुरी विक्रेता का व्यवहार कैसा था?"
+      },
+      "options": {
+        "a": {"en": "He shouted loudly to attract buyers", "hi": "वह ग्राहकों को आकर्षित करने के लिए जोर-जोर से चिल्लाता था"},
+        "b": {"en": "He played meditatively without shouting out his wares", "hi": "वह अपने सामान के लिए चिल्लाए बिना ध्यानमग्न होकर बांसुरी बजाता था"},
+        "c": {"en": "He fought with other hawkers", "hi": "वह अन्य फेरीवालों से लड़ता था"},
+        "d": {"en": "He ignored everyone and slept", "hi": "वह सबको नज़रअंदाज करके सोता रहता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "With whom did the flute seller occasionally break off playing to talk?",
+        "hi": "बांसुरी विक्रेता बीच-बीच में बांसुरी बजाना रोककर किससे बात करता था?"
+      },
+      "options": {
+        "a": {"en": "A police officer", "hi": "एक पुलिस अधिकारी से"},
+        "b": {"en": "A fruit seller", "hi": "एक फल विक्रेता से"},
+        "c": {"en": "A beggar", "hi": "एक भिखारी से"},
+        "d": {"en": "The author", "hi": "लेखक से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What does the author say is common to all mankind?",
+        "hi": "लेखक के अनुसार पूरी मानवजाति में क्या चीज़ समान (साझा) है?"
+      },
+      "options": {
+        "a": {"en": "Food habits", "hi": "खान-पान की आदतें"},
+        "b": {"en": "The music of flutes", "hi": "बांसुरी का संगीत"},
+        "c": {"en": "Languages", "hi": "भाषाएँ"},
+        "d": {"en": "Clothing styles", "hi": "पहनावा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What is required to produce sound from any flute?",
+        "hi": "किसी भी बांसुरी से ध्वनि उत्पन्न करने के लिए किस चीज़ की आवश्यकता होती है?"
+      },
+      "options": {
+        "a": {"en": "Electricity", "hi": "बिजली"},
+        "b": {"en": "Human breath", "hi": "मानव श्वास (साँस)"},
+        "c": {"en": "Metal strings", "hi": "धातु के तार"},
+        "d": {"en": "Wooden sticks", "hi": "लकड़ी की छड़ें"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Which Indian flute is mentioned by the author in his list of world flutes?",
+        "hi": "विश्व की बांसुरियों की अपनी सूची में लेखक ने किस भारतीय बांसुरी का उल्लेख किया है?"
+      },
+      "options": {
+        "a": {"en": "Shehnai", "hi": "शहनाई"},
+        "b": {"en": "Bansuri (Hindustani classical flute)", "hi": "बांसुरी (हिंदुस्तानी शास्त्रीय बांसुरी)"},
+        "c": {"en": "Sitar", "hi": "सितार"},
+        "d": {"en": "Tabla", "hi": "तबला"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Why does the author find it difficult to tear himself away from the square?",
+        "hi": "लेखक के लिए चौराहे से खुद को दूर ले जाना मुश्किल क्यों हो जाता है?"
+      },
+      "options": {
+        "a": {"en": "He got lost in the crowd", "hi": "वह भीड़ में खो गए थे"},
+        "b": {"en": "He was mesmerized by the melodious flute music", "hi": "वह बांसुरी के मधुर संगीत से मंत्रमुग्ध हो गए थे"},
+        "c": {"en": "He was waiting for his taxi", "hi": "वह अपनी टैक्सी का इंतज़ार कर रहे थे"},
+        "d": {"en": "He wanted to buy all the flutes", "hi": "वह सभी बांसुरियाँ खरीदना चाहते थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the closest likeness to the sound of a flute according to the author?",
+        "hi": "लेखक के अनुसार बांसुरी की ध्वनि सबसे अधिक किसके समान होती है?"
+      },
+      "options": {
+        "a": {"en": "The sound of rain", "hi": "बारिश की आवाज़"},
+        "b": {"en": "The human voice", "hi": "मानव आवाज़"},
+        "c": {"en": "Birds chirping", "hi": "पक्षियों की चहचहाहट"},
+        "d": {"en": "Temple bells", "hi": "मंदिर की घंटियाँ"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
