@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 2,
+    "chapter_title": "Sectors of the Indian Economy",
+    "chapter_title_hindi": "भारतीय अर्थव्यवस्था के क्षेत्रक",
+    "subject": "Economics (Understanding Economic Development) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Economics_Ch2_Sectors_of_the_Indian_Economy_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:27:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering Primary/Secondary/Tertiary sectors, GDP, disguised unemployment, MGNREGA 2005, Organised/Unorganised sectors, and Public/Private sectors."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Activities that produce a good by directly exploiting natural resources belong to which sector?",
+        "hi": "प्राकृतिक संसाधनों के प्रत्यक्ष उपयोग से वस्तुओं का उत्पादन करने वाली गतिविधियाँ किस क्षेत्रक में आती हैं?"
+      },
+      "options": {
+        "a": {"en": "Primary sector", "hi": "प्राथमिक क्षेत्रक"},
+        "b": {"en": "Secondary sector", "hi": "द्वितीयक क्षेत्रक"},
+        "c": {"en": "Tertiary sector", "hi": "तृतीयक क्षेत्रक"},
+        "d": {"en": "Private sector", "hi": "निजी क्षेत्रक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Why is the primary sector also called the 'agriculture and related sector'?",
+        "hi": "प्राथमिक क्षेत्रक को 'कृषि एवं सहायक क्षेत्रक' भी क्यों कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Because most of the natural products we get are from agriculture, dairy, fishing, and forestry", "hi": "क्योंकि हमें अधिकांश प्राकृतिक उत्पाद कृषि, डेयरी, मत्स्यन और वनों से प्राप्त होते हैं"},
+        "b": {"en": "Because it only manufactures tractors", "hi": "क्योंकि इसमें केवल ट्रैक्टर बनाए जाते हैं"},
+        "c": {"en": "Because it is run exclusively by banks", "hi": "क्योंकि इसे केवल बैंक चलाते हैं"},
+        "d": {"en": "Because it only provides transport services", "hi": "क्योंकि यह केवल परिवहन सेवाएँ देता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "The secondary sector covers activities in which natural products are changed into other forms through...",
+        "hi": "द्वितीयक क्षेत्रक में उन गतिविधियों को शामिल किया जाता है जिनमें प्राकृतिक उत्पादों को किस प्रक्रिया से अन्य रूपों में बदला जाता है?"
+      },
+      "options": {
+        "a": {"en": "Manufacturing (industrial activity)", "hi": "विनिर्माण (औद्योगिक गतिविधि)"},
+        "b": {"en": "Direct harvesting", "hi": "सीधी कटाई"},
+        "c": {"en": "Banking and insurance", "hi": "बैंकिंग और बीमा"},
+        "d": {"en": "Teaching and healthcare", "hi": "शिक्षण और स्वास्थ्य सेवा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Why is the tertiary sector also called the 'service sector'?",
+        "hi": "तृतीयक क्षेत्रक को 'सेवा क्षेत्रक' भी क्यों कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Because it generates services like transport, banking, communication, and trade rather than goods", "hi": "क्योंकि यह वस्तुओं की बजाय परिवहन, बैंकिंग, संचार और व्यापार जैसी सेवाएँ उत्पन्न करता है"},
+        "b": {"en": "Because it extracts minerals from the earth", "hi": "क्योंकि यह धरती से खनिज निकालता है"},
+        "c": {"en": "Because it only makes cloth in factories", "hi": "क्योंकि यह केवल कारखानों में कपड़ा बनाता है"},
+        "d": {"en": "Because it is free of cost for everyone", "hi": "क्योंकि यह सभी के लिए निःशुल्क है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which of the following goods are counted when calculating the Gross Domestic Product (GDP) of a country?",
+        "hi": "किसी देश के सकल घरेलू उत्पाद (GDP) की गणना करते समय निम्नलिखित में से किन वस्तुओं को गिना जाता है?"
+      },
+      "options": {
+        "a": {"en": "Only final goods and services", "hi": "केवल अंतिम वस्तुएँ और सेवाएँ"},
+        "b": {"en": "Only intermediate goods", "hi": "केवल मध्यवर्ती वस्तुएँ"},
+        "c": {"en": "Both raw materials and final goods separately", "hi": "कच्चा माल और अंतिम वस्तुएँ दोनों अलग-अलग"},
+        "d": {"en": "Only imported luxury items", "hi": "केवल आयातित विलासिता की वस्तुएँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What is Gross Domestic Product (GDP)?",
+        "hi": "सकल घरेलू उत्पाद (GDP) क्या है?"
+      },
+      "options": {
+        "a": {"en": "The value of all final goods and services produced within a country during a particular year", "hi": "किसी विशेष वर्ष में देश के भीतर उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य"},
+        "b": {"en": "The total population of a country", "hi": "किसी देश की कुल जनसंख्या"},
+        "c": {"en": "The total taxes collected by municipalities", "hi": "नगरपालिकाओं द्वारा एकत्र कुल कर"},
+        "d": {"en": "The number of factories registered in a state", "hi": "किसी राज्य में पंजीकृत कारखानों की संख्या"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Which central government ministry undertakes the mammoth task of measuring GDP in India?",
+        "hi": "भारत में GDP मापने का विशाल कार्य किस केंद्रीय मंत्रालय द्वारा किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Ministry of Statistics and Programme Implementation (Central Government ministry)", "hi": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (केंद्र सरकार)"},
+        "b": {"en": "Ministry of Railways", "hi": "रेल मंत्रालय"},
+        "c": {"en": "Ministry of Tourism", "hi": "पर्यटन मंत्रालय"},
+        "d": {"en": "Ministry of Sports", "hi": "खेल मंत्रालय"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Which sector has emerged as the largest producing sector in India's GDP in recent decades?",
+        "hi": "हाल के दशकों में भारत की GDP में सबसे बड़े उत्पादक क्षेत्रक के रूप में कौन सा क्षेत्रक उभरा है?"
+      },
+      "options": {
+        "a": {"en": "Tertiary sector", "hi": "तृतीयक क्षेत्रक"},
+        "b": {"en": "Primary sector", "hi": "प्राथमिक क्षेत्रक"},
+        "c": {"en": "Secondary sector", "hi": "द्वितीयक क्षेत्रक"},
+        "d": {"en": "Quaternary sector", "hi": "चतुर्थक क्षेत्रक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which sector continues to be the largest employer in India?",
+        "hi": "भारत में सबसे बड़ा नियोक्ता (रोजगार देने वाला) क्षेत्रक कौन सा बना हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Primary sector", "hi": "प्राथमिक क्षेत्रक"},
+        "b": {"en": "Tertiary sector", "hi": "तृतीयक क्षेत्रक"},
+        "c": {"en": "Secondary sector", "hi": "द्वितीयक क्षेत्रक"},
+        "d": {"en": "Software sector", "hi": "सॉफ्टवेयर क्षेत्रक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "When more people are working on a piece of farm land than are actually needed, and removing a few does not affect production, it is called...",
+        "hi": "जब किसी खेत पर आवश्यकता से अधिक लोग काम कर रहे हों और कुछ को हटाने पर भी उत्पादन प्रभावित न हो, तो उसे क्या कहते हैं?"
+      },
+      "options": {
+        "a": {"en": "Disguised unemployment (underemployment)", "hi": "प्रच्छन्न बेरोजगारी (अल्प-बेरोजगारी)"},
+        "b": {"en": "Open unemployment", "hi": "खुली बेरोजगारी"},
+        "c": {"en": "Structural unemployment", "hi": "संरचनात्मक बेरोजगारी"},
+        "d": {"en": "Voluntary retirement", "hi": "स्वैच्छिक सेवानिवृत्ति"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Disguised unemployment is most commonly found in which sector in India?",
+        "hi": "भारत में प्रच्छन्न बेरोजगारी सामान्यतः किस क्षेत्रक में सबसे अधिक पाई जाती है?"
+      },
+      "options": {
+        "a": {"en": "Agricultural (Primary) sector", "hi": "कृषि (प्राथमिक) क्षेत्रक"},
+        "b": {"en": "Banking sector", "hi": "बैंकिंग क्षेत्रक"},
+        "c": {"en": "Aviation sector", "hi": "विमानन क्षेत्रक"},
+        "d": {"en": "Information Technology sector", "hi": "सूचना प्रौद्योगिकी क्षेत्रक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What is the full form of MGNREGA 2005?",
+        "hi": "MGNREGA 2005 का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005", "hi": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम, 2005"},
+        "b": {"en": "National Rural Education Grant Act, 2005", "hi": "राष्ट्रीय ग्रामीण शिक्षा अनुदान अधिनियम, 2005"},
+        "c": {"en": "Modern Government Export Growth Act, 2005", "hi": "आधुनिक सरकारी निर्यात वृद्धि अधिनियम, 2005"},
+        "d": {"en": "Metropolitan Urban Housing Act, 2005", "hi": "महानगरीय शहरी आवास अधिनियम, 2005"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "How many days of guaranteed wage employment in a year are promised to rural households under MGNREGA 2005?",
+        "hi": "MGNREGA 2005 के तहत ग्रामीण परिवारों को वर्ष में कितने दिनों के गारंटीकृत रोजगार का आश्वासन दिया जाता है?"
+      },
+      "options": {
+        "a": {"en": "100 days", "hi": "100 दिन"},
+        "b": {"en": "50 days", "hi": "50 दिन"},
+        "c": {"en": "150 days", "hi": "150 दिन"},
+        "d": {"en": "365 days", "hi": "365 दिन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "If the government fails in its duty to provide employment under MGNREGA 2005, what does it give to the applicant?",
+        "hi": "यदि सरकार MGNREGA 2005 के तहत रोजगार उपलब्ध कराने में विफल रहती है, तो वह आवेदक को क्या देती है?"
+      },
+      "options": {
+        "a": {"en": "Unemployment allowance", "hi": "बेरोजगारी भत्ता"},
+        "b": {"en": "Free agricultural land", "hi": "मुफ्त कृषि भूमि"},
+        "c": {"en": "A government car", "hi": "एक सरकारी कार"},
+        "d": {"en": "Zero-interest gold loan", "hi": "शून्य ब्याज स्वर्ण ऋण"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Which sector covers enterprises where terms of employment are regular, workers have assured work, and government rules/regulations are followed?",
+        "hi": "कौन सा क्षेत्रक उन उद्यमों को शामिल करता है जहाँ रोजगार की शर्तें नियमित हैं, काम सुनिश्चित है और सरकारी नियम लागू होते हैं?"
+      },
+      "options": {
+        "a": {"en": "Organised sector", "hi": "संगठित क्षेत्रक"},
+        "b": {"en": "Unorganised sector", "hi": "असंगठित क्षेत्रक"},
+        "c": {"en": "Informal street sector", "hi": "अनौपचारिक सड़क क्षेत्रक"},
+        "d": {"en": "Seasonal sector", "hi": "मौसमी क्षेत्रक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which of the following benefits do workers typically get in the organised sector?",
+        "hi": "संगठित क्षेत्रक में श्रमिकों को सामान्यतः निम्नलिखित में से कौन से लाभ मिलते हैं?"
+      },
+      "options": {
+        "a": {"en": "Paid leave, provident fund, gratuity, and fixed working hours", "hi": "सवैतनिक अवकाश, भविष्य निधि, ग्रेच्युटी और तय काम के घंटे"},
+        "b": {"en": "No job security and no paid holidays", "hi": "कोई नौकरी सुरक्षा नहीं और कोई सवैतनिक छुट्टी नहीं"},
+        "c": {"en": "Unpaid overtime mandatory every day", "hi": "प्रतिदिन बिना वेतन के अनिवार्य ओवरटाइम"},
+        "d": {"en": "No medical facilities ever", "hi": "कोई चिकित्सा सुविधा नहीं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which of the following is a characteristic of the unorganised sector?",
+        "hi": "निम्नलिखित में से कौन सी असंगठित क्षेत्रक की विशेषता है?"
+      },
+      "options": {
+        "a": {"en": "Small and scattered units outside government control, low-paid and irregular jobs", "hi": "सरकारी नियंत्रण से बाहर छोटी और बिखरी इकाइयाँ, कम वेतन और अनियमित नौकरियाँ"},
+        "b": {"en": "Fixed pensions for every employee", "hi": "प्रत्येक कर्मचारी के लिए निश्चित पेंशन"},
+        "c": {"en": "Strict adherence to the Factories Act", "hi": "कारखाना अधिनियम का कड़ा पालन"},
+        "d": {"en": "Mandatory paid sick leave", "hi": "अनिवार्य सवैतनिक बीमारी अवकाश"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Who owns most of the assets and provides all services in the 'Public Sector'?",
+        "hi": "'सार्वजनिक क्षेत्रक' में अधिकांश परिसंपत्तियों का स्वामित्व और सभी सेवाएँ कौन प्रदान करता है?"
+      },
+      "options": {
+        "a": {"en": "The Government", "hi": "सरकार"},
+        "b": {"en": "Private individuals", "hi": "निजी व्यक्ति"},
+        "c": {"en": "Foreign companies only", "hi": "केवल विदेशी कंपनियाँ"},
+        "d": {"en": "Village landlords", "hi": "गाँव के जमींदार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which of the following is an example of the Public Sector?",
+        "hi": "निम्नलिखित में से कौन सा सार्वजनिक क्षेत्रक का उदाहरण है?"
+      },
+      "options": {
+        "a": {"en": "Indian Railways and Post Office", "hi": "भारतीय रेलवे और डाकघर"},
+        "b": {"en": "Tata Iron and Steel Company (TISCO)", "hi": "टाटा आयरन एंड स्टील कंपनी (TISCO)"},
+        "c": {"en": "Reliance Industries Limited (RIL)", "hi": "रिलायंस इंडस्ट्रीज लिमिटेड (RIL)"},
+        "d": {"en": "A private neighbourhood grocery shop", "hi": "पड़ोस की निजी किराना दुकान"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What is the main motive guiding activities in the Private Sector?",
+        "hi": "निजी क्षेत्रक में गतिविधियों का मुख्य उद्देश्य क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "To earn profits", "hi": "लाभ कमाना"},
+        "b": {"en": "Only social welfare without revenue", "hi": "बिना राजस्व के केवल सामाजिक कल्याण"},
+        "c": {"en": "Collecting income tax", "hi": "आयकर एकत्र करना"},
+        "d": {"en": "Running Parliament", "hi": "संसद चलाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Why does the government invest in public sector activities like roads, bridges, dams, and electricity?",
+        "hi": "सरकार सड़कों, पुलों, बाँधों और बिजली जैसी सार्वजनिक क्षेत्रक गतिविधियों में निवेश क्यों करती है?"
+      },
+      "options": {
+        "a": {"en": "They require huge sums of money and are essential for the whole society at affordable rates", "hi": "इनमें भारी धनराशि लगती है और ये पूरे समाज के लिए सस्ती दरों पर आवश्यक होती हैं"},
+        "b": {"en": "Because private companies are legally banned from building roads", "hi": "क्योंकि निजी कंपनियाँ सड़कें बनाने से कानूनी रूप से प्रतिबंधित हैं"},
+        "c": {"en": "To decrease employment in rural areas", "hi": "ग्रामीण क्षेत्रों में रोजगार कम करने के लिए"},
+        "d": {"en": "Because roads generate no economic benefit", "hi": "क्योंकि सड़कों से कोई आर्थिक लाभ नहीं होता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which of the following is considered an 'intermediate good' in the production of a biscuit packet?",
+        "hi": "बिस्कुट के एक पैकेट के उत्पादन में निम्नलिखित में से किसे 'मध्यवर्ती वस्तु' माना जाएगा?"
+      },
+      "options": {
+        "a": {"en": "Wheat flour and sugar bought by the biscuit company", "hi": "बिस्कुट कंपनी द्वारा खरीदा गया गेहूँ का आटा और चीनी"},
+        "b": {"en": "The final biscuit packet bought by a consumer", "hi": "उपभोक्ता द्वारा खरीदा गया अंतिम बिस्कुट का पैकेट"},
+        "c": {"en": "The consumer's dining table", "hi": "उपभोक्ता की डाइनिंग टेबल"},
+        "d": {"en": "The family's monthly income", "hi": "परिवार की मासिक आय"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which of the following activities belongs to the Secondary Sector?",
+        "hi": "निम्नलिखित में से कौन सी गतिविधि द्वितीयक क्षेत्रक से संबंधित है?"
+      },
+      "options": {
+        "a": {"en": "Making bricks from earth to build houses", "hi": "घर बनाने के लिए मिट्टी से ईंटें बनाना"},
+        "b": {"en": "Plucking tea leaves", "hi": "चाय की पत्तियाँ तोड़ना"},
+        "c": {"en": "Teaching in a school", "hi": "स्कूल में पढ़ाना"},
+        "d": {"en": "Driving a tourist bus", "hi": "पर्यटक बस चलाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Which of the following activities belongs to the Tertiary Sector?",
+        "hi": "निम्नलिखित में से कौन सी गतिविधि तृतीयक क्षेत्रक से संबंधित है?"
+      },
+      "options": {
+        "a": {"en": "Transporting goods by truck and storing them in godowns", "hi": "ट्रक द्वारा माल ढोना और गोदामों में भंडारण करना"},
+        "b": {"en": "Cultivating wheat on a farm", "hi": "खेत में गेहूँ उगाना"},
+        "c": {"en": "Spinning cotton yarn in a mill", "hi": "मिल में सूती धागा कातना"},
+        "d": {"en": "Catching fish in a river", "hi": "नदी में मछली पकड़ना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Why has the tertiary sector grown rapidly in India over the last few decades?",
+        "hi": "पिछले कुछ दशकों में भारत में तृतीयक क्षेत्रक तेजी से क्यों बढ़ा है?"
+      },
+      "options": {
+        "a": {"en": "Need for basic services (hospitals, schools), growth of agriculture/industry, rising incomes, and IT/communication services", "hi": "बुनियादी सेवाओं (अस्पताल, स्कूल) की माँग, कृषि/उद्योग का विकास, बढ़ती आय और आईटी/संचार सेवाओं का विस्तार"},
+        "b": {"en": "Complete shutdown of farming", "hi": "खेती का पूरी तरह बंद होना"},
+        "c": {"en": "Abolition of banks", "hi": "बैंकों की समाप्ति"},
+        "d": {"en": "Zero demand for transport", "hi": "परिवहन की शून्य माँग"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "In rural areas, who mostly belongs to the vulnerable unorganised sector needing government protection?",
+        "hi": "ग्रामीण क्षेत्रों में असंगठित क्षेत्रक के अंतर्गत किन लोगों को सरकारी सुरक्षा की सबसे अधिक आवश्यकता होती है?"
+      },
+      "options": {
+        "a": {"en": "Landless agricultural labourers, small and marginal farmers, sharecroppers, and artisans", "hi": "भूमिहीन कृषि मजदूर, छोटे और सीमांत किसान, बटाईदार और कारीगर"},
+        "b": {"en": "Senior civil servants", "hi": "वरिष्ठ सिविल सेवक"},
+        "c": {"en": "Central bank governors", "hi": "केंद्रीय बैंक के गवर्नर"},
+        "d": {"en": "Airlines pilots", "hi": "एयरलाइन पायलट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "In urban areas, the unorganised sector mainly comprises which type of workers?",
+        "hi": "शहरी क्षेत्रों में असंगठित क्षेत्रक में मुख्य रूप से किस प्रकार के श्रमिक शामिल होते हैं?"
+      },
+      "options": {
+        "a": {"en": "Workers in small-scale industry, casual construction workers, street vendors, and rag pickers", "hi": "लघु उद्योगों के श्रमिक, आकस्मिक निर्माण मजदूर, रेहड़ी-पटरी वाले और कबाड़ बीनने वाले"},
+        "b": {"en": "High Court judges", "hi": "उच्च न्यायालय के न्यायाधीश"},
+        "c": {"en": "Permanent university professors", "hi": "स्थायी विश्वविद्यालय प्रोफेसर"},
+        "d": {"en": "Officers of Indian Railways", "hi": "भारतीय रेलवे के अधिकारी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "How can more employment be created in rural areas according to NCERT?",
+        "hi": "NCERT के अनुसार ग्रामीण क्षेत्रों में अधिक रोजगार कैसे सृजित किया जा सकता है?"
+      },
+      "options": {
+        "a": {"en": "By investing in irrigation, rural roads, cold storage, agro-based industries like dal mills, and cheap farm credit", "hi": "सिंचाई, ग्रामीण सड़कों, कोल्ड स्टोरेज, दाल मिल जैसे कृषि-आधारित उद्योगों और सस्ते कृषि ऋण में निवेश करके"},
+        "b": {"en": "By closing rural banks", "hi": "ग्रामीण बैंक बंद करके"},
+        "c": {"en": "By banning vegetable cultivation", "hi": "सब्जी की खेती पर प्रतिबंध लगाकर"},
+        "d": {"en": "By removing all tractors and pumps", "hi": "सभी ट्रैक्टर और पंप हटाकर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What is the main reason why the share of the tertiary sector in employment has NOT grown as much as its share in GDP in India?",
+        "hi": "भारत में तृतीयक क्षेत्रक की रोजगार में हिस्सेदारी इसकी GDP हिस्सेदारी जितनी क्यों नहीं बढ़ी है?"
+      },
+      "options": {
+        "a": {"en": "Not enough jobs were created in the secondary and tertiary sectors to absorb workers from agriculture", "hi": "द्वितीयक और तृतीयक क्षेत्रकों में कृषि से श्रमिकों को खपाने लायक पर्याप्त रोजगार सृजित नहीं हुए"},
+        "b": {"en": "Farmers are banned from working in cities", "hi": "किसानों को शहरों में काम करने से रोका गया है"},
+        "c": {"en": "GDP counts only agricultural goods", "hi": "GDP केवल कृषि वस्तुओं की गिनती करती है"},
+        "d": {"en": "Factories employ zero workers", "hi": "कारखाने शून्य श्रमिक रखते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Which of the following is an example of 'interdependence' among the three sectors of the economy?",
+        "hi": "निम्नलिखित में से कौन सा अर्थव्यवस्था के तीनों क्षेत्रकों के बीच 'परस्पर निर्भरता' का उदाहरण है?"
+      },
+      "options": {
+        "a": {"en": "Farmers grow sugarcane (Primary), mills make sugar (Secondary), and trucks/shops transport and sell it (Tertiary)", "hi": "किसान गन्ना उगाते हैं (प्राथमिक), मिलें चीनी बनाती हैं (द्वितीयक), और ट्रक/दुकानें इसे ढोकर बेचते हैं (तृतीयक)"},
+        "b": {"en": "A school teaching history without using books or transport", "hi": "बिना किताबों या परिवहन के इतिहास पढ़ाने वाला स्कूल"},
+        "c": {"en": "A country closing all borders and stopping trade", "hi": "सभी सीमाएँ बंद कर व्यापार रोकने वाला देश"},
+        "d": {"en": "Keeping all grains unharvested in fields", "hi": "सभी अनाज खेतों में बिना काटे छोड़ देना"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
