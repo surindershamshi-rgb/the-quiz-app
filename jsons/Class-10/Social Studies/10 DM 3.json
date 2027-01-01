@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "chapter_title": "Safe Construction Practices",
+    "chapter_title_hindi": "सुरक्षित निर्माण अभ्यास",
+    "subject": "Disaster Management - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_DisasterManagement_Ch3_Safe_Construction_Practices_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:39:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering seismic zones of India, IS building codes, structural vs. non-structural mitigation, retrofitting, and safe hill/rural construction."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Why is safe construction the most effective long-term protection against earthquakes?",
+        "hi": "भूकंपों के विरुद्ध सुरक्षित निर्माण सबसे प्रभावी दीर्घकालिक सुरक्षा क्यों है?"
+      },
+      "options": {
+        "a": {"en": "Earthquakes do not kill people; poorly designed and collapsing buildings do", "hi": "भूकंप लोगों को नहीं मारते; खराब डिजाइन वाली और ढहती इमारतें मारती हैं"},
+        "b": {"en": "Safe buildings stop tectonic plates from moving", "hi": "सुरक्षित इमारतें विवर्तनिक प्लेटों को हिलने से रोकती हैं"},
+        "c": {"en": "It eliminates the need for early warning systems", "hi": "इससे प्रारंभिक चेतावनी प्रणालियों की जरूरत समाप्त हो जाती है"},
+        "d": {"en": "It lowers the Richter scale reading", "hi": "इससे रिक्टर स्केल की रीडिंग कम हो जाती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "How many seismic zones is India divided into under the Bureau of Indian Standards (BIS) zoning map?",
+        "hi": "भारतीय मानक ब्यूरो (BIS) के भूकंपीय क्षेत्र मानचित्र के तहत भारत को कितने भूकंपीय क्षेत्रों में बाँटा गया है?"
+      },
+      "options": {
+        "a": {"en": "Four zones (Zone II, Zone III, Zone IV, and Zone V)", "hi": "चार क्षेत्र (जोन II, जोन III, जोन IV और जोन V)"},
+        "b": {"en": "Two zones only", "hi": "केवल दो क्षेत्र"},
+        "c": {"en": "Seven zones", "hi": "सात क्षेत्र"},
+        "d": {"en": "Ten zones", "hi": "दस क्षेत्र"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Which seismic zone represents the highest earthquake hazard (very high damage risk) in India, including parts of Himachal Pradesh?",
+        "hi": "भारत में सर्वाधिक भूकंपीय खतरे (अत्यधिक क्षति जोखिम) वाला क्षेत्र कौन सा है, जिसमें हिमाचल प्रदेश के हिस्से भी आते हैं?"
+      },
+      "options": {
+        "a": {"en": "Zone V", "hi": "जोन V"},
+        "b": {"en": "Zone I", "hi": "जोन I"},
+        "c": {"en": "Zone II only", "hi": "केवल जोन II"},
+        "d": {"en": "Coastal Zone Zero", "hi": "तटीय जोन शून्य"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What is the main difference between 'structural' and 'non-structural' mitigation measures in buildings?",
+        "hi": "इमारतों में 'संरचनात्मक' और 'गैर-संरचनात्मक' शमन उपायों के बीच मुख्य अंतर क्या है?"
+      },
+      "options": {
+        "a": {"en": "Structural measures strengthen load-bearing elements (beams, columns, walls); non-structural measures secure fittings, shelves, tanks, and glass", "hi": "संरचनात्मक उपाय भार-वहन करने वाले हिस्सों (बीम, कॉलम, दीवार) को मजबूत करते हैं; गैर-संरचनात्मक उपाय अलमारियों, टंकियों और काँच को सुरक्षित करते हैं"},
+        "b": {"en": "Non-structural measures are only for bridges", "hi": "गैर-संरचनात्मक उपाय केवल पुलों के लिए होते हैं"},
+        "c": {"en": "Structural measures ignore foundation soil", "hi": "संरचनात्मक उपाय नींव की मिट्टी को अनदेखा करते हैं"},
+        "d": {"en": "There is no difference between them", "hi": "दोनों में कोई अंतर नहीं है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which of the following is an example of a 'non-structural' earthquake hazard inside a classroom or home?",
+        "hi": "कक्षा या घर के अंदर 'गैर-संरचनात्मक' भूकंपीय खतरे का उदाहरण क्या है?"
+      },
+      "options": {
+        "a": {"en": "Unanchored tall cupboards, heavy ceiling fans, and overhead water tanks", "hi": "बिना जुड़ी ऊँची अलमारियाँ, भारी छत के पंखे और छत की पानी की टंकियाँ"},
+        "b": {"en": "Reinforced concrete foundation", "hi": "प्रबलित कंक्रीट की नींव"},
+        "c": {"en": "Shear walls", "hi": "कतरनी दीवारें (Shear walls)"},
+        "d": {"en": "Seismic lintel bands", "hi": "भूकंपीय लिंटेल बैंड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What is 'Retrofitting' in disaster-resilient construction?",
+        "hi": "आपदा-रोधी निर्माण में 'रेट्रोफिटिंग' (Retrofitting) क्या है?"
+      },
+      "options": {
+        "a": {"en": "Modifying and strengthening existing buildings to make them more resistant to earthquakes or other hazards", "hi": "मौजूदा इमारतों में बदलाव कर उन्हें भूकंप या अन्य आपदाओं के प्रति अधिक प्रतिरोधी बनाना"},
+        "b": {"en": "Demolishing every school without rebuilding", "hi": "बिना दोबारा बनाए हर स्कूल को गिरा देना"},
+        "c": {"en": "Painting outer walls with bright colours", "hi": "बाहरी दीवारों को चमकीले रंगों से रंगना"},
+        "d": {"en": "Removing all doors and windows", "hi": "सभी दरवाजे और खिड़कियाँ हटाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Why are 'horizontal bands' (plinth band, lintel band, roof band) used in masonry buildings in earthquake-prone areas?",
+        "hi": "भूकंप-प्रवण क्षेत्रों में चिनाई वाली इमारतों में 'क्षैतिज बैंड' (प्लिंथ, लिंटेल और छत बैंड) क्यों लगाए जाते हैं?"
+      },
+      "options": {
+        "a": {"en": "They tie all walls together so the building acts as a single box unit during shaking", "hi": "वे सभी दीवारों को आपस में बाँधते हैं ताकि कंपन के दौरान इमारत एक इकाई के रूप में काम करे"},
+        "b": {"en": "They reduce the height of doors", "hi": "वे दरवाजों की ऊँचाई कम करते हैं"},
+        "c": {"en": "They prevent rainwater from entering pipes", "hi": "वे पाइपों में वर्षा जल जाने से रोकते हैं"},
+        "d": {"en": "They replace cement with mud", "hi": "वे सीमेंट की जगह मिट्टी का उपयोग करते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What is a common structural weakness in multi-storey buildings with 'open ground storeys' (parking stilts)?",
+        "hi": "'खुली भूतल मंजिल' (पार्किंग स्टिल्ट) वाली बहुमंजिला इमारतों में एक आम संरचनात्मक कमजोरी क्या होती है?"
+      },
+      "options": {
+        "a": {"en": "Soft-storey effect—lack of infill walls at ground level concentrates lateral stress and can cause collapse", "hi": "सॉफ्ट-स्टोरी प्रभाव—भूतल पर दीवारों की कमी से पार्श्विक तनाव केंद्रित होता है और इमारत गिर सकती है"},
+        "b": {"en": "Excessive roof insulation", "hi": "छत पर अत्यधिक इन्सुलेशन"},
+        "c": {"en": "Too many staircases", "hi": "बहुत अधिक सीढ़ियाँ"},
+        "d": {"en": "Over-sized foundations", "hi": "अत्यधिक बड़ी नींव"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Why should walls in load-bearing masonry buildings NOT have very large openings near corners?",
+        "hi": "भार-वहन करने वाली चिनाई इमारतों की दीवारों में कोनों के पास बहुत बड़े खुले हिस्से (खिड़की/दरवाजे) क्यों नहीं होने चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Large openings near corners weaken lateral resistance and cause cracking during tremors", "hi": "कोनों के पास बड़े खुले हिस्से पार्श्विक प्रतिरोध को कमजोर करते हैं और झटकों में दरारें डालते हैं"},
+        "b": {"en": "They make bricks turn into sand", "hi": "वे ईंटों को रेत में बदल देते हैं"},
+        "c": {"en": "They block sunlight completely", "hi": "वे सूर्य के प्रकाश को पूरी तरह रोकते हैं"},
+        "d": {"en": "They increase groundwater recharge", "hi": "वे भूजल पुनर्भरण बढ़ाते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Which agency publishes Indian Standard (IS) codes for earthquake-resistant design and construction of buildings?",
+        "hi": "भूकंप-रोधी डिजाइन और निर्माण के लिए भारतीय मानक (IS) कोड कौन सी संस्था जारी करती है?"
+      },
+      "options": {
+        "a": {"en": "Bureau of Indian Standards (BIS)", "hi": "भारतीय मानक ब्यूरो (BIS)"},
+        "b": {"en": "Reserve Bank of India (RBI)", "hi": "भारतीय रिजर्व बैंक (RBI)"},
+        "c": {"en": "Election Commission of India", "hi": "भारत निर्वाचन आयोग"},
+        "d": {"en": "University Grants Commission (UGC)", "hi": "विश्वविद्यालय अनुदान आयोग (UGC)"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What is a major hazard of using heavy, unreinforced stone or mud roofs in rural and hilly areas?",
+        "hi": "ग्रामीण और पहाड़ी क्षेत्रों में भारी, बिना प्रबलन वाली पत्थर या मिट्टी की छतों का उपयोग करने का प्रमुख खतरा क्या है?"
+      },
+      "options": {
+        "a": {"en": "Higher seismic inertia forces and lethal injuries if they collapse", "hi": "अधिक भूकंपीय जड़त्वीय बल और ढहने पर घातक चोटें"},
+        "b": {"en": "Complete immunity to landslides", "hi": "भूस्खलन से पूर्ण सुरक्षा"},
+        "c": {"en": "Zero maintenance cost forever", "hi": "हमेशा शून्य रखरखाव लागत"},
+        "d": {"en": "Faster drainage of snow", "hi": "बर्फ की तेज निकासी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which site condition should be avoided when constructing houses in hilly regions like Himachal Pradesh?",
+        "hi": "हिमाचल प्रदेश जैसे पहाड़ी क्षेत्रों में घर बनाते समय किस स्थान की स्थिति से बचना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Steep, unstable slopes, active landslide zones, and natural drainage channels", "hi": "तीव्र अस्थिर ढलान, सक्रिय भूस्खलन क्षेत्र और प्राकृतिक जल निकासी चैनल"},
+        "b": {"en": "Well-drained, geologically stable terraces with proper retaining walls", "hi": "उचित रिटेनिंग दीवारों वाले जल-निकासी युक्त और स्थिर चबूतरे"},
+        "c": {"en": "Sites tested for soil bearing capacity", "hi": "मृदा धारण क्षमता जाँचे गए स्थल"},
+        "d": {"en": "Areas with proper stormwater drainage", "hi": "उचित वर्षा जल निकासी वाले क्षेत्र"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What is the role of 'retaining walls' and proper 'surface drainage' on hill slopes?",
+        "hi": "पहाड़ी ढलानों पर 'रिटेनिंग दीवारों' और उचित 'सतही जल निकासी' की क्या भूमिका है?"
+      },
+      "options": {
+        "a": {"en": "Preventing soil saturation, slope failure, and landslides", "hi": "मिट्टी में जल-संतृप्ति, ढलान खिसकने और भूस्खलन को रोकना"},
+        "b": {"en": "Increasing waterlogging under foundations", "hi": "नींव के नीचे जलभराव बढ़ाना"},
+        "c": {"en": "Blocking emergency exits", "hi": "आपातकालीन निकास रोकना"},
+        "d": {"en": "Replacing cement in pillars", "hi": "स्तंभों में सीमेंट की जगह लेना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What is the 'liquefaction' hazard in earthquake-prone areas?",
+        "hi": "भूकंप-प्रवण क्षेत्रों में 'द्रवीकरण' (Liquefaction) का खतरा क्या है?"
+      },
+      "options": {
+        "a": {"en": "Water-saturated loose sandy soil loses strength and behaves like a liquid during shaking, causing buildings to tilt or sink", "hi": "कंपन के दौरान जल-संतृप्त ढीली रेतीली मिट्टी अपनी मजबूती खोकर द्रव जैसा व्यवहार करती है, जिससे इमारतें झुक या धँस सकती हैं"},
+        "b": {"en": "Steel bars melting into water", "hi": "लोहे की छड़ों का पानी में पिघलना"},
+        "c": {"en": "Cement drying too quickly on roofs", "hi": "छतों पर सीमेंट का जल्दी सूखना"},
+        "d": {"en": "Glass windows turning into plastic", "hi": "काँच की खिड़कियों का प्लास्टिक बनना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Why should 'corner reinforcement' (vertical steel bars at wall junctions) be provided in masonry buildings?",
+        "hi": "चिनाई वाली इमारतों में 'कोनों का प्रबलन' (दीवारों के जोड़ पर ऊर्ध्वाधर सरिया) क्यों दिया जाना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Corners experience high stress concentrations and tend to separate first during earthquakes", "hi": "कोनों पर अत्यधिक तनाव पड़ता है और भूकंप में वे सबसे पहले अलग होने की प्रवृत्ति रखते हैं"},
+        "b": {"en": "To make painting easier", "hi": "पुताई आसान करने के लिए"},
+        "c": {"en": "To reduce room ventilation", "hi": "कमरे का वेंटिलेशन कम करने के लिए"},
+        "d": {"en": "To avoid using foundations", "hi": "नींव न बनाने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What is a key safety rule for cyclone-resistant buildings in coastal areas?",
+        "hi": "तटीय क्षेत्रों में चक्रवात-रोधी इमारतों के लिए एक प्रमुख सुरक्षा नियम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Properly anchor roofs to walls and walls to foundations, and use storm shutters on openings", "hi": "छतों को दीवारों से और दीवारों को नींव से मजबूती से जोड़ना तथा खुले हिस्सों पर तूफानी शटर लगाना"},
+        "b": {"en": "Leave roof sheets loosely nailed", "hi": "छत की चादरों को ढीली कीलों से छोड़ देना"},
+        "c": {"en": "Build without any foundation depth", "hi": "बिना किसी गहराई की नींव के निर्माण करना"},
+        "d": {"en": "Avoid drainage channels", "hi": "जल निकासी चैनलों से बचना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "In flood-prone areas, which construction practice helps reduce damage to homes?",
+        "hi": "बाढ़-प्रवण क्षेत्रों में घरों को होने वाले नुकसान को कम करने के लिए कौन सा निर्माण अभ्यास सहायक है?"
+      },
+      "options": {
+        "a": {"en": "Elevating plinth levels above known flood marks and using flood-resistant materials", "hi": "प्लिंथ स्तर को ज्ञात बाढ़ स्तर से ऊपर रखना और बाढ़-रोधी सामग्री का उपयोग करना"},
+        "b": {"en": "Building living rooms below ground level", "hi": "रहने के कमरे जमीन से नीचे बनाना"},
+        "c": {"en": "Blocking natural river floodplains with walls", "hi": "दीवारों से प्राकृतिक बाढ़ के मैदानों को रोकना"},
+        "d": {"en": "Using soluble mud mortar for outer walls", "hi": "बाहरी दीवारों में घुलनशील मिट्टी के गारे का उपयोग करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What does 'ductility' mean in reinforced concrete (RCC) earthquake-resistant structures?",
+        "hi": "प्रबलित कंक्रीट (RCC) भूकंप-रोधी संरचनाओं में 'तन्यता' (Ductility) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Ability to bend and absorb seismic energy without sudden brittle collapse", "hi": "अचानक भंगुर रूप से ढहे बिना झुकने और भूकंपीय ऊर्जा को सोखने की क्षमता"},
+        "b": {"en": "Complete rigidity with zero bending", "hi": "बिना किसी झुकाव के पूर्ण कठोरता"},
+        "c": {"en": "Resistance to all fires without steel", "hi": "बिना स्टील के सभी आग का प्रतिरोध"},
+        "d": {"en": "Ability to float on water", "hi": "पानी पर तैरने की क्षमता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which quality check is essential before mixing concrete for structural members?",
+        "hi": "संरचनात्मक हिस्सों के लिए कंक्रीट मिलाने से पहले कौन सी गुणवत्ता जाँच आवश्यक है?"
+      },
+      "options": {
+        "a": {"en": "Clean, graded aggregates, fresh cement, potable/clean water, and proper water-cement ratio", "hi": "साफ व श्रेणीबद्ध गिट्टी, ताजा सीमेंट, स्वच्छ पानी और सही जल-सीमेंट अनुपात"},
+        "b": {"en": "Mixing salty sewage water", "hi": "खारा या सीवर का पानी मिलाना"},
+        "c": {"en": "Using expired, lumpy cement", "hi": "समाप्त या ढेलेदार सीमेंट का उपयोग करना"},
+        "d": {"en": "Skipping curing after casting", "hi": "ढलाई के बाद तराई (curing) छोड़ देना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Why is 'curing' (keeping concrete moist after casting) critical in construction?",
+        "hi": "निर्माण में 'तराई' (ढलाई के बाद कंक्रीट को नम रखना) क्यों महत्वपूर्ण है?"
+      },
+      "options": {
+        "a": {"en": "It allows cement hydration to complete, achieving full designed strength and preventing shrinkage cracks", "hi": "इससे सीमेंट का जलयोजन पूरा होता है, पूरी ताकत आती है और सिकुड़न की दरारें रुकती हैं"},
+        "b": {"en": "It dissolves steel reinforcement", "hi": "इससे स्टील सरिया घुल जाता है"},
+        "c": {"en": "It reduces building weight to zero", "hi": "इससे इमारत का वजन शून्य हो जाता है"},
+        "d": {"en": "It replaces the need for foundations", "hi": "इससे नींव की जरूरत खत्म हो जाती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What is the 'short-column effect' in RCC frame buildings?",
+        "hi": "RCC फ्रेम इमारतों में 'लघु-स्तंभ प्रभाव' (Short-column effect) क्या है?"
+      },
+      "options": {
+        "a": {"en": "Partial masonry infill walls restrict a column's free height, attracting higher shear forces and cracking it", "hi": "आंशिक चिनाई दीवारें कॉलम की मुक्त ऊँचाई सीमित करती हैं, जिससे अधिक अपरूपण बल पड़ता है और दरार आती है"},
+        "b": {"en": "Columns built taller than the roof", "hi": "छत से ऊँचे बनाए गए कॉलम"},
+        "c": {"en": "Columns made of timber only", "hi": "केवल लकड़ी से बने कॉलम"},
+        "d": {"en": "Absence of slabs between floors", "hi": "मंजिलों के बीच स्लैब का अभाव"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which architectural plan shape generally performs better under earthquake shaking?",
+        "hi": "भूकंप के कंपन में सामान्यतः किस वास्तुशिल्पीय योजना आकार का प्रदर्शन बेहतर होता है?"
+      },
+      "options": {
+        "a": {"en": "Simple, compact, and symmetrical shapes (like rectangles or squares)", "hi": "सरल, सघन और सममित आकार (जैसे आयत या वर्ग)"},
+        "b": {"en": "Irregular, deeply notched, L- or U-shaped plans without seismic joints", "hi": "भूकंपीय जोड़ों के बिना अनियमित, गहरे कटाव वाले L या U आकार"},
+        "c": {"en": "Top-heavy inverted pyramids", "hi": "ऊपर भारी उलटे पिरामिड"},
+        "d": {"en": "Unconnected cantilevered wings", "hi": "बिना जुड़े बाहर लटके हिस्से"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What is a key safety feature required in school buildings for safe evacuation?",
+        "hi": "सुरक्षित निकासी के लिए स्कूल भवनों में कौन सी प्रमुख सुरक्षा विशेषता आवश्यक है?"
+      },
+      "options": {
+        "a": {"en": "Outward-opening doors, unobstructed corridors, clear exit signage, and at least two exits on upper floors", "hi": "बाहर की ओर खुलने वाले दरवाजे, बाधा-रहित गलियारे, स्पष्ट निकास संकेत और ऊपरी मंजिलों पर कम से कम दो निकास"},
+        "b": {"en": "Padlocked exit gates during school hours", "hi": "स्कूल समय में निकास द्वारों पर ताला लगाना"},
+        "c": {"en": "Narrow spiral stairs blocked by benches", "hi": "बेंचों से अवरुद्ध संकरी सर्पिल सीढ़ियाँ"},
+        "d": {"en": "Single narrow door for 300 students", "hi": "300 छात्रों के लिए केवल एक संकरा दरवाजा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Why should 'battered' (sloped) stone masonry walls or 'Kath-Kuni' style timber-stone bracing be understood in traditional Himalayan construction?",
+        "hi": "पारंपरिक हिमालयी निर्माण में 'काठ-कुणी' शैली की लकड़ी-पत्थर संरचना के महत्व को क्यों समझा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Interlocking timber beams distribute lateral forces and provide flexibility during seismic shaking", "hi": "आपस में जुड़ी लकड़ी की बीमें पार्श्विक बलों को बाँटती हैं और भूकंप में लचीलापन देती हैं"},
+        "b": {"en": "They eliminate the need for maintenance forever", "hi": "वे हमेशा के लिए रखरखाव की जरूरत खत्म कर देते हैं"},
+        "c": {"en": "They prevent all heavy snowfall from melting", "hi": "वे भारी बर्फबारी को पिघलने से रोकते हैं"},
+        "d": {"en": "They replace soil testing in every valley", "hi": "वे हर घाटी में मिट्टी परीक्षण की जगह लेते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "In rural housing, what is 'rat-trap bond' masonry primarily valued for?",
+        "hi": "ग्रामीण आवास में 'रैट-ट्रैप बॉन्ड' चिनाई को मुख्य रूप से किसलिए उपयोगी माना जाता है?"
+      },
+      "options": {
+        "a": {"en": "Saving bricks while creating cavity walls that improve thermal insulation and reduce dead weight", "hi": "ईंटों की बचत करते हुए खोखली दीवारें बनाना, जिससे तापीय इन्सुलेशन सुधरता है और मृत भार कम होता है"},
+        "b": {"en": "Trapping rodents inside walls", "hi": "दीवारों के अंदर चूहों को फँसाना"},
+        "c": {"en": "Replacing steel in columns", "hi": "कॉलम में स्टील की जगह लेना"},
+        "d": {"en": "Making foundations shallower", "hi": "नींव को अधिक उथला बनाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What is the purpose of 'technical audits' and compliance with municipal building bye-laws?",
+        "hi": "'तकनीकी ऑडिट' और नगरपालिका भवन उपनियमों के अनुपालन का क्या उद्देश्य है?"
+      },
+      "options": {
+        "a": {"en": "Ensuring structural drawings, soil tests, and material standards are verified before and during construction", "hi": "निर्माण से पहले और दौरान संरचनात्मक नक्शों, मिट्टी परीक्षण और सामग्री मानकों का सत्यापन सुनिश्चित करना"},
+        "b": {"en": "Delaying housing projects indefinitely", "hi": "आवास परियोजनाओं को अनिश्चित काल के लिए टालना"},
+        "c": {"en": "Allowing unauthorised floors on weak foundations", "hi": "कमजोर नींव पर अनधिकृत मंजिलों की अनुमति देना"},
+        "d": {"en": "Exempting hospitals from safety checks", "hi": "अस्पतालों को सुरक्षा जाँच से छूट देना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What is 'pounding' between two adjacent buildings during an earthquake?",
+        "hi": "भूकंप के दौरान दो सटी हुई इमारतों के बीच 'पाउंडिंग' (टकराव) क्या है?"
+      },
+      "options": {
+        "a": {"en": "Adjacent buildings vibrating out of phase and colliding against each other due to insufficient separation gap", "hi": "अपर्याप्त अंतर के कारण सटी हुई इमारतों का विपरीत कला में कंपन करके एक-दूसरे से टकराना"},
+        "b": {"en": "Using hammers to test cement bags", "hi": "सीमेंट के बैग जाँचने के लिए हथौड़ों का उपयोग"},
+        "c": {"en": "Water dripping from a terrace tank", "hi": "छत की टंकी से पानी टपकना"},
+        "d": {"en": "Sound of traffic on a highway", "hi": "राजमार्ग पर यातायात की आवाज"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Which practice prevents 'pounding' between adjoining buildings?",
+        "hi": "सटी हुई इमारतों के बीच 'पाउंडिंग' को कौन सा अभ्यास रोकता है?"
+      },
+      "options": {
+        "a": {"en": "Providing adequate seismic separation gaps or expansion joints between structures", "hi": "संरचनाओं के बीच पर्याप्त भूकंपीय पृथक्करण अंतर या विस्तार जोड़ (expansion joints) देना"},
+        "b": {"en": "Filling gaps with loose dry leaves", "hi": "अंतर को सूखी पत्तियों से भरना"},
+        "c": {"en": "Removing foundation footings", "hi": "नींव के फुटिंग हटाना"},
+        "d": {"en": "Building taller parapet walls", "hi": "ऊँची पैरापेट दीवारें बनाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Why should homeowners fasten heavy bookshelves, geysers, and wall cabinets to structural studs or walls?",
+        "hi": "मकान मालिकों को भारी किताबों की अलमारियाँ, गीजर और दीवार कैबिनेट को संरचनात्मक दीवारों से क्यों कसना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "To prevent them from toppling, blocking exits, or injuring occupants during tremors", "hi": "ताकि झटकों के दौरान वे पलटें नहीं, निकास न रोकें और लोगों को घायल न करें"},
+        "b": {"en": "To stop electricity bills from rising", "hi": "बिजली बिल बढ़ने से रोकने के लिए"},
+        "c": {"en": "To increase floor area", "hi": "फर्श का क्षेत्रफल बढ़ाने के लिए"},
+        "d": {"en": "To avoid sweeping the floor", "hi": "फर्श की सफाई से बचने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the role of 'masons and engineers training' in disaster risk reduction?",
+        "hi": "आपदा जोखिम न्यूनीकरण में 'राजमिस्त्री और इंजीनियर प्रशिक्षण' की क्या भूमिका है?"
+      },
+      "options": {
+        "a": {"en": "Translating IS building codes into accurate on-site reinforcement, bonding, and curing practices", "hi": "IS भवन कोड को सही सरिया-बंधन, चिनाई और तराई के अभ्यास में बदलना"},
+        "b": {"en": "Replacing architectural drawings with guesswork", "hi": "वास्तुशिल्पीय नक्शों की जगह अनुमान लगाना"},
+        "c": {"en": "Lowering steel quality to cut costs", "hi": "लागत घटाने के लिए स्टील की गुणवत्ता कम करना"},
+        "d": {"en": "Eliminating municipal inspections", "hi": "नगरपालिका निरीक्षण समाप्त करना"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
