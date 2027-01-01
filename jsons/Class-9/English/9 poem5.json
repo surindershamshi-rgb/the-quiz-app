@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "chapter_title": "A Legend of the Northland",
+    "chapter_title_hindi": "अ लेजेंड ऑफ द नॉर्थलैंड (नॉर्थलैंड की एक दंतकथा)",
+    "subject": "English (Beehive Poem) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Poem5_ALegendOfTheNorthland_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:41:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the poet, ballad form, plot, characters, poetic devices, and moral of A Legend of the Northland by Phoebe Cary."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the poet of 'A Legend of the Northland'?",
+        "hi": "'अ लेजेंड ऑफ द नॉर्थलैंड' कविता की कवयित्री कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Phoebe Cary", "hi": "फीबी कैरी"},
+        "b": {"en": "W.B. Yeats", "hi": "डब्ल्यू.बी. यीट्स"},
+        "c": {"en": "Robert Frost", "hi": "रॉबर्ट फ्रॉस्ट"},
+        "d": {"en": "Coates Kinney", "hi": "कोट्स किनी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What type of poem is 'A Legend of the Northland'?",
+        "hi": "'अ लेजेंड ऑफ द नॉर्थलैंड' किस प्रकार की कविता है?"
+      },
+      "options": {
+        "a": {"en": "Sonnet", "hi": "सॉनेट"},
+        "b": {"en": "Ballad", "hi": "गाथागीत (Ballad)"},
+        "c": {"en": "Haiku", "hi": "हाइकू"},
+        "d": {"en": "Ode", "hi": "ओड (स्तोत्र)"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "How are the days and nights in the Northland during winter?",
+        "hi": "सर्दियों में नॉर्थलैंड के दिन और रातें कैसी होती हैं?"
+      },
+      "options": {
+        "a": {"en": "Days are long and nights are short", "hi": "दिन लंबे और रातें छोटी होती हैं"},
+        "b": {"en": "Hours of the day are few and the nights are so long", "hi": "दिन के घंटे कम और रातें बहुत लंबी होती हैं"},
+        "c": {"en": "Both are equal", "hi": "दोनों बराबर होते हैं"},
+        "d": {"en": "There is no night at all", "hi": "रात बिल्कुल नहीं होती"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which animal do the people of Northland harness to their sledges when it snows?",
+        "hi": "बर्फबारी होने पर नॉर्थलैंड के लोग अपनी स्लेज (बर्फगाड़ी) में किस जानवर को जोतते हैं?"
+      },
+      "options": {
+        "a": {"en": "Horses", "hi": "घोड़े"},
+        "b": {"en": "Reindeer", "hi": "रेनडियर (Reindeer)"},
+        "c": {"en": "Camels", "hi": "ऊँट"},
+        "d": {"en": "Oxen", "hi": "बैल"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What do the children of Northland look like in their funny, furry clothes?",
+        "hi": "अपने मज़ेदार, फर वाले कपड़ों में नॉर्थलैंड के बच्चे किसके जैसे दिखते हैं?"
+      },
+      "options": {
+        "a": {"en": "Kittens", "hi": "बिल्ली के बच्चों जैसे"},
+        "b": {"en": "Bear's cubs", "hi": "भालू के बच्चों (bear's cubs) जैसे"},
+        "c": {"en": "Puppies", "hi": "पिल्लों जैसे"},
+        "d": {"en": "Snowmen", "hi": "स्नोमैन जैसे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Who is the saint mentioned in the poem who travelled round the earth preaching?",
+        "hi": "कविता में किस संत का उल्लेख है जो उपदेश देते हुए पृथ्वी का चक्कर लगाते थे?"
+      },
+      "options": {
+        "a": {"en": "Saint John", "hi": "सेंट जॉन"},
+        "b": {"en": "Saint Peter", "hi": "सेंट पीटर"},
+        "c": {"en": "Saint Paul", "hi": "सेंट पॉल"},
+        "d": {"en": "Saint Francis", "hi": "सेंट फ्रांसिस"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What was the little woman doing when Saint Peter came to her cottage door?",
+        "hi": "जब सेंट पीटर छोटी महिला की कुटिया के दरवाजे पर आए, तो वह क्या कर रही थी?"
+      },
+      "options": {
+        "a": {"en": "Sleeping", "hi": "सो रही थी"},
+        "b": {"en": "Making cakes and baking them on the hearth", "hi": "चूल्हे (hearth) पर केक बना और सेंक रही थी"},
+        "c": {"en": "Knitting a sweater", "hi": "स्वेटर बुन रही थी"},
+        "d": {"en": "Reading a book", "hi": "किताब पढ़ रही थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Why was Saint Peter almost fainting at the woman's door?",
+        "hi": "सेंट पीटर महिला के दरवाजे पर लगभग बेहोश क्यों हो रहे थे?"
+      },
+      "options": {
+        "a": {"en": "Because he had been fasting and travelling all day", "hi": "क्योंकि वह पूरा दिन उपवास और यात्रा कर रहे थे"},
+        "b": {"en": "Because it was too hot", "hi": "क्योंकि बहुत गर्मी थी"},
+        "c": {"en": "Because he was injured", "hi": "क्योंकि वह घायल थे"},
+        "d": {"en": "Because he was scared of the woman", "hi": "क्योंकि वह महिला से डर गए थे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What did Saint Peter ask the little woman to give him?",
+        "hi": "सेंट पीटर ने छोटी महिला से क्या देने को कहा?"
+      },
+      "options": {
+        "a": {"en": "A cup of hot milk", "hi": "एक कप गर्म दूध"},
+        "b": {"en": "A single cake from her store of cakes", "hi": "उसके केक के भंडार से एक केक"},
+        "c": {"en": "Some gold coins", "hi": "कुछ सोने के सिक्के"},
+        "d": {"en": "A warm blanket", "hi": "एक गर्म कंबल"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Why did the woman not give Saint Peter the first cake she baked?",
+        "hi": "महिला ने सेंट पीटर को अपने द्वारा बनाया गया पहला केक क्यों नहीं दिया?"
+      },
+      "options": {
+        "a": {"en": "It was burnt", "hi": "वह जल गया था"},
+        "b": {"en": "She thought it looked too large to give away", "hi": "उसे लगा कि यह देने के लिए बहुत बड़ा है"},
+        "c": {"en": "It fell on the floor", "hi": "वह फर्श पर गिर गया था"},
+        "d": {"en": "Her cat ate it", "hi": "उसकी बिल्ली उसे खा गई थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What did the woman do when she thought the second cake was also too large?",
+        "hi": "जब महिला को लगा कि दूसरा केक भी बहुत बड़ा है, तो उसने क्या किया?"
+      },
+      "options": {
+        "a": {"en": "She threw it away", "hi": "उसने उसे फेंक दिया"},
+        "b": {"en": "She took a tiny scrap of dough and rolled it flat as a wafer", "hi": "उसने आटे का एक छोटा सा टुकड़ा लिया और उसे वेफर (पापड़) की तरह पतला बेल दिया"},
+        "c": {"en": "She gave it to her dog", "hi": "उसने उसे अपने कुत्ते को दे दिया"},
+        "d": {"en": "She ate it herself", "hi": "उसने उसे खुद खा लिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "To what did the woman compare the final thin cake she rolled?",
+        "hi": "महिला ने अपने द्वारा बेले गए अंतिम पतले केक की तुलना किससे की?"
+      },
+      "options": {
+        "a": {"en": "A coin", "hi": "एक सिक्के से"},
+        "b": {"en": "A wafer", "hi": "एक वेफर (wafer) से"},
+        "c": {"en": "A leaf", "hi": "एक पत्ते से"},
+        "d": {"en": "A sheet of glass", "hi": "काँच की चादर से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Where did the woman put all the cakes she baked?",
+        "hi": "महिला ने अपने द्वारा बनाए गए सभी केक कहाँ रख दिए?"
+      },
+      "options": {
+        "a": {"en": "In Saint Peter's bag", "hi": "सेंट पीटर के थैले में"},
+        "b": {"en": "On the shelf", "hi": "शेल्फ (ताक) पर"},
+        "c": {"en": "Under the table", "hi": "मेज़ के नीचे"},
+        "d": {"en": "Outside the door", "hi": "दरवाजे के बाहर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "How did Saint Peter feel because of the woman's greed and selfishness?",
+        "hi": "महिला के लालच और स्वार्थ के कारण सेंट पीटर को कैसा महसूस हुआ?"
+      },
+      "options": {
+        "a": {"en": "Happy and amused", "hi": "खुश और मनोरंजित"},
+        "b": {"en": "Angry and provoked", "hi": "क्रोधित और उत्तेजित (angry)"},
+        "c": {"en": "Sleepy", "hi": "नींद आ रही थी"},
+        "d": {"en": "Indifferent", "hi": "उदासीन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Why did Saint Peter say the woman was far too selfish to dwell in a human form?",
+        "hi": "सेंट पीटर ने ऐसा क्यों कहा कि महिला मानव रूप में रहने के लिए बहुत अधिक स्वार्थी थी?"
+      },
+      "options": {
+        "a": {"en": "She never invited him inside", "hi": "उसने कभी उसे अंदर नहीं बुलाया"},
+        "b": {"en": "She had both food and shelter and fire to keep her warm, yet refused even a tiny cake", "hi": "उसके पास भोजन, आश्रय और आग सब कुछ था, फिर भी उसने एक छोटा केक देने से मना कर दिया"},
+        "c": {"en": "She shouted at him", "hi": "वह उस पर चिल्लाई थी"},
+        "d": {"en": "She broke his stick", "hi": "उसने उसकी छड़ी तोड़ दी थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What did Saint Peter curse the selfish woman to become?",
+        "hi": "सेंट पीटर ने स्वार्थी महिला को क्या बनने का श्राप दिया?"
+      },
+      "options": {
+        "a": {"en": "A crow", "hi": "एक कौआ"},
+        "b": {"en": "A bird (woodpecker)", "hi": "एक पक्षी (कठफोड़वा / woodpecker)"},
+        "c": {"en": "A mouse", "hi": "एक चूहा"},
+        "d": {"en": "A spider", "hi": "एक मकड़ी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "How did Saint Peter say the bird would have to get its scanty food?",
+        "hi": "सेंट पीटर ने कहा कि पक्षी को अपना थोड़ा सा भोजन कैसे प्राप्त करना होगा?"
+      },
+      "options": {
+        "a": {"en": "By begging at doors", "hi": "दरवाजों पर भीख माँगकर"},
+        "b": {"en": "By boring, and boring, and boring, all day in the hard, dry wood", "hi": "कठोर और सूखी लकड़ी में पूरा दिन छेद (boring) करके"},
+        "c": {"en": "By flying over the sea", "hi": "समुद्र के ऊपर उड़कर"},
+        "d": {"en": "By stealing from gardens", "hi": "बगीचों से चुराकर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "From which part of the cottage did the woman fly out as a bird?",
+        "hi": "पक्षी बनकर महिला कुटिया के किस हिस्से से बाहर उड़ी?"
+      },
+      "options": {
+        "a": {"en": "The front door", "hi": "सामने के दरवाजे से"},
+        "b": {"en": "The chimney", "hi": "चिमनी (chimney) से"},
+        "c": {"en": "The window", "hi": "खिड़की से"},
+        "d": {"en": "A hole in the wall", "hi": "दीवार के एक छेद से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What item of the woman's clothing remained the same on the bird's head?",
+        "hi": "महिला के कपड़ों की कौन सी चीज़ पक्षी के सिर पर वैसी ही रह गई?"
+      },
+      "options": {
+        "a": {"en": "A blue ribbon", "hi": "एक नीला रिबन"},
+        "b": {"en": "A scarlet cap", "hi": "एक सुर्ख लाल टोपी (scarlet cap)"},
+        "c": {"en": "A white scarf", "hi": "एक सफेद दुपट्टा"},
+        "d": {"en": "A golden pin", "hi": "एक सुनहरी पिन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What happened to the rest of the woman's clothes as she flew up through the chimney?",
+        "hi": "चिमनी से ऊपर उड़ते समय महिला के बाकी कपड़ों का क्या हुआ?"
+      },
+      "options": {
+        "a": {"en": "They turned green", "hi": "वे हरे हो गए"},
+        "b": {"en": "They were burned black as a coal in the flame", "hi": "वे आग की लपटों में कोयले की तरह काले जल गए"},
+        "c": {"en": "They turned into silk", "hi": "वे रेशम में बदल गए"},
+        "d": {"en": "They fell into the hearth", "hi": "वे चूल्हे में गिर गए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What does 'scanty' mean in the poem?",
+        "hi": "कविता में 'स्कैंटी' (scanty) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Plenty / abundant", "hi": "प्रचुर मात्रा में"},
+        "b": {"en": "Very little / insufficient", "hi": "बहुत कम / अपर्याप्त"},
+        "c": {"en": "Delicious", "hi": "स्वादिष्ट"},
+        "d": {"en": "Expensive", "hi": "महंगा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What does 'hearth' mean?",
+        "hi": "'हर्थ' (hearth) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "The roof of a house", "hi": "घर की छत"},
+        "b": {"en": "The floor of a fireplace / traditional stove", "hi": "चूल्हा / अँगीठी का फर्श"},
+        "c": {"en": "The garden gate", "hi": "बगीचे का गेट"},
+        "d": {"en": "A wooden shelf", "hi": "लकड़ी का शेल्फ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What does the word 'legend' mean?",
+        "hi": "'लेजेंड' (legend) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "A scientific formula", "hi": "एक वैज्ञानिक सूत्र"},
+        "b": {"en": "An old traditional story handed down through generations", "hi": "पीढ़ी-दर-पीढ़ी चली आ रही एक पुरानी पारंपरिक कथा"},
+        "c": {"en": "A news report", "hi": "एक समाचार रिपोर्ट"},
+        "d": {"en": "A diary entry", "hi": "एक डायरी प्रविष्टि"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What is the rhyme scheme of each stanza in 'A Legend of the Northland'?",
+        "hi": "'अ लेजेंड ऑफ द नॉर्थलैंड' के प्रत्येक पद की तुकबंदी योजना (rhyme scheme) क्या है?"
+      },
+      "options": {
+        "a": {"en": "AABB", "hi": "AABB"},
+        "b": {"en": "ABCB", "hi": "ABCB"},
+        "c": {"en": "ABAB", "hi": "ABAB"},
+        "d": {"en": "ABAAB", "hi": "ABAAB"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which poetic device is used in 'funny, furry clothes' and 'tell the tale'?",
+        "hi": "'फनी, फरी क्लोथ्स' और 'टेल द टेल' में किस काव्य अलंकार का प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Simile", "hi": "उपमा (Simile)"},
+        "b": {"en": "Alliteration", "hi": "अनुप्रास (Alliteration)"},
+        "c": {"en": "Oxymoron", "hi": "विरोधाभास"},
+        "d": {"en": "Irony", "hi": "विडंबना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Which poetic device is used in 'burned black as a coal' and 'thin as a wafer'?",
+        "hi": "'बर्न्ड ब्लैक एज़ अ कोल' और 'थिन एज़ अ वेफर' में कौन सा अलंकार है?"
+      },
+      "options": {
+        "a": {"en": "Simile", "hi": "उपमा (Simile)"},
+        "b": {"en": "Metaphor", "hi": "रूपक (Metaphor)"},
+        "c": {"en": "Personification", "hi": "मानवीकरण"},
+        "d": {"en": "Alliteration", "hi": "अनुप्रास"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which poetic device is used in 'boring, and boring, and boring'?",
+        "hi": "'बोरिंग, एंड बोरिंग, एंड बोरिंग' में किस अलंकार का प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Repetition", "hi": "पुनरावृत्ति (Repetition)"},
+        "b": {"en": "Simile", "hi": "उपमा"},
+        "c": {"en": "Metaphor", "hi": "रूपक"},
+        "d": {"en": "Irony", "hi": "विडंबना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Where does every country schoolboy still see the woodpecker, according to the last stanza?",
+        "hi": "अंतिम पद के अनुसार हर गाँव का स्कूली लड़का कठफोड़वे (woodpecker) को आज भी कहाँ देखता है?"
+      },
+      "options": {
+        "a": {"en": "In a zoo", "hi": "चिड़ियाघर में"},
+        "b": {"en": "In the wood (forest), living in the trees", "hi": "जंगल में, पेड़ों पर रहते हुए"},
+        "c": {"en": "In a bakery", "hi": "एक बेकरी में"},
+        "d": {"en": "On a rooftop", "hi": "एक छत पर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Does the poet believe the story of the Northland is historically true?",
+        "hi": "क्या कवयित्री यह मानती हैं कि नॉर्थलैंड की यह कहानी ऐतिहासिक रूप से सत्य है?"
+      },
+      "options": {
+        "a": {"en": "Yes, she saw it happen", "hi": "हाँ, उन्होंने इसे होते देखा था"},
+        "b": {"en": "No, she admits 'I don't believe 'tis true', yet it teaches a valuable lesson", "hi": "नहीं, वह स्वीकार करती हैं कि 'मुझे नहीं लगता यह सच है', फिर भी यह एक मूल्यवान सबक सिखाती है"},
+        "c": {"en": "She never mentions it", "hi": "वह इसका उल्लेख कभी नहीं करतीं"},
+        "d": {"en": "She proves it with science", "hi": "वह इसे विज्ञान से साबित करती हैं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central moral of 'A Legend of the Northland'?",
+        "hi": "'अ लेजेंड ऑफ द नॉर्थलैंड' का मुख्य नैतिक संदेश क्या है?"
+      },
+      "options": {
+        "a": {"en": "Always bake thin cakes", "hi": "हमेशा पतले केक बनाओ"},
+        "b": {"en": "Greed and selfishness are punished; we should be kind, generous, and willing to share", "hi": "लालच और स्वार्थ को दंडित किया जाता है; हमें दयालु, उदार और बाँटने के लिए तैयार रहना चाहिए"},
+        "c": {"en": "Never travel in winter", "hi": "सर्दियों में कभी यात्रा न करें"},
+        "d": {"en": "Always wear a red cap", "hi": "हमेशा लाल टोपी पहनें"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
