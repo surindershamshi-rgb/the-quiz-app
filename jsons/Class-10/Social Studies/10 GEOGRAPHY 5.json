@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "chapter_title": "Minerals and Energy Resources",
+    "chapter_title_hindi": "खनिज तथा ऊर्जा संसाधन",
+    "subject": "Geography (Contemporary India - II) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Geography_Ch5_Minerals_and_Energy_Resources_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T13:57:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment across modes of occurrence, metallic/non-metallic minerals, and energy resources."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "How is a mineral defined in NCERT Class 10 Geography?",
+        "hi": "NCERT कक्षा 10 भूगोल में खनिज को कैसे परिभाषित किया गया है?"
+      },
+      "options": {
+        "a": {"en": "A synthetic industrial alloy", "hi": "एक कृत्रिम औद्योगिक मिश्र धातु"},
+        "b": {"en": "A homogenous, naturally occurring substance with a definable internal structure", "hi": "एक सजातीय, प्राकृतिक रूप से पाया जाने वाला पदार्थ जिसकी निश्चित आंतरिक संरचना हो"},
+        "c": {"en": "Only liquid fossil fuel", "hi": "केवल तरल जीवाश्म ईंधन"},
+        "d": {"en": "Soil without organic matter", "hi": "बिना जैविक पदार्थ वाली मिट्टी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "In igneous and metamorphic rocks, smaller mineral occurrences in cracks or crevices are called...",
+        "hi": "आग्नेय और कायांतरित चट्टानों में दरारों या संधियों में पाए जाने वाले छोटे खनिज जमाव क्या कहलाते हैं?"
+      },
+      "options": {
+        "a": {"en": "Placers", "hi": "प्लेसर निक्षेप"},
+        "b": {"en": "Veins", "hi": "शिराएँ"},
+        "c": {"en": "Beds", "hi": "स्तर"},
+        "d": {"en": "Seams", "hi": "सीम"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Larger mineral occurrences in cracks and faults of igneous and metamorphic rocks are known as...",
+        "hi": "आग्नेय और कायांतरित चट्टानों की दरारों और भ्रंशों में पाए जाने वाले बड़े खनिज जमाव क्या कहलाते हैं?"
+      },
+      "options": {
+        "a": {"en": "Lodes", "hi": "परतें (Lodes)"},
+        "b": {"en": "Alluvial fans", "hi": "जलोढ़ पंख"},
+        "c": {"en": "Deltas", "hi": "डेल्टा"},
+        "d": {"en": "Moraines", "hi": "हिमोढ़"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which mineral is formed by the decomposition of surface rocks leaving a residual weathered mass?",
+        "hi": "सतही चट्टानों के अपघटन से अपक्षयित अवशेष के रूप में कौन सा खनिज बनता है?"
+      },
+      "options": {
+        "a": {"en": "Coal", "hi": "कोयला"},
+        "b": {"en": "Bauxite", "hi": "बॉक्साइट"},
+        "c": {"en": "Gold", "hi": "सोना"},
+        "d": {"en": "Zinc", "hi": "जस्ता"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which mineral is obtained primarily from placer deposits in valley floors and bases of hills?",
+        "hi": "घाटी के तल और पहाड़ियों के आधार में प्लेसर निक्षेपों से मुख्य रूप से कौन सा खनिज प्राप्त होता है?"
+      },
+      "options": {
+        "a": {"en": "Gold", "hi": "सोना"},
+        "b": {"en": "Limestone", "hi": "चूना पत्थर"},
+        "c": {"en": "Gypsum", "hi": "जिप्सम"},
+        "d": {"en": "Coal", "hi": "कोयला"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Which iron ore has the finest quality with iron content up to 70%?",
+        "hi": "किस लौह अयस्क की गुणवत्ता सबसे अच्छी होती है जिसमें 70% तक लोहा पाया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Hematite", "hi": "हेमेटाइट"},
+        "b": {"en": "Magnetite", "hi": "मैग्नेटाइट"},
+        "c": {"en": "Limonite", "hi": "लिमोनाइट"},
+        "d": {"en": "Siderite", "hi": "सिडेराइट"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Badampahar mines in Mayurbhanj and Kendujhar districts belong to which belt?",
+        "hi": "मयूरभंज और क्योंझर जिलों की बादामपहाड़ खदानें किस पेटी से संबंधित हैं?"
+      },
+      "options": {
+        "a": {"en": "Durg-Bastar-Chandrapur belt", "hi": "दुर्ग-बस्तर-चंद्रपुर पेटी"},
+        "b": {"en": "Odisha-Jharkhand belt", "hi": "ओडिशा-झारखंड पेटी"},
+        "c": {"en": "Maharashtra-Goa belt", "hi": "महाराष्ट्र-गोवा पेटी"},
+        "d": {"en": "Ballari-Chitradurga belt", "hi": "बल्लारी-चित्रदुर्ग पेटी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Which mineral is mainly used in manufacturing steel and ferro-manganese alloys?",
+        "hi": "इस्पात और फेरो-मैंगनीज मिश्र धातुओं के निर्माण में मुख्य रूप से किस खनिज का उपयोग होता है?"
+      },
+      "options": {
+        "a": {"en": "Manganese", "hi": "मैंगनीज"},
+        "b": {"en": "Mica", "hi": "अभ्रक"},
+        "c": {"en": "Salt", "hi": "नमक"},
+        "d": {"en": "Sulphur", "hi": "गंधक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which of the following is a non-ferrous mineral?",
+        "hi": "निम्नलिखित में से कौन सा अलौह (Non-ferrous) खनिज है?"
+      },
+      "options": {
+        "a": {"en": "Iron ore", "hi": "लौह अयस्क"},
+        "b": {"en": "Nickel", "hi": "निकल"},
+        "c": {"en": "Copper", "hi": "ताँबा"},
+        "d": {"en": "Cobalt", "hi": "कोबाल्ट"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Khetri mines in Rajasthan are famous for which mineral?",
+        "hi": "राजस्थान की खेतड़ी खदानें किस खनिज के लिए प्रसिद्ध हैं?"
+      },
+      "options": {
+        "a": {"en": "Copper", "hi": "ताँबा"},
+        "b": {"en": "Coal", "hi": "कोयला"},
+        "c": {"en": "Mica", "hi": "अभ्रक"},
+        "d": {"en": "Thorium", "hi": "थोरियम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Bauxite is the ore from which which metal is obtained?",
+        "hi": "बॉक्साइट किस धातु का अयस्क है?"
+      },
+      "options": {
+        "a": {"en": "Iron", "hi": "लोहा"},
+        "b": {"en": "Aluminium", "hi": "एल्युमिनियम"},
+        "c": {"en": "Tin", "hi": "टिन"},
+        "d": {"en": "Lead", "hi": "सीसा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Koderma in Jharkhand is a leading producing center for which mineral?",
+        "hi": "झारखंड का कोडरमा किस खनिज का प्रमुख उत्पादक केंद्र है?"
+      },
+      "options": {
+        "a": {"en": "Mica", "hi": "अभ्रक"},
+        "b": {"en": "Bauxite", "hi": "बॉक्साइट"},
+        "c": {"en": "Petroleum", "hi": "पेट्रोलियम"},
+        "d": {"en": "Graphite", "hi": "ग्रेफाइट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which mineral is the basic raw material for the cement industry?",
+        "hi": "सीमेंट उद्योग के लिए मूल कच्चा माल कौन सा खनिज है?"
+      },
+      "options": {
+        "a": {"en": "Limestone", "hi": "चूना पत्थर"},
+        "b": {"en": "Manganese", "hi": "मैंगनीज"},
+        "c": {"en": "Copper", "hi": "ताँबा"},
+        "d": {"en": "Uranium", "hi": "यूरेनियम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Why is conservation of minerals essential?",
+        "hi": "खनिजों का संरक्षण क्यों आवश्यक है?"
+      },
+      "options": {
+        "a": {"en": "They regenerate in a single season", "hi": "वे एक ही मौसम में पुनः बन जाते हैं"},
+        "b": {"en": "Geological formation is very slow compared to consumption", "hi": "खपत की तुलना में इनके बनने की भूवैज्ञानिक प्रक्रिया बहुत धीमी है"},
+        "c": {"en": "They have no industrial value", "hi": "इनका कोई औद्योगिक महत्व नहीं है"},
+        "d": {"en": "They are evenly distributed everywhere", "hi": "ये हर जगह समान रूप से वितरित हैं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Which of the following is a conventional source of energy?",
+        "hi": "निम्नलिखित में से कौन सा ऊर्जा का पारंपरिक स्रोत है?"
+      },
+      "options": {
+        "a": {"en": "Solar energy", "hi": "सौर ऊर्जा"},
+        "b": {"en": "Wind energy", "hi": "पवन ऊर्जा"},
+        "c": {"en": "Coal", "hi": "कोयला"},
+        "d": {"en": "Tidal energy", "hi": "ज्वारीय ऊर्जा"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which type of coal is high-grade metallurgical coal used in smelting iron in blast furnaces?",
+        "hi": "वात्या भट्टी में लोहे को गलाने के लिए किस प्रकार का उच्च श्रेणी का धातुकर्म कोयला उपयोग होता है?"
+      },
+      "options": {
+        "a": {"en": "Peat", "hi": "पीट"},
+        "b": {"en": "Lignite", "hi": "लिग्नाइट"},
+        "c": {"en": "Bituminous", "hi": "बिटुमिनस"},
+        "d": {"en": "Wood charcoal", "hi": "लकड़ी का कोयला"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Jharia, Raniganj, and Bokaro are important coalfields of which age?",
+        "hi": "झरिया, रानीगंज और बोकारो किस युग के महत्वपूर्ण कोयला क्षेत्र हैं?"
+      },
+      "options": {
+        "a": {"en": "Gondwana coal", "hi": "गोंडवाना कोयला"},
+        "b": {"en": "Tertiary coal", "hi": "तृतीयक कोयला"},
+        "c": {"en": "Quaternary coal", "hi": "चतुर्थक कोयला"},
+        "d": {"en": "Pre-Cambrian coal", "hi": "पूर्व-कैम्ब्रियन कोयला"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which oilfield is the oldest in India?",
+        "hi": "भारत का सबसे पुराना तेल क्षेत्र कौन सा है?"
+      },
+      "options": {
+        "a": {"en": "Mumbai High", "hi": "मुंबई हाई"},
+        "b": {"en": "Digboi", "hi": "डिगबोई"},
+        "c": {"en": "Ankleshwar", "hi": "अंकलेश्वर"},
+        "d": {"en": "Naharkatiya", "hi": "नाहरकटिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Natural gas is considered an environment-friendly fuel because...",
+        "hi": "प्राकृतिक गैस को पर्यावरण के अनुकूल ईंधन माना जाता है क्योंकि..."
+      },
+      "options": {
+        "a": {"en": "It produces high ash", "hi": "इससे बहुत अधिक राख निकलती है"},
+        "b": {"en": "It has low carbon dioxide emissions", "hi": "इसमें कार्बन डाइऑक्साइड उत्सर्जन कम होता है"},
+        "c": {"en": "It cannot be transported by pipeline", "hi": "इसे पाइपलाइन से नहीं ले जाया जा सकता"},
+        "d": {"en": "It is a metallic ore", "hi": "यह एक धात्विक अयस्क है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Thermal electricity is generated mainly by burning...",
+        "hi": "ताप विद्युत मुख्य रूप से किसके दहन से उत्पन्न की जाती है?"
+      },
+      "options": {
+        "a": {"en": "Fast flowing water", "hi": "तेज बहते पानी"},
+        "b": {"en": "Coal, petroleum, and natural gas", "hi": "कोयला, पेट्रोलियम और प्राकृतिक गैस"},
+        "c": {"en": "Tides", "hi": "ज्वार"},
+        "d": {"en": "Sunlight", "hi": "सूर्य के प्रकाश"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which multi-purpose project generates hydro-electricity?",
+        "hi": "कौन सी बहुउद्देशीय परियोजना जल-विद्युत उत्पन्न करती है?"
+      },
+      "options": {
+        "a": {"en": "Bhakra Nangal", "hi": "भाखड़ा नांगल"},
+        "b": {"en": "Digboi Refinery", "hi": "डिगबोई रिफाइनरी"},
+        "c": {"en": "Khetri Smelter", "hi": "खेतड़ी प्रद्रावक"},
+        "d": {"en": "Neyveli Plant", "hi": "नेवेली संयंत्र"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which mineral is contained in Monazite sands of Kerala?",
+        "hi": "केरल की मोनाजाइट रेत में कौन सा खनिज पाया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Thorium", "hi": "थोरियम"},
+        "b": {"en": "Bauxite", "hi": "बॉक्साइट"},
+        "c": {"en": "Chromite", "hi": "क्रोमाइट"},
+        "d": {"en": "Gypsum", "hi": "जिप्सम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which non-conventional energy source uses photovoltaic technology?",
+        "hi": "किस गैर-पारंपरिक ऊर्जा स्रोत में फोटोवोल्टाइक तकनीक का उपयोग होता है?"
+      },
+      "options": {
+        "a": {"en": "Solar energy", "hi": "सौर ऊर्जा"},
+        "b": {"en": "Coal energy", "hi": "कोयला ऊर्जा"},
+        "c": {"en": "Thermal energy", "hi": "ताप ऊर्जा"},
+        "d": {"en": "Nuclear fission", "hi": "नाभिकीय विखंडन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Largest wind farm cluster in India is located in which state?",
+        "hi": "भारत में पवन फार्मों का सबसे बड़ा समूह किस राज्य में स्थित है?"
+      },
+      "options": {
+        "a": {"en": "Tamil Nadu", "hi": "तमिलनाडु"},
+        "b": {"en": "Bihar", "hi": "बिहार"},
+        "c": {"en": "Assam", "hi": "असम"},
+        "d": {"en": "Odisha", "hi": "ओडिशा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Biogas plants using cattle dung in rural India are also known as...",
+        "hi": "ग्रामीण भारत में गोबर का उपयोग करने वाले बायोगैस संयंत्र किस नाम से भी जाने जाते हैं?"
+      },
+      "options": {
+        "a": {"en": "Gobar gas plants", "hi": "गोबर गैस संयंत्र"},
+        "b": {"en": "Blast furnaces", "hi": "वात्या भट्टी"},
+        "c": {"en": "Refineries", "hi": "तेल शोधनशालाएँ"},
+        "d": {"en": "Sluice gates", "hi": "स्लुइस गेट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "An experimental geothermal energy project in Himachal Pradesh is located in...",
+        "hi": "हिमाचल प्रदेश में भूतापीय ऊर्जा की प्रायोगिक परियोजना कहाँ स्थित है?"
+      },
+      "options": {
+        "a": {"en": "Parvati valley near Manikaran", "hi": "मणिकर्ण के पास पार्वती घाटी"},
+        "b": {"en": "Spiti desert", "hi": "स्पीति मरुस्थल"},
+        "c": {"en": "Kangra plains", "hi": "कांगड़ा मैदान"},
+        "d": {"en": "Shimla ridge", "hi": "शिमला रिज"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which valley in Ladakh hosts the other experimental geothermal project mentioned in NCERT?",
+        "hi": "लद्दाख की किस घाटी में NCERT में उल्लिखित दूसरी प्रायोगिक भूतापीय परियोजना है?"
+      },
+      "options": {
+        "a": {"en": "Puga Valley", "hi": "पूगा घाटी"},
+        "b": {"en": "Nubra Valley", "hi": "नुब्रा घाटी"},
+        "c": {"en": "Zanskar Valley", "hi": "जांस्कर घाटी"},
+        "d": {"en": "Dras Valley", "hi": "द्रास घाटी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Where are minerals deposited and accumulated in horizontal strata?",
+        "hi": "खनिज क्षैतिज परतों (strata) में कहाँ जमा और संचित होते हैं?"
+      },
+      "options": {
+        "a": {"en": "Sedimentary rocks", "hi": "अवसादी चट्टानें"},
+        "b": {"en": "Ocean trenches only", "hi": "केवल महासागरीय खाइयाँ"},
+        "c": {"en": "Glacial ice sheets", "hi": "हिमनद बर्फ की चादरें"},
+        "d": {"en": "Atmospheric clouds", "hi": "वायुमंडलीय बादल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which practice helps conserve metallic minerals with scarce reserves in India?",
+        "hi": "भारत में कम भंडार वाले धात्विक खनिजों के संरक्षण में कौन सी प्रथा मदद करती है?"
+      },
+      "options": {
+        "a": {"en": "Recycling and using scrap metals", "hi": "पुनर्चक्रण और स्क्रैप धातुओं का उपयोग"},
+        "b": {"en": "Unregulated open-cast dumping", "hi": "अनियंत्रित डंपिंग"},
+        "c": {"en": "Exporting all raw ores", "hi": "सभी कच्चे अयस्कों का निर्यात"},
+        "d": {"en": "Abandoning substitutes", "hi": "विकल्पों को छोड़ना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "The north Indian alluvial plains are generally...",
+        "hi": "उत्तरी भारत के जलोढ़ मैदान सामान्यतः..."
+      },
+      "options": {
+        "a": {"en": "Almost devoid of economic minerals", "hi": "आर्थिक खनिजों से लगभग रहित हैं"},
+        "b": {"en": "India's richest iron ore belt", "hi": "भारत की सबसे समृद्ध लौह अयस्क पेटी हैं"},
+        "c": {"en": "The main source of bauxite", "hi": "बॉक्साइट का मुख्य स्रोत हैं"},
+        "d": {"en": "Primary producers of monazite", "hi": "मोनाजाइट के प्राथमिक उत्पादक हैं"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
