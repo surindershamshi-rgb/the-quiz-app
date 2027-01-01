@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 2,
+    "chapter_title": "Wind",
+    "chapter_title_hindi": "विंड (हवा)",
+    "subject": "English (Beehive Poem) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Poem2_Wind_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:40:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the poet, translator, stanzas, imagery, poetic devices, and central themes of Wind by Subramania Bharati."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the original poet of 'Wind'?",
+        "hi": "'विंड' (हवा) कविता के मूल कवि कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Robert Frost", "hi": "रॉबर्ट फ्रॉस्ट"},
+        "b": {"en": "Subramania Bharati", "hi": "सुब्रमण्यम भारती"},
+        "c": {"en": "A.K. Ramanujan", "hi": "ए.के. रामानुजन"},
+        "d": {"en": "W.B. Yeats", "hi": "डब्ल्यू.बी. यीट्स"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Who translated the poem 'Wind' from Tamil into English?",
+        "hi": "'विंड' कविता का तमिल से अंग्रेज़ी में अनुवाद किसने किया?"
+      },
+      "options": {
+        "a": {"en": "A.K. Ramanujan", "hi": "ए.के. रामानुजन"},
+        "b": {"en": "Vikram Seth", "hi": "विक्रम सेठ"},
+        "c": {"en": "R.K. Laxman", "hi": "आर.के. लक्ष्मण"},
+        "d": {"en": "Ruskin Bond", "hi": "रस्किन बॉन्ड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "From which language was the poem 'Wind' originally translated?",
+        "hi": "'विंड' कविता मूल रूप से किस भाषा से अनुवादित की गई है?"
+      },
+      "options": {
+        "a": {"en": "Hindi", "hi": "हिंदी"},
+        "b": {"en": "Malayalam", "hi": "मलयालम"},
+        "c": {"en": "Tamil", "hi": "तमिल"},
+        "d": {"en": "Bengali", "hi": "बंगाली"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "How does the poet initially request the wind to blow?",
+        "hi": "कवि शुरू में हवा से कैसे बहने का अनुरोध करता है?"
+      },
+      "options": {
+        "a": {"en": "Strongly", "hi": "तेज़ी से"},
+        "b": {"en": "Softly", "hi": "धीरे से (Softly)"},
+        "c": {"en": "Coldly", "hi": "ठंडे तरीके से"},
+        "d": {"en": "Loudly", "hi": "ज़ोर से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What does the poet tell the wind NOT to break?",
+        "hi": "कवि हवा से क्या नहीं तोड़ने के लिए कहता है?"
+      },
+      "options": {
+        "a": {"en": "The doors of the house", "hi": "घर के दरवाजे"},
+        "b": {"en": "The shutters of the windows", "hi": "खिड़कियों के शटर (पल्ले)"},
+        "c": {"en": "The roof of the house", "hi": "घर की छत"},
+        "d": {"en": "The branches of trees", "hi": "पेड़ों की शाखाएँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What does the poet ask the wind not to scatter?",
+        "hi": "कवि हवा से क्या नहीं बिखेरने (scatter) के लिए कहता है?"
+      },
+      "options": {
+        "a": {"en": "Leaves", "hi": "पत्तियाँ"},
+        "b": {"en": "Papers", "hi": "कागज़ (Papers)"},
+        "c": {"en": "Dust", "hi": "धूल"},
+        "d": {"en": "Clothes", "hi": "कपड़े"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Where does the wind throw the books from?",
+        "hi": "हवा किताबों को कहाँ से नीचे फेंक देती है?"
+      },
+      "options": {
+        "a": {"en": "The table", "hi": "मेज़ से"},
+        "b": {"en": "The shelf", "hi": "शेल्फ (ताक) से"},
+        "c": {"en": "The bag", "hi": "बस्ते से"},
+        "d": {"en": "The floor", "hi": "फर्श से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What did the wind do to the pages of the books?",
+        "hi": "हवा ने किताबों के पन्नों का क्या किया?"
+      },
+      "options": {
+        "a": {"en": "Painted them", "hi": "उन्हें रंग दिया"},
+        "b": {"en": "Tore them", "hi": "उन्हें फाड़ दिया"},
+        "c": {"en": "Closed them", "hi": "उन्हें बंद कर दिया"},
+        "d": {"en": "Cleaned them", "hi": "उन्हें साफ कर दिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What else did the wind bring again?",
+        "hi": "हवा अपने साथ दोबारा क्या लेकर आई?"
+      },
+      "options": {
+        "a": {"en": "Snow", "hi": "बर्फ"},
+        "b": {"en": "Rain", "hi": "बारिश"},
+        "c": {"en": "Sunshine", "hi": "धूप"},
+        "d": {"en": "Fog", "hi": "कोहरा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Whom does the wind poke fun at?",
+        "hi": "हवा किसका मज़ाक उड़ाती (poke fun at) है?"
+      },
+      "options": {
+        "a": {"en": "Strong people", "hi": "ताकतवर लोगों का"},
+        "b": {"en": "Weaklings (the weak)", "hi": "कमजोरों (weaklings) का"},
+        "c": {"en": "Animals", "hi": "जानवरों का"},
+        "d": {"en": "Children", "hi": "बच्चों का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What does the phrase 'frail crumbling houses' refer to?",
+        "hi": "'फ्रेल क्रंबलिंग हाउसेस' (frail crumbling houses) वाक्यांश का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Strong concrete buildings", "hi": "मजबूत कंक्रीट की इमारतें"},
+        "b": {"en": "Weak houses that easily fall apart", "hi": "कमजोर घर जो आसानी से टूटकर गिर जाते हैं"},
+        "c": {"en": "Houses made of gold", "hi": "सोने के बने घर"},
+        "d": {"en": "Modern apartments", "hi": "आधुनिक अपार्टमेंट"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which of the following is NOT listed among the things the wind crumbles?",
+        "hi": "निम्नलिखित में से क्या उन चीज़ों की सूची में नहीं है जिन्हें हवा तोड़ती (crumble) है?"
+      },
+      "options": {
+        "a": {"en": "Doors and rafters", "hi": "दरवाजे और शहतीर (rafters)"},
+        "b": {"en": "Wood, bodies, lives, and hearts", "hi": "लकड़ी, शरीर, जीवन और हृदय"},
+        "c": {"en": "Mountains and oceans", "hi": "पर्वत और महासागर"},
+        "d": {"en": "Crumbling houses", "hi": "टूटते हुए घर"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Who is said to 'winnow' and crush all the weak things?",
+        "hi": "सभी कमजोर चीज़ों को 'फटकने' (winnow) और कुचलने वाला किसे कहा गया है?"
+      },
+      "options": {
+        "a": {"en": "The rain god", "hi": "वर्षा देव को"},
+        "b": {"en": "The wind god", "hi": "पवन देव (wind god) को"},
+        "c": {"en": "The sun god", "hi": "सूर्य देव को"},
+        "d": {"en": "The storm king", "hi": "तूफान के राजा को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What does the word 'winnows' mean in the poem?",
+        "hi": "कविता में 'विनोज़' (winnows) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "To blow gently", "hi": "धीरे से बहना"},
+        "b": {"en": "To blow grain free of chaff (separate the weak from the strong)", "hi": "हवा से अनाज और भूसा अलग करना (कमजोर को मजबूत से अलग करना)"},
+        "c": {"en": "To build a house", "hi": "घर बनाना"},
+        "d": {"en": "To water the plants", "hi": "पौधों को पानी देना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Will the wind listen to what the poet tells it to do?",
+        "hi": "क्या हवा कवि की कही हुई बात सुनेगी?"
+      },
+      "options": {
+        "a": {"en": "Yes, always", "hi": "हाँ, हमेशा"},
+        "b": {"en": "No, he won't do what you tell him", "hi": "नहीं, वह वही नहीं करेगी जो आप कहेंगे"},
+        "c": {"en": "Only in winter", "hi": "केवल सर्दियों में"},
+        "d": {"en": "Only if asked politely", "hi": "केवल विनम्रता से कहने पर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What does the poet advise us to do to face the wind?",
+        "hi": "हवा का सामना करने के लिए कवि हमें क्या करने की सलाह देता है?"
+      },
+      "options": {
+        "a": {"en": "Hide in a cave", "hi": "गुफा में छिप जाओ"},
+        "b": {"en": "Build strong homes and join the doors firmly", "hi": "मजबूत घर बनाओ और दरवाजों को मजबूती से जोड़ो"},
+        "c": {"en": "Leave the village", "hi": "गाँव छोड़ दो"},
+        "d": {"en": "Pray to the rain", "hi": "बारिश से प्रार्थना करो"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "How should we train our body according to the poet?",
+        "hi": "कवि के अनुसार हमें अपने शरीर को कैसा बनाना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Weak and soft", "hi": "कमजोर और कोमल"},
+        "b": {"en": "Firm", "hi": "मजबूत / दृढ़ (Firm)"},
+        "c": {"en": "Lazy", "hi": "आलसी"},
+        "d": {"en": "Tired", "hi": "थका हुआ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What should we make our heart according to the poem?",
+        "hi": "कविता के अनुसार हमें अपने हृदय को कैसा बनाना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Fearful", "hi": "डरा हुआ"},
+        "b": {"en": "Steadfast (firm and unwavering)", "hi": "अडिग / स्थिर (Steadfast)"},
+        "c": {"en": "Angry", "hi": "क्रोधित"},
+        "d": {"en": "Sad", "hi": "उदास"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What will happen if we become strong and steadfast?",
+        "hi": "यदि हम मजबूत और अडिग बन जाएं तो क्या होगा?"
+      },
+      "options": {
+        "a": {"en": "The wind will stop blowing", "hi": "हवा चलना बंद हो जाएगी"},
+        "b": {"en": "The wind will be friends with us", "hi": "हवा हमारी दोस्त बन जाएगी"},
+        "c": {"en": "The sun will hide", "hi": "सूरज छिप जाएगा"},
+        "d": {"en": "It will start snowing", "hi": "बर्फबारी शुरू हो जाएगी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What does the wind do to weak fires?",
+        "hi": "हवा कमजोर आग (weak fires) के साथ क्या करती है?"
+      },
+      "options": {
+        "a": {"en": "Makes them roar", "hi": "उसे भड़का देती है"},
+        "b": {"en": "Blows them out", "hi": "उसे बुझा देती है"},
+        "c": {"en": "Turns them blue", "hi": "उसे नीला कर देती है"},
+        "d": {"en": "Ignores them", "hi": "उसे नज़रअंदाज़ कर देती है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What does the wind do to strong fires?",
+        "hi": "हवा तेज़ आग (strong fires) के साथ क्या करती है?"
+      },
+      "options": {
+        "a": {"en": "Blows them out", "hi": "उसे बुझा देती है"},
+        "b": {"en": "Makes them roar and flourish", "hi": "उसे और भड़काती और प्रज्वलित करती है"},
+        "c": {"en": "Cools them down", "hi": "उसे ठंडा कर देती है"},
+        "d": {"en": "Stops them", "hi": "उसे रोक देती है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "How does the poet describe the wind's friendship?",
+        "hi": "कवि हवा की दोस्ती को कैसा बताता है?"
+      },
+      "options": {
+        "a": {"en": "Dangerous", "hi": "खतरनाक"},
+        "b": {"en": "Good", "hi": "अच्छी (Good)"},
+        "c": {"en": "Useless", "hi": "बेकार"},
+        "d": {"en": "Temporary", "hi": "अस्थायी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What do we do to the wind every day, according to the last line?",
+        "hi": "अंतिम पंक्ति के अनुसार हम हर दिन हवा के साथ क्या करते हैं?"
+      },
+      "options": {
+        "a": {"en": "We fight him", "hi": "हम उससे लड़ते हैं"},
+        "b": {"en": "We praise him", "hi": "हम उसकी प्रशंसा करते हैं"},
+        "c": {"en": "We ignore him", "hi": "हम उसे नज़रअंदाज़ करते हैं"},
+        "d": {"en": "We fear him", "hi": "हम उससे डरते हैं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What does the 'wind' symbolize in this poem?",
+        "hi": "इस कविता में 'हवा' (wind) किसका प्रतीक है?"
+      },
+      "options": {
+        "a": {"en": "Peace and comfort", "hi": "शांति और आराम"},
+        "b": {"en": "The challenges, hardships, and adversities of life", "hi": "जीवन की चुनौतियाँ, कठिनाइयाँ और विपरीत परिस्थितियाँ"},
+        "c": {"en": "School examinations", "hi": "स्कूल की परीक्षाएँ"},
+        "d": {"en": "Summer holidays", "hi": "गर्मी की छुट्टियाँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which poetic device is used when the poet addresses the wind as 'you' and 'him'?",
+        "hi": "जब कवि हवा को 'तुम' (you) और 'वह' (him) कहकर संबोधित करता है, तो कौन सा अलंकार होता है?"
+      },
+      "options": {
+        "a": {"en": "Simile", "hi": "उपमा (Simile)"},
+        "b": {"en": "Personification", "hi": "मानवीकरण (Personification)"},
+        "c": {"en": "Onomatopoeia", "hi": "ध्वन्यात्मकता"},
+        "d": {"en": "Hyperbole", "hi": "अतिशयोक्ति"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Which poetic device is seen in the repetition of 'Don't' at the start of three consecutive lines?",
+        "hi": "लगातार तीन पंक्तियों की शुरुआत में 'Don't' के दोहराव में कौन सा अलंकार है?"
+      },
+      "options": {
+        "a": {"en": "Anaphora", "hi": "अनुवृत्ति (Anaphora)"},
+        "b": {"en": "Metaphor", "hi": "रूपक (Metaphor)"},
+        "c": {"en": "Irony", "hi": "विडंबना"},
+        "d": {"en": "Oxymoron", "hi": "विरोधाभास"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which poetic device is used in 'wind winnows' and 'crumbling doors' / 'weak fires'?",
+        "hi": "'विंड विनोज़' (wind winnows) में किस काव्य अलंकार का प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Simile", "hi": "उपमा"},
+        "b": {"en": "Alliteration", "hi": "अनुप्रास (Alliteration)"},
+        "c": {"en": "Personification", "hi": "मानवीकरण"},
+        "d": {"en": "Imagery", "hi": "बिंब-योजना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Does the poem 'Wind' follow a strict rhyme scheme?",
+        "hi": "क्या 'विंड' कविता किसी निश्चित तुकबंदी योजना (rhyme scheme) का पालन करती है?"
+      },
+      "options": {
+        "a": {"en": "Yes, AABB", "hi": "हाँ, AABB"},
+        "b": {"en": "No, it is written in free verse", "hi": "नहीं, यह मुक्त छंद (free verse) में लिखी गई है"},
+        "c": {"en": "Yes, ABAAB", "hi": "हाँ, ABAAB"},
+        "d": {"en": "Yes, ABAB", "hi": "हाँ, ABAB"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What does the word 'rafters' mean in the poem?",
+        "hi": "कविता में 'राफ्टर्स' (rafters) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Small windows", "hi": "छोटी खिड़कियाँ"},
+        "b": {"en": "Sloping beams that support a roof", "hi": "छत को सहारा देने वाली तिरछी शहतीरें (कड़ियाँ)"},
+        "c": {"en": "Brick walls", "hi": "ईंट की दीवारें"},
+        "d": {"en": "Wooden chairs", "hi": "लकड़ी की कुर्सियाँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central message of the poem 'Wind'?",
+        "hi": "'विंड' कविता का मुख्य संदेश क्या है?"
+      },
+      "options": {
+        "a": {"en": "We should fear storms and stay indoors", "hi": "हमें तूफानों से डरना चाहिए और घर के अंदर रहना चाहिए"},
+        "b": {"en": "We should make ourselves physically and mentally strong to face life's challenges", "hi": "जीवन की चुनौतियों का सामना करने के लिए हमें खुद को शारीरिक और मानसिक रूप से मजबूत बनाना चाहिए"},
+        "c": {"en": "Books should never be kept on shelves", "hi": "किताबें कभी शेल्फ पर नहीं रखनी चाहिए"},
+        "d": {"en": "Fire is always dangerous", "hi": "आग हमेशा खतरनाक होती है"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
