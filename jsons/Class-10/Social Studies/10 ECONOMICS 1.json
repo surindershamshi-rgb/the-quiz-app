@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "chapter_title": "Development",
+    "chapter_title_hindi": "विकास",
+    "subject": "Economics (Understanding Economic Development) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Economics_Ch1_Development_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:26:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering developmental goals, average/per capita income, World Bank and UNDP criteria, IMR/literacy/NAR, public facilities, BMI, and sustainability of development."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Why can different people have different developmental goals?",
+        "hi": "अलग-अलग लोगों के विकास के लक्ष्य भिन्न-भिन्न क्यों हो सकते हैं?"
+      },
+      "options": {
+        "a": {"en": "Because their life situations, needs, and aspirations are different", "hi": "क्योंकि उनकी जीवन स्थितियाँ, जरूरतें और आकांक्षाएँ अलग-अलग होती हैं"},
+        "b": {"en": "Because everyone earns the same income", "hi": "क्योंकि हर कोई समान आय कमाता है"},
+        "c": {"en": "Because the government assigns one fixed goal per village", "hi": "क्योंकि सरकार प्रति गाँव एक तय लक्ष्य देती है"},
+        "d": {"en": "Because income is the only goal anyone ever wants", "hi": "क्योंकि आय ही एकमात्र लक्ष्य है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What is true about conflicting developmental goals?",
+        "hi": "परस्पर विरोधी विकास लक्ष्यों के बारे में क्या सत्य है?"
+      },
+      "options": {
+        "a": {"en": "What may be development for one may even be destructive for another", "hi": "एक के लिए जो विकास है, वह दूसरे के लिए विनाशकारी भी हो सकता है"},
+        "b": {"en": "All goals always benefit everyone equally", "hi": "सभी लक्ष्य हमेशा सभी को समान लाभ देते हैं"},
+        "c": {"en": "Dams never displace local communities", "hi": "बाँध कभी स्थानीय समुदायों को विस्थापित नहीं करते"},
+        "d": {"en": "Industrialists and farmers always want the exact same water usage", "hi": "उद्योगपति और किसान हमेशा बिल्कुल समान जल उपयोग चाहते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Besides more income, which non-material goals do people commonly seek for development?",
+        "hi": "अधिक आय के अतिरिक्त, लोग विकास के लिए सामान्यतः कौन से गैर-भौतिक लक्ष्य चाहते हैं?"
+      },
+      "options": {
+        "a": {"en": "Equal treatment, freedom, security, and respect from others", "hi": "समान व्यवहार, स्वतंत्रता, सुरक्षा और दूसरों से आदर"},
+        "b": {"en": "Higher taxes and longer commutes", "hi": "अधिक कर और लंबी यात्रा"},
+        "c": {"en": "Pollution and job insecurity", "hi": "प्रदूषण और नौकरी की असुरक्षा"},
+        "d": {"en": "Fewer holidays and lower wages", "hi": "कम छुट्टियाँ और कम मजदूरी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which criterion is used by the World Bank in its World Development Reports to classify countries?",
+        "hi": "विश्व बैंक अपनी विश्व विकास रिपोर्ट में देशों का वर्गीकरण करने के लिए किस मापदंड का उपयोग करता है?"
+      },
+      "options": {
+        "a": {"en": "Per capita income (average income)", "hi": "प्रति व्यक्ति आय (औसत आय)"},
+        "b": {"en": "Literacy rate only", "hi": "केवल साक्षरता दर"},
+        "c": {"en": "Total forest area", "hi": "कुल वन क्षेत्र"},
+        "d": {"en": "Population density", "hi": "जनसंख्या घनत्व"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "How is 'Per Capita Income' (Average Income) calculated?",
+        "hi": "'प्रति व्यक्ति आय' (औसत आय) की गणना कैसे की जाती है?"
+      },
+      "options": {
+        "a": {"en": "Total income of the country divided by its total population", "hi": "देश की कुल आय को कुल जनसंख्या से भाग देकर"},
+        "b": {"en": "Total population divided by total income", "hi": "कुल जनसंख्या को कुल आय से भाग देकर"},
+        "c": {"en": "Total exports minus total imports", "hi": "कुल निर्यात माइनस कुल आयात"},
+        "d": {"en": "Total taxes divided by total districts", "hi": "कुल करों को कुल जिलों से भाग देकर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What is the main limitation of using average income (per capita income) to compare countries or states?",
+        "hi": "देशों या राज्यों की तुलना करने के लिए औसत आय (प्रति व्यक्ति आय) का उपयोग करने की मुख्य सीमा क्या है?"
+      },
+      "options": {
+        "a": {"en": "It hides disparities in how income is distributed among people", "hi": "यह यह छिपा देती है कि लोगों के बीच आय का वितरण कितना असमान है"},
+        "b": {"en": "It cannot be expressed in rupees or dollars", "hi": "इसे रुपये या डॉलर में व्यक्त नहीं किया जा सकता"},
+        "c": {"en": "It only counts agricultural workers", "hi": "यह केवल कृषि श्रमिकों की गिनती करती है"},
+        "d": {"en": "It ignores the population size", "hi": "यह जनसंख्या के आकार की अनदेखी करती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What does 'Infant Mortality Rate' (IMR) indicate?",
+        "hi": "'शिशु मृत्यु दर' (IMR) क्या दर्शाती है?"
+      },
+      "options": {
+        "a": {"en": "Number of children that die before the age of one year per 1,000 live children born in that particular year", "hi": "किसी वर्ष में पैदा हुए 1,000 जीवित बच्चों में से एक वर्ष की आयु से पहले मर जाने वाले बच्चों की संख्या"},
+        "b": {"en": "Number of children enrolled in Class 10", "hi": "कक्षा 10 में नामांकित बच्चों की संख्या"},
+        "c": {"en": "Percentage of adults aged 18–25 who are employed", "hi": "18–25 वर्ष के नियोजित वयस्कों का प्रतिशत"},
+        "d": {"en": "Total number of hospitals in a state", "hi": "किसी राज्य में अस्पतालों की कुल संख्या"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What does 'Literacy Rate' measure in NCERT Class 10 Economics?",
+        "hi": "NCERT कक्षा 10 अर्थशास्त्र में 'साक्षरता दर' क्या मापती है?"
+      },
+      "options": {
+        "a": {"en": "Proportion of literate population in the 7-and-above age group", "hi": "7 वर्ष और उससे अधिक आयु के लोगों में साक्षर जनसंख्या का अनुपात"},
+        "b": {"en": "Proportion of college graduates only", "hi": "केवल कॉलेज स्नातकों का अनुपात"},
+        "c": {"en": "Number of newspapers printed daily", "hi": "प्रतिदिन छपने वाले समाचार पत्रों की संख्या"},
+        "d": {"en": "Proportion of people who own a smartphone", "hi": "स्मार्टफोन रखने वाले लोगों का अनुपात"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What is 'Net Attendance Ratio' (NAR)?",
+        "hi": "'निवल उपस्थिति अनुपात' (NAR) क्या है?"
+      },
+      "options": {
+        "a": {"en": "Total number of children of age group 14 and 15 years attending school as a percentage of total number of children in the same age group", "hi": "14 और 15 वर्ष की आयु के स्कूल जाने वाले कुल बच्चों का उस आयु वर्ग के कुल बच्चों के साथ प्रतिशत"},
+        "b": {"en": "Percentage of teachers present on Monday", "hi": "सोमवार को उपस्थित शिक्षकों का प्रतिशत"},
+        "c": {"en": "Number of school buses per district", "hi": "प्रति जिला स्कूल बसों की संख्या"},
+        "d": {"en": "Pass percentage in board exams", "hi": "बोर्ड परीक्षाओं में उत्तीर्ण प्रतिशत"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Which Indian state is cited in NCERT for having a low Infant Mortality Rate due to adequate provision of basic health and educational facilities?",
+        "hi": "बुनियादी स्वास्थ्य और शैक्षिक सुविधाओं के पर्याप्त प्रावधान के कारण कम शिशु मृत्यु दर के लिए NCERT में किस भारतीय राज्य का उदाहरण दिया गया है?"
+      },
+      "options": {
+        "a": {"en": "Kerala", "hi": "केरल"},
+        "b": {"en": "Bihar", "hi": "बिहार"},
+        "c": {"en": "Haryana", "hi": "हरियाणा"},
+        "d": {"en": "Rajasthan", "hi": "राजस्थान"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Why is it true that 'money in your pocket cannot buy all the goods and services that you may need to live well'?",
+        "hi": "यह क्यों सत्य है कि 'आपकी जेब में रखा पैसा वे सभी वस्तुएँ और सेवाएँ नहीं खरीद सकता जिनकी आपको बेहतर जीवन के लिए आवश्यकता है'?"
+      },
+      "options": {
+        "a": {"en": "Because things like a pollution-free environment, unadulterated medicines, and protection from infectious diseases depend on collective public facilities", "hi": "क्योंकि प्रदूषण-मुक्त वातावरण, मिलावट-रहित दवाएँ और संक्रामक रोगों से सुरक्षा सामूहिक सार्वजनिक सुविधाओं पर निर्भर करती हैं"},
+        "b": {"en": "Because shops do not accept cash", "hi": "क्योंकि दुकानें नकद स्वीकार नहीं करतीं"},
+        "c": {"en": "Because schools are closed all year", "hi": "क्योंकि स्कूल साल भर बंद रहते हैं"},
+        "d": {"en": "Because food cannot be purchased in markets", "hi": "क्योंकि बाजार में भोजन नहीं खरीदा जा सकता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which system ensures the availability of food grains at affordable prices to poor families in states like Tamil Nadu?",
+        "hi": "तमिलनाडु जैसे राज्यों में गरीब परिवारों को सस्ती कीमतों पर खाद्यान्न की उपलब्धता कौन सी प्रणाली सुनिश्चित करती है?"
+      },
+      "options": {
+        "a": {"en": "Public Distribution System (PDS)", "hi": "सार्वजनिक वितरण प्रणाली (PDS)"},
+        "b": {"en": "Stock Exchange System", "hi": "शेयर बाजार प्रणाली"},
+        "c": {"en": "Private Auction System", "hi": "निजी नीलामी प्रणाली"},
+        "d": {"en": "Customs Duty System", "hi": "सीमा शुल्क प्रणाली"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which international body publishes the Human Development Report (HDR)?",
+        "hi": "मानव विकास रिपोर्ट (HDR) कौन सी अंतर्राष्ट्रीय संस्था प्रकाशित करती है?"
+      },
+      "options": {
+        "a": {"en": "UNDP (United Nations Development Programme)", "hi": "UNDP (संयुक्त राष्ट्र विकास कार्यक्रम)"},
+        "b": {"en": "World Trade Organization (WTO)", "hi": "विश्व व्यापार संगठन (WTO)"},
+        "c": {"en": "International Monetary Fund (IMF)", "hi": "अंतर्राष्ट्रीय मुद्रा कोष (IMF)"},
+        "d": {"en": "World Health Organization (WHO)", "hi": "विश्व स्वास्थ्य संगठन (WHO)"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What are the three main indicators used by UNDP in the Human Development Index (HDI) to compare countries?",
+        "hi": "UNDP द्वारा देशों की तुलना करने के लिए मानव विकास सूचकांक (HDI) में किन तीन मुख्य संकेतकों का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Educational levels (years of schooling), health status (life expectancy), and per capita income", "hi": "शिक्षा का स्तर, स्वास्थ्य स्थिति (जीवन प्रत्याशा) और प्रति व्यक्ति आय"},
+        "b": {"en": "Military size, land area, and coastline length", "hi": "सैन्य आकार, भूमि क्षेत्र और तटरेखा की लंबाई"},
+        "c": {"en": "Number of airports, dams, and bridges", "hi": "हवाई अड्डों, बाँधों और पुलों की संख्या"},
+        "d": {"en": "Oil reserves, gold reserves, and iron ore", "hi": "तेल भंडार, सोने के भंडार और लौह अयस्क"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What does 'Life Expectancy at Birth' denote?",
+        "hi": "'जन्म के समय संभावित आयु' (जीवन प्रत्याशा) क्या दर्शाती है?"
+      },
+      "options": {
+        "a": {"en": "Average expected length of life of a person at the time of birth", "hi": "जन्म के समय किसी व्यक्ति की औसत संभावित आयु"},
+        "b": {"en": "Age at which a person retires from government service", "hi": "वह आयु जिस पर कोई व्यक्ति सरकारी नौकरी से सेवानिवृत्त होता है"},
+        "c": {"en": "Minimum voting age in a country", "hi": "किसी देश में न्यूनतम मतदान आयु"},
+        "d": {"en": "Average age of school admission", "hi": "स्कूल में दाखिले की औसत आयु"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "How is Body Mass Index (BMI) calculated?",
+        "hi": "बॉडी मास इंडेक्स (BMI) की गणना कैसे की जाती है?"
+      },
+      "options": {
+        "a": {"en": "Weight in kilograms divided by the square of height in metres", "hi": "किलोग्राम में वजन को मीटर में ऊँचाई के वर्ग से भाग देकर"},
+        "b": {"en": "Height in metres divided by weight in kilograms", "hi": "मीटर में ऊँचाई को किलोग्राम में वजन से भाग देकर"},
+        "c": {"en": "Weight plus height multiplied by age", "hi": "वजन और ऊँचाई को जोड़कर आयु से गुणा करके"},
+        "d": {"en": "Income divided by family members", "hi": "आय को परिवार के सदस्यों से भाग देकर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "An adult with a BMI less than 18.5 is generally considered...",
+        "hi": "18.5 से कम BMI वाले वयस्क को सामान्यतः क्या माना जाता है?"
+      },
+      "options": {
+        "a": {"en": "Undernourished", "hi": "अल्पपोषित (कुपोषित)"},
+        "b": {"en": "Overweight", "hi": "अधिक वजन वाला"},
+        "c": {"en": "Obese", "hi": "मोटापे से ग्रस्त"},
+        "d": {"en": "Extremely tall", "hi": "अत्यधिक लंबा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which neighbouring country of India has consistently performed better than India in HDI rankings as highlighted in NCERT?",
+        "hi": "NCERT में उजागर किए गए आँकड़ों के अनुसार भारत के किस पड़ोसी देश ने HDI रैंकिंग में भारत से बेहतर प्रदर्शन किया है?"
+      },
+      "options": {
+        "a": {"en": "Sri Lanka", "hi": "श्रीलंका"},
+        "b": {"en": "Nepal", "hi": "नेपाल"},
+        "c": {"en": "Pakistan", "hi": "पाकिस्तान"},
+        "d": {"en": "Bangladesh", "hi": "बांग्लादेश"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What is meant by 'Sustainable Development'?",
+        "hi": "'धारणीय विकास' (सतत विकास) से क्या तात्पर्य है?"
+      },
+      "options": {
+        "a": {"en": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs", "hi": "ऐसा विकास जो भविष्य की पीढ़ियों की अपनी जरूरतें पूरी करने की क्षमता से समझौता किए बिना वर्तमान की जरूरतें पूरी करे"},
+        "b": {"en": "Using up all groundwater as fast as possible", "hi": "सारे भूमिगत जल को जितनी जल्दी हो सके समाप्त कर देना"},
+        "c": {"en": "Burning maximum coal regardless of pollution", "hi": "प्रदूषण की परवाह किए बिना अधिकतम कोयला जलाना"},
+        "d": {"en": "Stopping all economic activities completely", "hi": "सभी आर्थिक गतिविधियों को पूरी तरह रोक देना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which of the following is a renewable resource?",
+        "hi": "निम्नलिखित में से कौन सा एक नवीकरणीय संसाधन है?"
+      },
+      "options": {
+        "a": {"en": "Groundwater", "hi": "भूमिगत जल"},
+        "b": {"en": "Crude oil", "hi": "कच्चा तेल"},
+        "c": {"en": "Coal", "hi": "कोयला"},
+        "d": {"en": "Natural gas", "hi": "प्राकृतिक गैस"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which of the following is a non-renewable resource?",
+        "hi": "निम्नलिखित में से कौन सा एक गैर-नवीकरणीय संसाधन है?"
+      },
+      "options": {
+        "a": {"en": "Crude oil (petroleum)", "hi": "कच्चा तेल (पेट्रोलियम)"},
+        "b": {"en": "Solar energy", "hi": "सौर ऊर्जा"},
+        "c": {"en": "Wind energy", "hi": "पवन ऊर्जा"},
+        "d": {"en": "Rainwater", "hi": "वर्षा जल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Why can even a renewable resource like groundwater become overused?",
+        "hi": "भूमिगत जल जैसा नवीकरणीय संसाधन भी अति-उपयोग (overuse) का शिकार क्यों हो सकता है?"
+      },
+      "options": {
+        "a": {"en": "If we use more than what is being replenished by rain", "hi": "यदि हम बारिश से होने वाली पुनःपूर्ति से अधिक उपयोग करते हैं"},
+        "b": {"en": "Because rainwater is toxic everywhere", "hi": "क्योंकि बारिश का पानी हर जगह जहरीला होता है"},
+        "c": {"en": "Because rivers only flow in winter", "hi": "क्योंकि नदियाँ केवल सर्दियों में बहती हैं"},
+        "d": {"en": "Because trees stop water from entering soil", "hi": "क्योंकि पेड़ पानी को मिट्टी में जाने से रोकते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which famous quote is used in NCERT to explain sustainability?",
+        "hi": "धारणीयता को समझाने के लिए NCERT में किस प्रसिद्ध कथन का उपयोग किया गया है?"
+      },
+      "options": {
+        "a": {"en": "'We have not inherited the world from our forefathers—we have borrowed it from our children.'", "hi": "'हमने यह विश्व अपने पूर्वजों से विरासत में नहीं पाया है—हमने इसे अपने बच्चों से उधार लिया है।'"},
+        "b": {"en": "'Spend everything today and worry tomorrow.'", "hi": "'आज सब कुछ खर्च कर दो और कल की चिंता मत करो।'"},
+        "c": {"en": "'Only money matters in national progress.'", "hi": "'राष्ट्रीय प्रगति में केवल पैसा मायने रखता है।'"},
+        "d": {"en": "'Nature has infinite crude oil.'", "hi": "'प्रकृति के पास अनंत कच्चा तेल है।'"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Why is the issue of environmental degradation not bound by national or state boundaries?",
+        "hi": "पर्यावरण क्षरण का मुद्दा राष्ट्रीय या राज्य सीमाओं से बंधा क्यों नहीं है?"
+      },
+      "options": {
+        "a": {"en": "Because consequences like climate change, air pollution, and resource depletion affect everyone globally", "hi": "क्योंकि जलवायु परिवर्तन, वायु प्रदूषण और संसाधनों की कमी के परिणाम विश्व स्तर पर सभी को प्रभावित करते हैं"},
+        "b": {"en": "Because every country has the exact same laws", "hi": "क्योंकि हर देश के कानून बिल्कुल एक जैसे हैं"},
+        "c": {"en": "Because rivers do not cross borders", "hi": "क्योंकि नदियाँ सीमाएँ पार नहीं करतीं"},
+        "d": {"en": "Because winds stop at international boundaries", "hi": "क्योंकि हवाएँ अंतर्राष्ट्रीय सीमाओं पर रुक जाती हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "If a landless rural labourer is asked for their developmental goal, which option fits best?",
+        "hi": "यदि किसी भूमिहीन ग्रामीण मजदूर से उसका विकास लक्ष्य पूछा जाए, तो कौन सा विकल्प सबसे उपयुक्त होगा?"
+      },
+      "options": {
+        "a": {"en": "More days of work and better wages", "hi": "काम करने के अधिक दिन और बेहतर मजदूरी"},
+        "b": {"en": "Higher export subsidies for luxury cars", "hi": "लग्जरी कारों पर अधिक निर्यात सब्सिडी"},
+        "c": {"en": "Building a private airport in the village", "hi": "गाँव में निजी हवाई अड्डा बनाना"},
+        "d": {"en": "Lowering interest rates on yacht loans", "hi": "नौका ऋण पर ब्याज दरें कम करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What is a key difference between a developed country and a developing country in terms of income?",
+        "hi": "आय के संदर्भ में विकसित देश और विकासशील देश के बीच एक प्रमुख अंतर क्या है?"
+      },
+      "options": {
+        "a": {"en": "Developed countries have much higher per capita income and stronger public infrastructure", "hi": "विकसित देशों में प्रति व्यक्ति आय बहुत अधिक और सार्वजनिक ढाँचा अधिक मजबूत होता है"},
+        "b": {"en": "Developing countries have zero population", "hi": "विकासशील देशों में जनसंख्या शून्य होती है"},
+        "c": {"en": "Developed countries do not have schools", "hi": "विकसित देशों में स्कूल नहीं होते"},
+        "d": {"en": "Both always have the exact same HDI rank", "hi": "दोनों की HDI रैंक हमेशा समान होती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What does 'National Development' require from citizens and policymakers?",
+        "hi": "'राष्ट्रीय विकास' के लिए नागरिकों और नीति-निर्माताओं से क्या अपेक्षा होती है?"
+      },
+      "options": {
+        "a": {"en": "Thinking about a fair and just path that benefits a large number of people rather than a small group", "hi": "एक ऐसे निष्पक्ष और न्यायसंगत रास्ते के बारे में सोचना जिससे थोड़े से लोगों की बजाय बड़ी संख्या में लोगों को लाभ हो"},
+        "b": {"en": "Focusing only on the richest 1% of households", "hi": "केवल सबसे अमीर 1% परिवारों पर ध्यान देना"},
+        "c": {"en": "Ignoring education and public health", "hi": "शिक्षा और जन-स्वास्थ्य की अनदेखी करना"},
+        "d": {"en": "Using only non-renewable fuels", "hi": "केवल गैर-नवीकरणीय ईंधन का उपयोग करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "In which regions of India is groundwater overuse particularly serious as noted in NCERT?",
+        "hi": "NCERT के अनुसार भारत के किन क्षेत्रों में भूमिगत जल का अति-उपयोग विशेष रूप से गंभीर है?"
+      },
+      "options": {
+        "a": {"en": "Agriculturally prosperous regions like Punjab and Western Uttar Pradesh, plus hard rock plateau areas of central and south India", "hi": "पंजाब और पश्चिमी उत्तर प्रदेश जैसे कृषि-समृद्ध क्षेत्र, तथा मध्य व दक्षिण भारत के चट्टानी पठारी क्षेत्र"},
+        "b": {"en": "Only the Andaman Islands", "hi": "केवल अंडमान द्वीप समूह"},
+        "c": {"en": "Only high Himalayan glaciers", "hi": "केवल ऊँचे हिमालयी ग्लेशियर"},
+        "d": {"en": "There is no groundwater overuse anywhere in India", "hi": "भारत में कहीं भी भूमिगत जल का अति-उपयोग नहीं है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which currency is used by the World Bank to compare per capita income across different countries?",
+        "hi": "विभिन्न देशों की प्रति व्यक्ति आय की तुलना करने के लिए विश्व बैंक किस मुद्रा का उपयोग करता है?"
+      },
+      "options": {
+        "a": {"en": "US Dollars (USD)", "hi": "अमेरिकी डॉलर (USD)"},
+        "b": {"en": "Indian Rupees only", "hi": "केवल भारतीय रुपये"},
+        "c": {"en": "Japanese Yen only", "hi": "केवल जापानी येन"},
+        "d": {"en": "Gold coins", "hi": "सोने के सिक्के"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "In addition to income, health, and education, why do we need to pay attention to sustainability of development?",
+        "hi": "आय, स्वास्थ्य और शिक्षा के अलावा हमें विकास की धारणीयता (sustainability) पर ध्यान देने की आवश्यकता क्यों है?"
+      },
+      "options": {
+        "a": {"en": "To ensure that present economic growth does not exhaust resources needed by future generations", "hi": "यह सुनिश्चित करने के लिए कि वर्तमान आर्थिक वृद्धि भविष्य की पीढ़ियों के लिए आवश्यक संसाधनों को समाप्त न करे"},
+        "b": {"en": "To stop children from going to school", "hi": "बच्चों को स्कूल जाने से रोकने के लिए"},
+        "c": {"en": "To increase infant mortality", "hi": "शिशु मृत्यु दर बढ़ाने के लिए"},
+        "d": {"en": "To reduce public transport", "hi": "सार्वजनिक परिवहन को कम करने के लिए"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
