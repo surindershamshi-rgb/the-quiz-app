@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "chapter_title": "Rain on the Roof",
+    "chapter_title_hindi": "रेन ऑन द रूफ (छत पर बारिश)",
+    "subject": "English (Beehive Poem) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Poem3_RainOnTheRoof_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:40:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the poet, stanzas, imagery, poetic devices, rhyme scheme, and central themes of Rain on the Roof by Coates Kinney."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the poet of 'Rain on the Roof'?",
+        "hi": "'रेन ऑन द रूफ' कविता के कवि कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Robert Frost", "hi": "रॉबर्ट फ्रॉस्ट"},
+        "b": {"en": "Coates Kinney", "hi": "कोट्स किनी"},
+        "c": {"en": "Subramania Bharati", "hi": "सुब्रमण्यम भारती"},
+        "d": {"en": "W.B. Yeats", "hi": "डब्ल्यू.बी. यीट्स"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What hovers over all the starry spheres in the first stanza?",
+        "hi": "पहले पद में सभी तारों भरे आकाश (starry spheres) पर क्या मंडराता है?"
+      },
+      "options": {
+        "a": {"en": "Bright sunlight", "hi": "तेज़ धूप"},
+        "b": {"en": "Humid shadows (dark rain clouds)", "hi": "नम छायाएँ (काले बारिश के बादल)"},
+        "c": {"en": "White birds", "hi": "सफेद पक्षी"},
+        "d": {"en": "Shooting stars", "hi": "टूटते तारे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What does 'starry spheres' mean in the poem?",
+        "hi": "कविता में 'स्टारी स्फीयर्स' (starry spheres) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Glowing lamps", "hi": "चमकते लैंप"},
+        "b": {"en": "The sky filled with stars", "hi": "तारों से भरा आकाश"},
+        "c": {"en": "Round stones", "hi": "गोल पत्थर"},
+        "d": {"en": "Water droplets", "hi": "पानी की बूँदें"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "How does the melancholy darkness weep in the poem?",
+        "hi": "कविता में उदास अंधेरा (melancholy darkness) कैसे रोता है?"
+      },
+      "options": {
+        "a": {"en": "Loudly with thunder", "hi": "बादलों की तेज़ गरज के साथ"},
+        "b": {"en": "Gently in rainy tears", "hi": "बारिश के आँसुओं में धीरे-धीरे"},
+        "c": {"en": "With heavy hail", "hi": "भारी ओलावृष्टि के साथ"},
+        "d": {"en": "Silently without rain", "hi": "बिना बारिश के चुपचाप"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What is described as a 'bliss' by the poet?",
+        "hi": "कवि ने किसे एक 'परम आनंद' (bliss) बताया है?"
+      },
+      "options": {
+        "a": {"en": "Walking in the rain", "hi": "बारिश में चलना"},
+        "b": {"en": "Pressing the pillow of a cottage-chamber bed and listening to the rain", "hi": "कुटिया के कमरे के बिस्तर पर तकिया दबाकर बारिश की आवाज़ सुनना"},
+        "c": {"en": "Drinking hot tea", "hi": "गर्म चाय पीना"},
+        "d": {"en": "Reading a book", "hi": "किताब पढ़ना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Where does the soft rain patter?",
+        "hi": "धीमी बारिश की बूँदें कहाँ टप-टप (patter) करती हैं?"
+      },
+      "options": {
+        "a": {"en": "On the green leaves", "hi": "हरी पत्तियों पर"},
+        "b": {"en": "Overhead on the shingles of the roof", "hi": "ऊपर छत की लकड़ी की टाइलों (shingles) पर"},
+        "c": {"en": "On the window glass", "hi": "खिड़की के काँच पर"},
+        "d": {"en": "On the muddy road", "hi": "कच्ची सड़क पर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What are 'shingles' in the poem?",
+        "hi": "कविता में 'शिंगल्स' (shingles) क्या हैं?"
+      },
+      "options": {
+        "a": {"en": "Metal rods", "hi": "धातु की छड़ें"},
+        "b": {"en": "Rectangular wooden tiles used on roofs", "hi": "छतों पर लगाई जाने वाली आयताकार लकड़ी की टाइलें"},
+        "c": {"en": "Small pebbles", "hi": "छोटे कंकड़"},
+        "d": {"en": "Glass windows", "hi": "काँच की खिड़कियाँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What does every 'tinkle on the shingles' have in the poet's heart?",
+        "hi": "छत पर पड़ने वाली हर बूँद की झंकार (tinkle) का कवि के हृदय में क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "A fear", "hi": "एक डर"},
+        "b": {"en": "An echo", "hi": "एक गूँज (echo)"},
+        "c": {"en": "A pain", "hi": "एक दर्द"},
+        "d": {"en": "A song", "hi": "एक गीत"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What starts into the poet's 'busy being' when he hears the rain?",
+        "hi": "बारिश सुनने पर कवि के 'व्यस्त मन' (busy being) में क्या शुरू हो जाता है?"
+      },
+      "options": {
+        "a": {"en": "A thousand dreamy fancies", "hi": "हज़ारों स्वप्निल कल्पनाएँ"},
+        "b": {"en": "Worries about tomorrow", "hi": "कल की चिंताएँ"},
+        "c": {"en": "Plans for a journey", "hi": "यात्रा की योजनाएँ"},
+        "d": {"en": "Loud music", "hi": "तेज़ संगीत"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "How are the recollections (memories) woven according to the poet?",
+        "hi": "कवि के अनुसार यादें (recollections) कैसे बुनी जाती हैं?"
+      },
+      "options": {
+        "a": {"en": "Into a book", "hi": "एक किताब में"},
+        "b": {"en": "Into a woof (fabric) with air-threads", "hi": "हवा के धागों से एक कपड़े (woof) के रूप में"},
+        "c": {"en": "Into a painting", "hi": "एक पेंटिंग में"},
+        "d": {"en": "Into a basket", "hi": "एक टोकरी में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What does the word 'woof' mean?",
+        "hi": "'वूफ' (woof) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "The sound of a dog", "hi": "कुत्ते की आवाज़"},
+        "b": {"en": "Weft; the threads woven across the warp in a fabric", "hi": "बाना; कपड़े में बुने जाने वाले धागे (ताने-बाने का हिस्सा)"},
+        "c": {"en": "A heavy cloud", "hi": "एक भारी बादल"},
+        "d": {"en": "A strong wind", "hi": "एक तेज़ हवा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Who appears in the poet's memory in the third stanza?",
+        "hi": "तीसरे पद में कवि की यादों में कौन आता है?"
+      },
+      "options": {
+        "a": {"en": "His father", "hi": "उसके पिता"},
+        "b": {"en": "His mother", "hi": "उसकी माँ"},
+        "c": {"en": "His childhood teacher", "hi": "उसके बचपन के शिक्षक"},
+        "d": {"en": "His best friend", "hi": "उसका सबसे अच्छा दोस्त"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What did the poet's mother do in years agone (past years)?",
+        "hi": "बीते वर्षों (years agone) में कवि की माँ क्या किया करती थीं?"
+      },
+      "options": {
+        "a": {"en": "She told him ghost stories", "hi": "वह उसे भूत की कहानियाँ सुनाती थीं"},
+        "b": {"en": "She regarded the darling dreamers (her children) fondly before leaving them till the dawn", "hi": "वह भोर (सुबह) तक सोने के लिए छोड़ने से पहले अपने प्यारे बच्चों (darling dreamers) को स्नेह से देखती थीं"},
+        "c": {"en": "She cooked midnight snacks", "hi": "वह आधी रात को नाश्ता बनाती थीं"},
+        "d": {"en": "She sang loud songs", "hi": "वह ज़ोर से गाने गाती थीं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Who are referred to as the 'darling dreamers' in the poem?",
+        "hi": "कविता में 'डार्लिंग ड्रीमर्स' (प्यारे सपने देखने वाले) किसे कहा गया है?"
+      },
+      "options": {
+        "a": {"en": "The clouds", "hi": "बादलों को"},
+        "b": {"en": "The poet and his siblings (children)", "hi": "कवि और उसके भाई-बहनों (बच्चों) को"},
+        "c": {"en": "The stars", "hi": "तारों को"},
+        "d": {"en": "The poets of the world", "hi": "दुनिया के कवियों को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What does 'ere' mean in the line 'Ere she left them till the dawn'?",
+        "hi": "'एर शी लेफ्ट देम टिल द डॉन' पंक्ति में 'ere' शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "After", "hi": "के बाद"},
+        "b": {"en": "Before", "hi": "से पहले"},
+        "c": {"en": "During", "hi": "के दौरान"},
+        "d": {"en": "Without", "hi": "के बिना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What does the poet feel on his face/being as he listens to the rain?",
+        "hi": "बारिश सुनते समय कवि को अपने ऊपर क्या महसूस होता है?"
+      },
+      "options": {
+        "a": {"en": "The cold wind", "hi": "ठंडी हवा"},
+        "b": {"en": "His mother's fond look", "hi": "अपनी माँ की स्नेहभरी नज़र"},
+        "c": {"en": "Drops of water leaking", "hi": "टपकते पानी की बूँदें"},
+        "d": {"en": "The heat of the sun", "hi": "सूरज की गर्मी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What does 'refrain' mean in the line 'As I list to this refrain'?",
+        "hi": "'एज़ आई लिस्ट टू दिस रिफ्रेन' पंक्ति में 'रिफ्रेन' (refrain) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Stop", "hi": "रुकना"},
+        "b": {"en": "A repeated part of a song or poem (here, the rhythmic sound of the rain)", "hi": "गीत या कविता का दोहराया जाने वाला भाग (यहाँ, बारिश की लयबद्ध आवाज़)"},
+        "c": {"en": "Silence", "hi": "खामोशी"},
+        "d": {"en": "Thunder", "hi": "गर्जन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What does the old poetic word 'list' mean in the last stanza?",
+        "hi": "अंतिम पद में पुराने काव्य शब्द 'लिस्ट' (list) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Write down", "hi": "लिखना"},
+        "b": {"en": "Listen", "hi": "सुनना"},
+        "c": {"en": "Sleep", "hi": "सोना"},
+        "d": {"en": "Look", "hi": "देखना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What is the rhyme scheme of each stanza in 'Rain on the Roof'?",
+        "hi": "'रेन ऑन द रूफ' के प्रत्येक पद की तुकबंदी योजना (rhyme scheme) क्या है?"
+      },
+      "options": {
+        "a": {"en": "ABAB", "hi": "ABAB"},
+        "b": {"en": "ABCBDEFE", "hi": "ABCBDEFE"},
+        "c": {"en": "AABBCCDD", "hi": "AABBCCDD"},
+        "d": {"en": "Free verse", "hi": "मुक्त छंद"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which poetic device is used in 'humid shadows', 'starry spheres', and 'press the pillow'?",
+        "hi": "'ह्यूमिड शैडोज़', 'स्टारी स्फीयर्स' और 'प्रेस द पिलो' में किस काव्य अलंकार का प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Simile", "hi": "उपमा (Simile)"},
+        "b": {"en": "Alliteration", "hi": "अनुप्रास (Alliteration)"},
+        "c": {"en": "Irony", "hi": "विडंबना"},
+        "d": {"en": "Oxymoron", "hi": "विरोधाभास"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which poetic device is used in the words 'patter' and 'tinkle'?",
+        "hi": "'पैटर' (patter) और 'टिंकल' (tinkle) शब्दों में किस काव्य अलंकार का प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Onomatopoeia", "hi": "ध्वन्यात्मकता (Onomatopoeia)"},
+        "b": {"en": "Metaphor", "hi": "रूपक (Metaphor)"},
+        "c": {"en": "Simile", "hi": "उपमा (Simile)"},
+        "d": {"en": "Hyperbole", "hi": "अतिशयोक्ति"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which poetic device is used in 'melancholy darkness gently weeps in rainy tears'?",
+        "hi": "'मेलैंकली डार्कनेस जेंटली वीप्स इन रेनी टियर्स' में कौन सा अलंकार है?"
+      },
+      "options": {
+        "a": {"en": "Personification", "hi": "मानवीकरण (Personification)"},
+        "b": {"en": "Alliteration", "hi": "अनुप्रास (Alliteration)"},
+        "c": {"en": "Simile", "hi": "उपमा (Simile)"},
+        "d": {"en": "Anaphora", "hi": "अनुवृत्ति"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which poetic device is used in 'melancholy darkness' (transferring the human emotion 'melancholy' to darkness)?",
+        "hi": "'मेलैंकली डार्कनेस' में कौन सा विशेष अलंकार है?"
+      },
+      "options": {
+        "a": {"en": "Transferred Epithet", "hi": "स्थानांतरित विशेषण (Transferred Epithet)"},
+        "b": {"en": "Simile", "hi": "उपमा"},
+        "c": {"en": "Irony", "hi": "विडंबना"},
+        "d": {"en": "Oxymoron", "hi": "विरोधाभास"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What does 'busy being' refer to in the second stanza?",
+        "hi": "दूसरे पद में 'बिज़ी बीइंग' (busy being) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "A busy bee", "hi": "एक व्यस्त मधुमक्खी"},
+        "b": {"en": "The poet himself (whose mind is usually busy with daily life)", "hi": "कवि स्वयं (जिसका मन सामान्यतः रोज़मर्रा के कामों में व्यस्त रहता है)"},
+        "c": {"en": "His mother", "hi": "उसकी माँ"},
+        "d": {"en": "The rain cloud", "hi": "बारिश का बादल"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What is the single major memory that comes to the poet in the third stanza?",
+        "hi": "तीसरे पद में कवि को कौन सी एक प्रमुख स्मृति (याद) आती है?"
+      },
+      "options": {
+        "a": {"en": "His first day at school", "hi": "स्कूल का पहला दिन"},
+        "b": {"en": "The fond memory of his mother", "hi": "अपनी माँ की स्नेहभरी याद"},
+        "c": {"en": "A storm at sea", "hi": "समुद्र में एक तूफान"},
+        "d": {"en": "Playing with his friends in the mud", "hi": "दोस्तों के साथ कीचड़ में खेलना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What does 'dawn' mean?",
+        "hi": "'डॉन' (dawn) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Midnight", "hi": "आधी रात"},
+        "b": {"en": "Daybreak / early morning", "hi": "भोर / सुबह का समय"},
+        "c": {"en": "Sunset", "hi": "सूर्यास्त"},
+        "d": {"en": "Noon", "hi": "दोपहर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "How many stanzas are there in the poem 'Rain on the Roof'?",
+        "hi": "'रेन ऑन द रूफ' कविता में कुल कितने पद (stanzas) हैं?"
+      },
+      "options": {
+        "a": {"en": "Two", "hi": "दो"},
+        "b": {"en": "Three", "hi": "तीन"},
+        "c": {"en": "Four", "hi": "चार"},
+        "d": {"en": "Five", "hi": "पाँच"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "How many lines are in each stanza of 'Rain on the Roof'?",
+        "hi": "'रेन ऑन द रूफ' के प्रत्येक पद में कितनी पंक्तियाँ हैं?"
+      },
+      "options": {
+        "a": {"en": "Four lines", "hi": "चार पंक्तियाँ"},
+        "b": {"en": "Six lines", "hi": "छह पंक्तियाँ"},
+        "c": {"en": "Eight lines", "hi": "आठ पंक्तियाँ"},
+        "d": {"en": "Five lines", "hi": "पाँच पंक्तियाँ"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What is the mood of the poem 'Rain on the Roof'?",
+        "hi": "'रेन ऑन द रूफ' कविता का भाव (mood) कैसा है?"
+      },
+      "options": {
+        "a": {"en": "Angry and loud", "hi": "क्रोधित और शोरगुल वाला"},
+        "b": {"en": "Soothing, nostalgic, and comforting", "hi": "सुकून देने वाला, पुरानी यादों से भरा (nostalgic) और आरामदायक"},
+        "c": {"en": "Terrifying", "hi": "डरावना"},
+        "d": {"en": "Humorous", "hi": "हास्यास्पद"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central theme of 'Rain on the Roof'?",
+        "hi": "'रेन ऑन द रूफ' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "How roofs are built with shingles", "hi": "छतें लकड़ी की टाइलों से कैसे बनती हैं"},
+        "b": {"en": "The healing power of nature's rain in awakening sweet memories of the past", "hi": "प्रकृति की बारिश की वह सुखद शक्ति जो अतीत की मधुर यादों को जगाती है"},
+        "c": {"en": "The dangers of floods during monsoon", "hi": "मानसून के दौरान बाढ़ के खतरे"},
+        "d": {"en": "The importance of sleeping early", "hi": "जल्दी सोने का महत्व"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
