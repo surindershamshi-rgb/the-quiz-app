@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 6,
+    "chapter_title": "Planning Ahead",
+    "chapter_title_hindi": "आगे की योजना (जनता द्वारा, जनता के लिए)",
+    "subject": "Disaster Management - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_DisasterManagement_Ch6_Planning_Ahead_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:50:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering Community Contingency Plans, Hazard Mapping, Vulnerability & Capacity Assessment, Resource Mapping, Task Forces, Mock Drills, and School/Village Disaster Management Plans."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "What is a 'Community Contingency Plan' in disaster management?",
+        "hi": "आपदा प्रबंधन में 'सामुदायिक आकस्मिकता योजना' (Community Contingency Plan) क्या होती है?"
+      },
+      "options": {
+        "a": {"en": "A pre-planned list of activities prepared by the community to face a disaster effectively and reduce losses", "hi": "आपदा का प्रभावी ढंग से सामना करने और नुकसान कम करने के लिए समुदाय द्वारा पहले से तैयार गतिविधियों की योजना"},
+        "b": {"en": "A list of annual village festival dates", "hi": "वार्षिक ग्राम उत्सवों की तिथियों की सूची"},
+        "c": {"en": "A private company's profit statement", "hi": "किसी निजी कंपनी का लाभ विवरण"},
+        "d": {"en": "A plan prepared only after a disaster ends", "hi": "केवल आपदा समाप्त होने के बाद बनाई गई योजना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Who is best suited to lead the preparation of a Village Disaster Management Plan (VDMP)?",
+        "hi": "ग्राम आपदा प्रबंधन योजना (VDMP) तैयार करने का नेतृत्व करने के लिए सबसे उपयुक्त कौन है?"
+      },
+      "options": {
+        "a": {"en": "The local community itself, supported by the Gram Panchayat and local administration", "hi": "स्वयं स्थानीय समुदाय, ग्राम पंचायत और स्थानीय प्रशासन के सहयोग से"},
+        "b": {"en": "Foreign consultants who have never visited the village", "hi": "विदेशी सलाहकार जो कभी गाँव में नहीं आए"},
+        "c": {"en": "Only private real estate builders", "hi": "केवल निजी रियल एस्टेट बिल्डर"},
+        "d": {"en": "Tourists passing through the highway", "hi": "राजमार्ग से गुजरने वाले पर्यटक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What is 'Hazard Mapping' in community planning?",
+        "hi": "सामुदायिक योजना में 'संकट मानचित्रण' (Hazard Mapping) क्या है?"
+      },
+      "options": {
+        "a": {"en": "Identifying and marking areas on a village/school map that are prone to specific hazards like floods, landslides, or fires", "hi": "गाँव या स्कूल के मानचित्र पर बाढ़, भूस्खलन या आग जैसे विशिष्ट संकटों वाले संभावित क्षेत्रों की पहचान और चिह्नांकन करना"},
+        "b": {"en": "Drawing cartoon characters on a blackboard", "hi": "ब्लैकबोर्ड पर कार्टून चित्र बनाना"},
+        "c": {"en": "Marking only cinema halls in a city", "hi": "शहर में केवल सिनेमाघरों को चिह्नित करना"},
+        "d": {"en": "Counting the number of cars on a highway", "hi": "राजमार्ग पर कारों की संख्या गिनना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What is shown on a 'Vulnerability Map' of a village or locality?",
+        "hi": "किसी गाँव या मोहल्ले के 'सुभेद्यता मानचित्र' (Vulnerability Map) में क्या दर्शाया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Locations of weak houses and vulnerable groups such as the elderly, children, pregnant women, and persons with disabilities", "hi": "कमजोर घरों और बुजुर्गों, बच्चों, गर्भवती महिलाओं व दिव्यांगों जैसे संवेदनशील समूहों के स्थान"},
+        "b": {"en": "Only luxury shopping malls", "hi": "केवल लग्जरी शॉपिंग मॉल"},
+        "c": {"en": "Bank interest rates", "hi": "बैंक की ब्याज दरें"},
+        "d": {"en": "Rainfall averages of other countries", "hi": "अन्य देशों की औसत वर्षा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which of the following is shown on a 'Resource Map' during disaster planning?",
+        "hi": "आपदा योजना के दौरान 'संसाधन मानचित्र' (Resource Map) में निम्नलिखित में से क्या दिखाया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Safe shelters, hospitals, drinking water sources, boats, ladders, tractors, and skilled volunteers", "hi": "सुरक्षित आश्रय, अस्पताल, पेयजल स्रोत, नावें, सीढ़ियाँ, ट्रैक्टर और प्रशिक्षित स्वयंसेवक"},
+        "b": {"en": "Only broken roads and flooded fields", "hi": "केवल टूटी सड़कें और जलमग्न खेत"},
+        "c": {"en": "List of cinema tickets sold", "hi": "बेचे गए सिनेमा टिकटों की सूची"},
+        "d": {"en": "Names of distant international airports", "hi": "दूरस्थ अंतर्राष्ट्रीय हवाई अड्डों के नाम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What does 'Capacity' mean in disaster risk assessment?",
+        "hi": "आपदा जोखिम मूल्यांकन में 'क्षमता' (Capacity) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "The strengths, attributes, and resources available within a community to manage and reduce disaster risks", "hi": "आपदा जोखिमों के प्रबंधन और न्यूनीकरण के लिए समुदाय के भीतर उपलब्ध शक्तियाँ, गुण और संसाधन"},
+        "b": {"en": "The total weight of a school bus", "hi": "स्कूल बस का कुल वजन"},
+        "c": {"en": "The volume of a water bottle", "hi": "पानी की बोतल की क्षमता"},
+        "d": {"en": "The speed of a cyclone", "hi": "चक्रवात की गति"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What is the role of 'Safe Route Mapping' in a contingency plan?",
+        "hi": "आकस्मिकता योजना में 'सुरक्षित मार्ग मानचित्रण' (Safe Route Mapping) की क्या भूमिका होती है?"
+      },
+      "options": {
+        "a": {"en": "Marking the fastest, safest evacuation paths leading from danger zones to high ground or safe shelters", "hi": "खतरे वाले क्षेत्रों से ऊँचे स्थान या सुरक्षित आश्रय तक जाने वाले सबसे तेज और सुरक्षित निकासी मार्गों को चिह्नित करना"},
+        "b": {"en": "Finding shortcuts to shopping markets", "hi": "बाजार जाने के शॉर्टकट खोजना"},
+        "c": {"en": "Blocking emergency vehicle lanes", "hi": "आपातकालीन वाहन लेन अवरुद्ध करना"},
+        "d": {"en": "Designing highway toll plazas", "hi": "राजमार्ग टोल प्लाजा डिजाइन करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What is a 'Seasonal Calendar' used for in community disaster planning?",
+        "hi": "सामुदायिक आपदा योजना में 'मौसमी कैलेंडर' (Seasonal Calendar) का उपयोग किसलिए किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Identifying the months of the year when specific hazards (like floods, landslides, fires, or droughts) are most likely to occur", "hi": "वर्ष के उन महीनों की पहचान करने के लिए जब विशिष्ट संकट (जैसे बाढ़, भूस्खलन, आग या सूखा) आने की सबसे अधिक संभावना हो"},
+        "b": {"en": "Planning wedding dates for the entire district", "hi": "पूरे जिले के लिए विवाह तिथियाँ तय करने हेतु"},
+        "c": {"en": "Listing school summer homework", "hi": "स्कूल की गर्मी की छुट्टियों का गृहकार्य लिखने हेतु"},
+        "d": {"en": "Tracking movie release schedules", "hi": "फिल्म रिलीज शेड्यूल ट्रैक करने हेतु"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What is the first step in the process of preparing a Community Contingency Plan?",
+        "hi": "सामुदायिक आकस्मिकता योजना तैयार करने की प्रक्रिया में पहला कदम क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "Rapport building and initial awareness meeting with the community", "hi": "समुदाय के साथ तालमेल बनाना और प्रारंभिक जागरूकता बैठक करना"},
+        "b": {"en": "Distributing relief cheques immediately", "hi": "तुरंत राहत चेक बाँटना"},
+        "c": {"en": "Demolishing old village schools", "hi": "पुराने ग्रामीण स्कूलों को गिराना"},
+        "d": {"en": "Printing final reports without consulting villagers", "hi": "ग्रामीणों से परामर्श किए बिना अंतिम रिपोर्ट छापना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Which is the main responsibility of the 'Early Warning Task Force' in a village or school?",
+        "hi": "किसी गाँव या स्कूल में 'प्रारंभिक चेतावनी कार्यदल' (Early Warning Task Force) की मुख्य जिम्मेदारी क्या होती है?"
+      },
+      "options": {
+        "a": {"en": "Receiving official alerts (IMD/radio/TV) and quickly spreading warning messages to every household/classroom", "hi": "आधिकारिक अलर्ट (IMD/रेडियो/टीवी) प्राप्त करना और हर घर/कक्षा तक तेजी से चेतावनी संदेश पहुँचाना"},
+        "b": {"en": "Providing surgery to injured patients", "hi": "घायल मरीजों की सर्जरी करना"},
+        "c": {"en": "Constructing new brick houses", "hi": "नए ईंट के घर बनाना"},
+        "d": {"en": "Collecting municipal property taxes", "hi": "नगरपालिका संपत्ति कर वसूलना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What is the specific duty of the 'Shelter Management Task Force'?",
+        "hi": "'आश्रय प्रबंधन कार्यदल' (Shelter Management Task Force) का विशिष्ट कर्तव्य क्या है?"
+      },
+      "options": {
+        "a": {"en": "Managing temporary relief shelters, sanitation, drinking water, lighting, and seating/sleeping arrangements", "hi": "अस्थायी राहत आश्रयों, स्वच्छता, पेयजल, रोशनी और बैठने/सोने की व्यवस्था का प्रबंधन करना"},
+        "b": {"en": "Forecasting earthquakes using satellites", "hi": "उपग्रहों से भूकंप का पूर्वानुमान लगाना"},
+        "c": {"en": "Issuing driving licences", "hi": "ड्राइविंग लाइसेंस जारी करना"},
+        "d": {"en": "Repairing broken mobile towers", "hi": "टूटे मोबाइल टावरों की मरम्मत करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What is the main duty of the 'Water and Sanitation Task Force' after a flood or earthquake?",
+        "hi": "बाढ़ या भूकंप के बाद 'जल एवं स्वच्छता कार्यदल' का मुख्य कर्तव्य क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "Ensuring safe drinking water (chlorination/boiling) and clean toilets/waste disposal to prevent epidemics", "hi": "महामारियों को रोकने के लिए सुरक्षित पेयजल (क्लोरीनीकरण/उबालना) और स्वच्छ शौचालय/कचरा निपटान सुनिश्चित करना"},
+        "b": {"en": "Building multi-storey shopping complexes", "hi": "बहुमंजिला शॉपिंग कॉम्प्लेक्स बनाना"},
+        "c": {"en": "Organising sports tournaments", "hi": "खेल टूर्नामेंट आयोजित करना"},
+        "d": {"en": "Operating HAM radio stations only", "hi": "केवल हैम रेडियो स्टेशन संचालित करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which task force is responsible for clearing blocked roads, arranging boats/vehicles, and evacuating people to safer locations?",
+        "hi": "अवरुद्ध सड़कों को साफ करने, नावों/वाहनों की व्यवस्था करने और लोगों को सुरक्षित स्थानों पर पहुँचाने के लिए कौन सा कार्यदल जिम्मेदार होता है?"
+      },
+      "options": {
+        "a": {"en": "Evacuation and Transportation Task Force", "hi": "निकासी एवं परिवहन कार्यदल"},
+        "b": {"en": "Carcass Disposal Task Force", "hi": "मृत पशु निपटान कार्यदल"},
+        "c": {"en": "Counselling Task Force", "hi": "परामर्श कार्यदल"},
+        "d": {"en": "Audit Task Force", "hi": "लेखा परीक्षा कार्यदल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Why is a 'Trauma Counselling / Psychosocial Support Task Force' included in disaster planning?",
+        "hi": "आपदा योजना में 'आघात परामर्श / मनोसामाजिक सहायता कार्यदल' को क्यों शामिल किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "To help survivors—especially children and bereaved families—cope with fear, shock, and emotional stress", "hi": "जीवित बचे लोगों—विशेषकर बच्चों और शोक संतप्त परिवारों—को डर, सदमे और भावनात्मक तनाव से उबरने में मदद करने के लिए"},
+        "b": {"en": "To calculate property tax arrears", "hi": "संपत्ति कर बकाया की गणना करने के लिए"},
+        "c": {"en": "To inspect concrete curing only", "hi": "केवल कंक्रीट की तराई की जाँच करने के लिए"},
+        "d": {"en": "To issue railway passes", "hi": "रेलवे पास जारी करने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "How often should a Community or School Disaster Management Plan be reviewed and updated?",
+        "hi": "किसी सामुदायिक या स्कूल आपदा प्रबंधन योजना की समीक्षा और अद्यतन (update) कितनी बार किया जाना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Regularly (at least once a year, or after major changes/drills)", "hi": "नियमित रूप से (कम से कम वर्ष में एक बार, या बड़े बदलावों/मॉक ड्रिल के बाद)"},
+        "b": {"en": "Only once in 50 years", "hi": "केवल 50 साल में एक बार"},
+        "c": {"en": "Never after it is printed", "hi": "छपने के बाद कभी नहीं"},
+        "d": {"en": "Only when ordered by a foreign country", "hi": "केवल किसी विदेशी देश के आदेश पर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What is the main purpose of conducting a 'Mock Drill' after preparing a disaster plan?",
+        "hi": "आपदा योजना तैयार करने के बाद 'मॉक ड्रिल' (अभ्यास) आयोजित करने का मुख्य उद्देश्य क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "To test the plan's effectiveness, identify gaps, and train people to act calmly without panic", "hi": "योजना की प्रभावशीलता की जाँच करना, कमियों की पहचान करना और लोगों को बिना घबराए कार्य करने का प्रशिक्षण देना"},
+        "b": {"en": "To give students a day off from studying", "hi": "छात्रों को पढ़ाई से छुट्टी देना"},
+        "c": {"en": "To hide weak staircases from inspectors", "hi": "निरीक्षकों से कमजोर सीढ़ियाँ छिपाना"},
+        "d": {"en": "To test loud music speakers", "hi": "तेज संगीत स्पीकरों की जाँच करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which participatory technique involves villagers walking through the entire village together to observe hazards, slopes, and resources firsthand?",
+        "hi": "किस सहभागी तकनीक में ग्रामीण संकटों, ढलानों और संसाधनों को प्रत्यक्ष रूप से देखने के लिए एक साथ पूरे गाँव में पैदल भ्रमण करते हैं?"
+      },
+      "options": {
+        "a": {"en": "Transect Walk", "hi": "ट्रांसेक्ट वॉक (पैदल निरीक्षण भ्रमण)"},
+        "b": {"en": "Video conferencing only", "hi": "केवल वीडियो कॉन्फ्रेंसिंग"},
+        "c": {"en": "Postal ballot", "hi": "डाक मतपत्र"},
+        "d": {"en": "Written exam", "hi": "लिखित परीक्षा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Why should 'women, elderly people, and youth' all participate in making a village disaster plan?",
+        "hi": "ग्राम आपदा योजना बनाने में महिलाओं, बुजुर्गों और युवाओं सभी की भागीदारी क्यों होनी चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Because different groups have unique knowledge, needs, and vulnerabilities, ensuring the plan protects everyone", "hi": "क्योंकि विभिन्न समूहों के पास विशिष्ट ज्ञान, जरूरतें और सुभेद्यताएँ होती हैं, जिससे योजना सभी की सुरक्षा सुनिश्चित करती है"},
+        "b": {"en": "Because youth cannot run during evacuations", "hi": "क्योंकि युवा निकासी के दौरान दौड़ नहीं सकते"},
+        "c": {"en": "To make the meeting longer unnecessarily", "hi": "बैठक को अनावश्यक रूप से लंबा करने के लिए"},
+        "d": {"en": "Because the law bans men from attending", "hi": "क्योंकि कानून पुरुषों के आने पर रोक लगाता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What is a 'Safe Assembly Point' in a school or village evacuation plan?",
+        "hi": "स्कूल या गाँव की निकासी योजना में 'सुरक्षित एकत्रित होने का स्थान' (Safe Assembly Point) क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "An open area away from buildings, trees, and electric poles where everyone gathers for a headcount after evacuating", "hi": "इमारतों, पेड़ों और बिजली के खंभों से दूर एक खुला स्थान जहाँ निकासी के बाद सभी गिनती (headcount) के लिए एकत्र होते हैं"},
+        "b": {"en": "A closed basement under heavy tanks", "hi": "भारी टंकियों के नीचे एक बंद तहखाना"},
+        "c": {"en": "The middle of a busy national highway", "hi": "व्यस्त राष्ट्रीय राजमार्ग के बीच"},
+        "d": {"en": "Inside a locked laboratory room", "hi": "बंद प्रयोगशाला कक्ष के अंदर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What should a teacher do immediately after students reach the Safe Assembly Point during a school evacuation?",
+        "hi": "स्कूल निकासी के दौरान छात्रों के सुरक्षित स्थल पर पहुँचने के तुरंत बाद शिक्षक को क्या करना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Take attendance/headcount using the class register to ensure no student is missing or trapped inside", "hi": "हाजिरी रजिस्टर से छात्रों की गिनती करें ताकि सुनिश्चित हो सके कि कोई छात्र लापता या अंदर फँसा नहीं है"},
+        "b": {"en": "Go home immediately leaving students behind", "hi": "छात्रों को छोड़कर तुरंत घर चले जाएँ"},
+        "c": {"en": "Send students back inside to fetch school bags", "hi": "छात्रों को बैग लाने के लिए वापस अंदर भेजें"},
+        "d": {"en": "Start a written math test immediately", "hi": "तुरंत लिखित गणित परीक्षा शुरू करें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which essential information should be displayed prominently on a 'Disaster Management Notice Board' in every school?",
+        "hi": "प्रत्येक स्कूल के 'आपदा प्रबंधन सूचना पट्ट' पर कौन सी आवश्यक जानकारी प्रमुखता से प्रदर्शित होनी चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Emergency helpline numbers (112, hospital, fire, DC office), evacuation map, and task force member names", "hi": "आपातकालीन हेल्पलाइन नंबर (112, अस्पताल, फायर, DC कार्यालय), निकासी मानचित्र और कार्यदल के सदस्यों के नाम"},
+        "b": {"en": "Only last year's picnic photos", "hi": "केवल पिछले वर्ष की पिकनिक की तस्वीरें"},
+        "c": {"en": "Movie show timings", "hi": "फिल्म शो का समय"},
+        "d": {"en": "Canteen price list only", "hi": "केवल कैंटीन की मूल्य सूची"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What is 'HVCA' in disaster planning?",
+        "hi": "आपदा योजना में 'HVCA' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Hazard, Vulnerability, and Capacity Assessment", "hi": "संकट, सुभेद्यता और क्षमता मूल्यांकन (Hazard, Vulnerability, and Capacity Assessment)"},
+        "b": {"en": "High Voltage Cable Area", "hi": "हाई वोल्टेज केबल एरिया"},
+        "c": {"en": "Highway Vehicle Control Act", "hi": "हाईवे वाहन नियंत्रण अधिनियम"},
+        "d": {"en": "Heavy Volume Cargo Agency", "hi": "हेवी वॉल्यूम कार्गो एजेंसी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which historical timeline information helps a community understand recurring disasters in their area?",
+        "hi": "कौन सी ऐतिहासिक जानकारी समुदाय को अपने क्षेत्र में बार-बार आने वाली आपदाओं को समझने में मदद करती है?"
+      },
+      "options": {
+        "a": {"en": "Historical disaster timeline/record of past floods, earthquakes, droughts, or landslides in the village", "hi": "गाँव में पिछली बाढ़, भूकंप, सूखे या भूस्खलन का ऐतिहासिक आपदा रिकॉर्ड/समयरेखा"},
+        "b": {"en": "List of past cricket match winners only", "hi": "केवल पिछले क्रिकेट मैच विजेताओं की सूची"},
+        "c": {"en": "Prices of gold in other continents", "hi": "अन्य महाद्वीपों में सोने की कीमतें"},
+        "d": {"en": "Old train ticket stubs", "hi": "पुराने ट्रेन टिकट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "In a community plan, what is the 'Disaster Management Committee (DMC)' responsible for?",
+        "hi": "सामुदायिक योजना में 'आपदा प्रबंधन समिति' (DMC) किसके लिए जिम्मेदार होती है?"
+      },
+      "options": {
+        "a": {"en": "Overall coordination, updating the plan, supervising task forces, and liaising with district authorities", "hi": "समग्र समन्वय, योजना को अद्यतन करना, कार्यदलों की निगरानी और जिला प्रशासन से संपर्क रखना"},
+        "b": {"en": "Running private banks", "hi": "निजी बैंक चलाना"},
+        "c": {"en": "Conducting judicial trials", "hi": "न्यायिक मुकदमे चलाना"},
+        "d": {"en": "Collecting national income tax", "hi": "राष्ट्रीय आयकर एकत्र करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Why should a Village Disaster Management Plan keep a 'vulnerable groups list' up to date?",
+        "hi": "ग्राम आपदा प्रबंधन योजना में 'संवेदनशील समूहों की सूची' अद्यतन क्यों रखनी चाहिए?"
+      },
+      "options": {
+        "a": {"en": "So rescue teams can prioritise evacuating people who need extra assistance first during emergencies", "hi": "ताकि बचाव दल आपातकाल में उन लोगों को पहले निकालने की प्राथमिकता दे सकें जिन्हें अतिरिक्त सहायता चाहिए"},
+        "b": {"en": "To charge them higher utility bills", "hi": "उनसे अधिक बिल वसूलने के लिए"},
+        "c": {"en": "To exclude them from safe shelters", "hi": "उन्हें सुरक्षित आश्रयों से बाहर रखने के लिए"},
+        "d": {"en": "To cancel their ration cards", "hi": "उनके राशन कार्ड रद्द करने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What is the purpose of 'Damage and Loss Assessment' after a disaster?",
+        "hi": "आपदा के बाद 'क्षति एवं हानि मूल्यांकन' (Damage and Loss Assessment) का क्या उद्देश्य होता है?"
+      },
+      "options": {
+        "a": {"en": "To accurately record loss of lives, houses, crops, and infrastructure for fair relief and reconstruction planning", "hi": "उचित राहत और पुनर्निर्माण योजना के लिए जान-माल, घरों, फसलों और बुनियादी ढाँचे के नुकसान को सटीक रूप से दर्ज करना"},
+        "b": {"en": "To ignore affected families", "hi": "प्रभावित परिवारों की अनदेखी करना"},
+        "c": {"en": "To stop doctors from visiting", "hi": "डॉक्टरों को आने से रोकना"},
+        "d": {"en": "To close schools permanently", "hi": "स्कूल स्थायी रूप से बंद करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What does 'Build Back Better' mean during the post-disaster recovery and planning phase?",
+        "hi": "आपदा के बाद पुनर्प्राप्ति और योजना चरण में 'बेहतर पुनर्निर्माण' (Build Back Better) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Reconstructing damaged houses and infrastructure stronger and safer than before using disaster-resilient codes", "hi": "क्षतिग्रस्त घरों और ढाँचों का आपदा-रोधी मानकों के अनुसार पहले से अधिक मजबूत और सुरक्षित पुनर्निर्माण करना"},
+        "b": {"en": "Rebuilding on the exact same unstable landslide slope without changes", "hi": "बिना किसी बदलाव के ठीक उसी अस्थिर भूस्खलन ढलान पर दोबारा निर्माण करना"},
+        "c": {"en": "Using weaker materials to save time", "hi": "समय बचाने के लिए कमजोर सामग्री का उपयोग करना"},
+        "d": {"en": "Skipping safety inspections", "hi": "सुरक्षा निरीक्षण छोड़ देना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Which of the following is an example of 'local indigenous coping capacity' in planning ahead?",
+        "hi": "आगे की योजना बनाने में 'स्थानीय पारंपरिक क्षमता' (indigenous coping capacity) का उदाहरण क्या है?"
+      },
+      "options": {
+        "a": {"en": "Traditional elevated grain storage, rainwater harvesting, and community mutual-help practices", "hi": "पारंपरिक ऊँचे अनाज भंडारण, वर्षा जल संचयन और सामुदायिक परस्पर सहायता की प्रथाएँ"},
+        "b": {"en": "Waiting passively for foreign aid", "hi": "निष्क्रिय रूप से विदेशी सहायता की प्रतीक्षा करना"},
+        "c": {"en": "Ignoring local weather signs", "hi": "स्थानीय मौसम संकेतों की अनदेखी करना"},
+        "d": {"en": "Cutting down all trees on slopes", "hi": "ढलानों के सभी पेड़ काट देना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What is the key benefit of involving school students in preparing the School Disaster Management Plan (SDMP)?",
+        "hi": "स्कूल आपदा प्रबंधन योजना (SDMP) तैयार करने में छात्रों को शामिल करने का मुख्य लाभ क्या है?"
+      },
+      "options": {
+        "a": {"en": "They learn lifelong safety habits and carry disaster awareness back to their families and communities", "hi": "वे आजीवन सुरक्षा की आदतें सीखते हैं और आपदा जागरूकता को अपने परिवार व समुदाय तक पहुँचाते हैं"},
+        "b": {"en": "It removes the need for teachers", "hi": "इससे शिक्षकों की आवश्यकता समाप्त हो जाती है"},
+        "c": {"en": "It replaces science textbooks", "hi": "यह विज्ञान की पाठ्यपुस्तकों की जगह ले लेता है"},
+        "d": {"en": "It increases panic during alarms", "hi": "यह अलार्म के दौरान घबराहट बढ़ाता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the ultimate message of the chapter 'Planning Ahead'?",
+        "hi": "'आगे की योजना' (Planning Ahead) अध्याय का अंतिम संदेश क्या है?"
+      },
+      "options": {
+        "a": {"en": "A well-prepared, informed, and organised community can significantly reduce disaster losses and recover faster", "hi": "एक अच्छी तरह से तैयार, जागरूक और संगठित समुदाय आपदा के नुकसान को काफी कम कर सकता है और तेजी से उबर सकता है"},
+        "b": {"en": "Disasters cannot be prepared for in advance", "hi": "आपदाओं के लिए पहले से तैयारी नहीं की जा सकती"},
+        "c": {"en": "Only big cities need disaster plans", "hi": "केवल बड़े शहरों को आपदा योजनाओं की जरूरत है"},
+        "d": {"en": "Written plans never need practice or drills", "hi": "लिखित योजनाओं के लिए कभी अभ्यास या मॉक ड्रिल की जरूरत नहीं होती"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
