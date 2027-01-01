@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "chapter_title": "A Truly Beautiful Mind",
+    "chapter_title_hindi": "अ ट्रूली ब्यूटीफुल माइंड (एक सचमुच सुंदर मस्तिष्क)",
+    "subject": "English (Beehive) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Ch4_ATrulyBeautifulMind_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:29:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering Albert Einstein's childhood, education, scientific theories, personal life, and humanitarian efforts in A Truly Beautiful Mind."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Whose biography is the chapter 'A Truly Beautiful Mind' about?",
+        "hi": "'अ ट्रूली ब्यूटीफुल माइंड' अध्याय किसकी जीवनी के बारे में है?"
+      },
+      "options": {
+        "a": {"en": "Isaac Newton", "hi": "आइजैक न्यूटन"},
+        "b": {"en": "Albert Einstein", "hi": "अल्बर्ट आइंस्टीन"},
+        "c": {"en": "Stephen Hawking", "hi": "स्टीफन हॉकिंग"},
+        "d": {"en": "Thomas Edison", "hi": "थॉमस एडिसन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "When was Albert Einstein born?",
+        "hi": "अल्बर्ट आइंस्टीन का जन्म कब हुआ था?"
+      },
+      "options": {
+        "a": {"en": "14 March 1879", "hi": "14 मार्च 1879"},
+        "b": {"en": "14 April 1879", "hi": "14 अप्रैल 1879"},
+        "c": {"en": "14 March 1889", "hi": "14 मार्च 1889"},
+        "d": {"en": "18 April 1955", "hi": "18 अप्रैल 1955"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "In which German city was Albert Einstein born?",
+        "hi": "अल्बर्ट आइंस्टीन का जन्म जर्मनी के किस शहर में हुआ था?"
+      },
+      "options": {
+        "a": {"en": "Munich", "hi": "म्यूनिख"},
+        "b": {"en": "Berlin", "hi": "बर्लिन"},
+        "c": {"en": "Ulm", "hi": "उल्म (Ulm)"},
+        "d": {"en": "Zurich", "hi": "ज़्यूरिख"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What did Einstein's mother think about him when he was a baby?",
+        "hi": "जब आइंस्टीन छोटे थे, तो उनकी माँ उनके बारे में क्या सोचती थीं?"
+      },
+      "options": {
+        "a": {"en": "He was a genius", "hi": "वह एक प्रतिभाशाली बच्चा था"},
+        "b": {"en": "He was a freak because his head seemed too large", "hi": "वह एक अजीब बच्चा (freak) था क्योंकि उसका सिर बहुत बड़ा लगता था"},
+        "c": {"en": "He would become a doctor", "hi": "वह एक डॉक्टर बनेगा"},
+        "d": {"en": "He was very naughty", "hi": "वह बहुत शरारती था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What did Einstein's playmates call him?",
+        "hi": "आइंस्टीन के साथ खेलने वाले बच्चे उन्हें क्या कहकर बुलाते थे?"
+      },
+      "options": {
+        "a": {"en": "Brother Boring", "hi": "ब्रदर बोरिंग"},
+        "b": {"en": "Little Scientist", "hi": "लिटिल साइंटिस्ट"},
+        "c": {"en": "Smart Albert", "hi": "स्मार्ट अल्बर्ट"},
+        "d": {"en": "Brother Quiet", "hi": "ब्रदर क्वाइट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What kind of toys did Albert Einstein love especially?",
+        "hi": "अल्बर्ट आइंस्टीन को विशेष रूप से किस तरह के खिलौने पसंद थे?"
+      },
+      "options": {
+        "a": {"en": "Soft toys", "hi": "नरम खिलौने"},
+        "b": {"en": "Mechanical toys", "hi": "यांत्रिक खिलौने (Mechanical toys)"},
+        "c": {"en": "Wooden blocks", "hi": "लकड़ी के ब्लॉक"},
+        "d": {"en": "Plastic cars", "hi": "प्लास्टिक की कारें"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What did Einstein ask when he saw his newborn sister Maja?",
+        "hi": "अपनी नवजात बहन माजा को देखकर आइंस्टीन ने क्या पूछा था?"
+      },
+      "options": {
+        "a": {"en": "Is she a doll?", "hi": "क्या वह एक गुड़िया है?"},
+        "b": {"en": "Fine, but where are her wheels?", "hi": "ठीक है, लेकिन इसके पहिये कहाँ हैं?"},
+        "c": {"en": "What is her name?", "hi": "इसका नाम क्या है?"},
+        "d": {"en": "When will she talk?", "hi": "यह कब बोलेगी?"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "At what age did Einstein finally start talking?",
+        "hi": "आइंस्टीन ने आखिरकार किस उम्र में बोलना शुरू किया था?"
+      },
+      "options": {
+        "a": {"en": "One year", "hi": "एक वर्ष"},
+        "b": {"en": "Two-and-a-half years", "hi": "ढाई वर्ष"},
+        "c": {"en": "Four years", "hi": "चार वर्ष"},
+        "d": {"en": "Five years", "hi": "पाँच वर्ष"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What did the headmaster once tell Einstein's father?",
+        "hi": "एक बार प्रधानाध्यापक ने आइंस्टीन के पिता से क्या कहा था?"
+      },
+      "options": {
+        "a": {"en": "Einstein would win the Nobel Prize", "hi": "आइंस्टीन नोबेल पुरस्कार जीतेगा"},
+        "b": {"en": "Einstein would never make a success at anything", "hi": "आइंस्टीन कभी किसी चीज़ में सफल नहीं हो पाएगा"},
+        "c": {"en": "Einstein should skip a grade", "hi": "आइंस्टीन को अगली कक्षा में भेज देना चाहिए"},
+        "d": {"en": "Einstein was the best student in school", "hi": "आइंस्टीन स्कूल का सबसे अच्छा छात्र था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Which musical instrument did Einstein begin learning to play at the age of six?",
+        "hi": "छह साल की उम्र में आइंस्टीन ने कौन सा वाद्य यंत्र बजाना सीखना शुरू किया?"
+      },
+      "options": {
+        "a": {"en": "Piano", "hi": "पियानो"},
+        "b": {"en": "Violin", "hi": "वायलिन"},
+        "c": {"en": "Guitar", "hi": "गिटार"},
+        "d": {"en": "Flute", "hi": "बांसुरी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Why did Einstein leave the school in Munich at the age of 15?",
+        "hi": "15 वर्ष की आयु में आइंस्टीन ने म्यूनिख का स्कूल क्यों छोड़ दिया?"
+      },
+      "options": {
+        "a": {"en": "He failed the exams", "hi": "वह परीक्षाओं में फेल हो गए थे"},
+        "b": {"en": "He hated the school's strict regimentation and felt stifled", "hi": "उन्हें स्कूल के सख्त अनुशासन से नफरत थी और उन्हें घुटन महसूस होती थी"},
+        "c": {"en": "His family moved to America", "hi": "उनका परिवार अमेरिका चला गया था"},
+        "d": {"en": "He wanted to start working", "hi": "वह काम शुरू करना चाहते थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Where did Einstein continue his education after leaving Munich?",
+        "hi": "म्यूनिख छोड़ने के बाद आइंस्टीन ने अपनी शिक्षा कहाँ जारी रखी?"
+      },
+      "options": {
+        "a": {"en": "In London", "hi": "लंदन में"},
+        "b": {"en": "In German-speaking Switzerland", "hi": "जर्मन-भाषी स्विट्ज़रलैंड में"},
+        "c": {"en": "In Paris", "hi": "पेरिस में"},
+        "d": {"en": "In New York", "hi": "न्यूयॉर्क में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "In which subjects was Einstein highly gifted?",
+        "hi": "आइंस्टीन किन विषयों में अत्यधिक प्रतिभाशाली थे?"
+      },
+      "options": {
+        "a": {"en": "History and Literature", "hi": "इतिहास और साहित्य"},
+        "b": {"en": "Mathematics and Physics", "hi": "गणित और भौतिकी"},
+        "c": {"en": "Geography and Biology", "hi": "भूगोल और जीव विज्ञान"},
+        "d": {"en": "Art and Music only", "hi": "केवल कला और संगीत"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Who did Einstein fall in love with at the university in Zurich?",
+        "hi": "ज़्यूरिख के विश्वविद्यालय में आइंस्टीन को किससे प्यार हो गया?"
+      },
+      "options": {
+        "a": {"en": "Elsa", "hi": "एल्सा"},
+        "b": {"en": "Mileva Maric", "hi": "मिलेवा मैरिक"},
+        "c": {"en": "Maja", "hi": "माजा"},
+        "d": {"en": "Marie Curie", "hi": "मैरी क्यूरी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Why did Einstein see Mileva Maric as an 'ally'?",
+        "hi": "आइंस्टीन ने मिलेवा मैरिक को एक 'सहयोगी' (ally) के रूप में क्यों देखा?"
+      },
+      "options": {
+        "a": {"en": "She was from his hometown", "hi": "वह उनके गृहनगर से थी"},
+        "b": {"en": "She shared his dislike for the 'philistines' who didn't appreciate art, literature, or music", "hi": "वह भी उन 'फिलिस्तीनियों' को नापसंद करती थी जो कला, साहित्य या संगीत की कद्र नहीं करते थे"},
+        "c": {"en": "She lent him money", "hi": "उसने उन्हें पैसे उधार दिए थे"},
+        "d": {"en": "She taught him violin", "hi": "उसने उन्हें वायलिन सिखाया था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What was Einstein's first job in 1902?",
+        "hi": "1902 में आइंस्टीन की पहली नौकरी क्या थी?"
+      },
+      "options": {
+        "a": {"en": "University professor", "hi": "विश्वविद्यालय में प्रोफेसर"},
+        "b": {"en": "Technical expert in the patent office in Bern", "hi": "बर्न के पेटेंट कार्यालय में तकनीकी विशेषज्ञ"},
+        "c": {"en": "School teacher in Munich", "hi": "म्यूनिख में स्कूल शिक्षक"},
+        "d": {"en": "Laboratory assistant in Zurich", "hi": "ज़्यूरिख में प्रयोगशाला सहायक"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What did Einstein jokingly call his desk drawer at the patent office?",
+        "hi": "आइंस्टीन ने पेटेंट कार्यालय में अपनी मेज की दराज को मजाक में क्या कहा था?"
+      },
+      "options": {
+        "a": {"en": "Bureau of theoretical physics", "hi": "सैद्धांतिक भौतिकी का ब्यूरो (Bureau of theoretical physics)"},
+        "b": {"en": "Box of secrets", "hi": "रहस्यों का डिब्बा"},
+        "c": {"en": "Magic drawer", "hi": "जादुई दराज"},
+        "d": {"en": "Home office", "hi": "होम ऑफिस"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which famous paper did Einstein publish in 1905?",
+        "hi": "1905 में आइंस्टीन ने कौन सा प्रसिद्ध शोध पत्र प्रकाशित किया था?"
+      },
+      "options": {
+        "a": {"en": "Law of Gravity", "hi": "गुरुत्वाकर्षण का नियम"},
+        "b": {"en": "Special Theory of Relativity", "hi": "सापेक्षता का विशेष सिद्धांत (Special Theory of Relativity)"},
+        "c": {"en": "General Theory of Relativity", "hi": "सापेक्षता का सामान्य सिद्धांत"},
+        "d": {"en": "Theory of Evolution", "hi": "विकास का सिद्धांत"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which famous formula describes the relationship between mass and energy?",
+        "hi": "कौन सा प्रसिद्ध सूत्र द्रव्यमान और ऊर्जा के बीच संबंध को दर्शाता है?"
+      },
+      "options": {
+        "a": {"en": "F = ma", "hi": "F = ma"},
+        "b": {"en": "E = mc²", "hi": "E = mc²"},
+        "c": {"en": "V = IR", "hi": "V = IR"},
+        "d": {"en": "a² + b² = c²", "hi": "a² + b² = c²"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Why was Einstein's mother initially against his marriage to Mileva?",
+        "hi": "आइंस्टीन की माँ शुरू में मिलेवा से उनकी शादी के खिलाफ क्यों थीं?"
+      },
+      "options": {
+        "a": {"en": "Mileva was three years older than him and too intelligent ('a book')", "hi": "मिलेवा उनसे तीन साल बड़ी थी और बहुत बुद्धिमान ('एक किताब' जैसी) थी"},
+        "b": {"en": "Mileva lived in another country", "hi": "मिलेवा दूसरे देश में रहती थी"},
+        "c": {"en": "Mileva did not like music", "hi": "मिलेवा को संगीत पसंद नहीं था"},
+        "d": {"en": "Mileva was not a scientist", "hi": "मिलेवा वैज्ञानिक नहीं थी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "In which year did Einstein and Mileva finally get married?",
+        "hi": "आइंस्टीन और मिलेवा की शादी आखिरकार किस वर्ष में हुई थी?"
+      },
+      "options": {
+        "a": {"en": "1900", "hi": "1900"},
+        "b": {"en": "1903", "hi": "1903"},
+        "c": {"en": "1905", "hi": "1905"},
+        "d": {"en": "1919", "hi": "1919"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Who did Einstein marry in 1919 after divorcing Mileva?",
+        "hi": "मिलेवा से तलाक के बाद 1919 में आइंस्टीन ने किससे शादी की?"
+      },
+      "options": {
+        "a": {"en": "His cousin Elsa", "hi": "अपनी चचेरी बहन एल्सा से"},
+        "b": {"en": "His sister Maja", "hi": "अपनी बहन माजा से"},
+        "c": {"en": "A classmate from Zurich", "hi": "ज़्यूरिख की एक सहपाठी से"},
+        "d": {"en": "He never remarried", "hi": "उन्होंने दोबारा शादी नहीं की"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "In which year did Einstein publish his General Theory of Relativity?",
+        "hi": "आइंस्टीन ने अपना सापेक्षता का सामान्य सिद्धांत किस वर्ष प्रकाशित किया था?"
+      },
+      "options": {
+        "a": {"en": "1905", "hi": "1905"},
+        "b": {"en": "1915", "hi": "1915"},
+        "c": {"en": "1921", "hi": "1921"},
+        "d": {"en": "1933", "hi": "1933"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What event in 1919 proved Einstein's General Theory of Relativity to be accurate?",
+        "hi": "1919 की किस घटना ने आइंस्टीन के सापेक्षता के सामान्य सिद्धांत को सटीक साबित किया?"
+      },
+      "options": {
+        "a": {"en": "A lunar eclipse", "hi": "चंद्र ग्रहण"},
+        "b": {"en": "An eclipse of the sun", "hi": "सूर्य ग्रहण"},
+        "c": {"en": "A comet passing by", "hi": "एक धूमकेतु का गुजरना"},
+        "d": {"en": "A volcanic eruption", "hi": "ज्वालामुखी विस्फोट"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "When did Albert Einstein receive the Nobel Prize for Physics?",
+        "hi": "अल्बर्ट आइंस्टीन को भौतिकी का नोबेल पुरस्कार कब मिला?"
+      },
+      "options": {
+        "a": {"en": "1915", "hi": "1915"},
+        "b": {"en": "1921", "hi": "1921"},
+        "c": {"en": "1933", "hi": "1933"},
+        "d": {"en": "1939", "hi": "1939"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Why did Einstein emigrate to the United States in 1933?",
+        "hi": "1933 में आइंस्टीन अमेरिका क्यों चले गए?"
+      },
+      "options": {
+        "a": {"en": "For a holiday", "hi": "छुट्टियों के लिए"},
+        "b": {"en": "Because the Nazis came to power in Germany", "hi": "क्योंकि जर्मनी में नाज़ी सत्ता में आ गए थे"},
+        "c": {"en": "To receive the Nobel Prize", "hi": "नोबेल पुरस्कार लेने के लिए"},
+        "d": {"en": "To meet his brother", "hi": "अपने भाई से मिलने के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "To whom did Einstein write a letter on 2 August 1939 warning about the atomic bomb?",
+        "hi": "2 अगस्त 1939 को आइंस्टीन ने परमाणु बम की चेतावनी देते हुए किसे पत्र लिखा था?"
+      },
+      "options": {
+        "a": {"en": "The United Nations", "hi": "संयुक्त राष्ट्र"},
+        "b": {"en": "American President Franklin D. Roosevelt", "hi": "अमेरिकी राष्ट्रपति फ्रैंकलिन डी. रूजवेल्ट"},
+        "c": {"en": "The Prime Minister of Britain", "hi": "ब्रिटेन के प्रधानमंत्री"},
+        "d": {"en": "The Mayor of Berlin", "hi": "बर्लिन के मेयर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Which two Japanese cities were bombed with atomic bombs in August 1945?",
+        "hi": "अगस्त 1945 में जापान के किन दो शहरों पर परमाणु बम गिराए गए थे?"
+      },
+      "options": {
+        "a": {"en": "Tokyo and Osaka", "hi": "टोक्यो और ओसाका"},
+        "b": {"en": "Hiroshima and Nagasaki", "hi": "हिरोशिमा और नागासाकी"},
+        "c": {"en": "Kyoto and Yokohama", "hi": "क्योटो और योकोहामा"},
+        "d": {"en": "Sapporo and Kobe", "hi": "साप्पोरो और कोबे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What did Einstein propose in his public missive to the United Nations after the bombings?",
+        "hi": "बमबारी के बाद संयुक्त राष्ट्र को अपने सार्वजनिक पत्र में आइंस्टीन ने क्या प्रस्ताव रखा?"
+      },
+      "options": {
+        "a": {"en": "Building more bombs", "hi": "अधिक बम बनाना"},
+        "b": {"en": "Forming a world government", "hi": "एक विश्व सरकार का गठन करना"},
+        "c": {"en": "Closing all universities", "hi": "सभी विश्वविद्यालयों को बंद करना"},
+        "d": {"en": "Banning physics", "hi": "भौतिकी पर प्रतिबंध लगाना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "In which year did Albert Einstein pass away at the age of 76?",
+        "hi": "76 वर्ष की आयु में अल्बर्ट आइंस्टीन का निधन किस वर्ष हुआ?"
+      },
+      "options": {
+        "a": {"en": "1945", "hi": "1945"},
+        "b": {"en": "1955", "hi": "1955"},
+        "c": {"en": "1960", "hi": "1960"},
+        "d": {"en": "1965", "hi": "1965"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
