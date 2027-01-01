@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 7,
+    "chapter_title": "Reach for the Top",
+    "chapter_title_hindi": "रीच फॉर द टॉप (शिखर तक पहुँचो)",
+    "subject": "English (Beehive) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Ch7_ReachForTheTop_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:31:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering both Part I (Santosh Yadav) and Part II (Maria Sharapova) of Reach for the Top."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the only woman in the world to have scaled Mount Everest twice (in this chapter)?",
+        "hi": "इस अध्याय के अनुसार माउंट एवरेस्ट पर दो बार चढ़ने वाली दुनिया की एकमात्र महिला कौन है?"
+      },
+      "options": {
+        "a": {"en": "Bachendri Pal", "hi": "बछेंद्री पाल"},
+        "b": {"en": "Santosh Yadav", "hi": "संतोष यादव"},
+        "c": {"en": "Maria Sharapova", "hi": "मारिया शारापोवा"},
+        "d": {"en": "Arunima Sinha", "hi": "अरुणिमा सिन्हा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "In which village and district was Santosh Yadav born?",
+        "hi": "संतोष यादव का जन्म किस गाँव और जिले में हुआ था?"
+      },
+      "options": {
+        "a": {"en": "Joniyawas, Rewari district (Haryana)", "hi": "जोनियावास, रेवाड़ी जिला (हरियाणा)"},
+        "b": {"en": "Panipat, Haryana", "hi": "पानीपत, हरियाणा"},
+        "c": {"en": "Hisar, Haryana", "hi": "हिसार, हरियाणा"},
+        "d": {"en": "Karnal, Haryana", "hi": "करनाल, हरियाणा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What does the name 'Santosh' mean?",
+        "hi": "'संतोष' नाम का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Courage", "hi": "साहस"},
+        "b": {"en": "Contentment", "hi": "संतुष्टि"},
+        "c": {"en": "Victory", "hi": "विजय"},
+        "d": {"en": "Strength", "hi": "शक्ति"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What did Santosh prefer to wear instead of traditional Indian dresses?",
+        "hi": "संतोष पारंपरिक भारतीय कपड़ों के बजाय क्या पहनना पसंद करती थी?"
+      },
+      "options": {
+        "a": {"en": "Sarees", "hi": "साड़ी"},
+        "b": {"en": "Shorts", "hi": "शॉर्ट्स"},
+        "c": {"en": "Skirts", "hi": "स्कर्ट"},
+        "d": {"en": "Lehengas", "hi": "लहंगा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "At what age did Santosh Yadav threaten her parents that she would never marry if she did not get a proper education?",
+        "hi": "किस उम्र में संतोष यादव ने अपने माता-पिता को चेतावनी दी कि यदि उन्हें उचित शिक्षा नहीं मिली तो वह कभी शादी नहीं करेंगी?"
+      },
+      "options": {
+        "a": {"en": "Fourteen", "hi": "चौदह"},
+        "b": {"en": "Sixteen", "hi": "सोलह"},
+        "c": {"en": "Eighteen", "hi": "अठारह"},
+        "d": {"en": "Twenty", "hi": "बीस"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Where did Santosh enroll herself after passing her high school examinations?",
+        "hi": "हाई स्कूल की परीक्षा पास करने के बाद संतोष ने खुद को कहाँ दाखिल कराया?"
+      },
+      "options": {
+        "a": {"en": "Delhi University", "hi": "दिल्ली विश्वविद्यालय"},
+        "b": {"en": "Maharani College, Jaipur", "hi": "महारानी कॉलेज, जयपुर"},
+        "c": {"en": "Panjab University, Chandigarh", "hi": "पंजाब विश्वविद्यालय, चंडीगढ़"},
+        "d": {"en": "Banaras Hindu University", "hi": "बनारस हिंदू विश्वविद्यालय"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Which hills did Santosh see from her room in Kasturba Hostel?",
+        "hi": "कस्तूरबा हॉस्टल में अपने कमरे से संतोष को कौन सी पहाड़ियाँ दिखाई देती थीं?"
+      },
+      "options": {
+        "a": {"en": "Shivalik Hills", "hi": "शिवालिक पहाड़ियाँ"},
+        "b": {"en": "Aravalli Hills", "hi": "अरावली पहाड़ियाँ"},
+        "c": {"en": "Nilgiri Hills", "hi": "नीलगिरि पहाड़ियाँ"},
+        "d": {"en": "Vindhya Hills", "hi": "विंध्य पहाड़ियाँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Which mountaineering institute did Santosh join directly after her semester ended in Jaipur?",
+        "hi": "जयपुर में सेमेस्टर खत्म होने के बाद संतोष सीधे किस पर्वतारोहण संस्थान में शामिल हुईं?"
+      },
+      "options": {
+        "a": {"en": "Himalayan Mountaineering Institute, Darjeeling", "hi": "हिमालयन माउंटेनियरिंग इंस्टीट्यूट, दार्जिलिंग"},
+        "b": {"en": "Nehru Institute of Mountaineering, Uttarkashi", "hi": "नेहरू इंस्टीट्यूट ऑफ माउंटेनियरिंग, उत्तरकाशी"},
+        "c": {"en": "Atal Bihari Vajpayee Institute, Manali", "hi": "अटल बिहारी वाजपेयी संस्थान, मनाली"},
+        "d": {"en": "Indian Mountaineering Foundation, Delhi", "hi": "इंडियन माउंटेनियरिंग फाउंडेशन, दिल्ली"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "In which year did Santosh Yadav scale Mount Everest for the first time?",
+        "hi": "संतोष यादव ने पहली बार माउंट एवरेस्ट किस वर्ष फतह किया था?"
+      },
+      "options": {
+        "a": {"en": "1990", "hi": "1990"},
+        "b": {"en": "1992", "hi": "1992"},
+        "c": {"en": "1993", "hi": "1993"},
+        "d": {"en": "1995", "hi": "1995"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "How old was Santosh when she first climbed Mount Everest?",
+        "hi": "जब संतोष ने पहली बार माउंट एवरेस्ट पर चढ़ाई की तो उनकी उम्र कितनी थी?"
+      },
+      "options": {
+        "a": {"en": "18 years", "hi": "18 वर्ष"},
+        "b": {"en": "20 years", "hi": "20 वर्ष"},
+        "c": {"en": "22 years", "hi": "22 वर्ष"},
+        "d": {"en": "25 years", "hi": "25 वर्ष"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Which fellow climber did Santosh save by sharing her oxygen during the 1992 Everest mission?",
+        "hi": "1992 के एवरेस्ट मिशन के दौरान संतोष ने अपनी ऑक्सीजन साझा करके किस साथी पर्वतारोही की जान बचाई?"
+      },
+      "options": {
+        "a": {"en": "Mohan Singh", "hi": "मोहन सिंह"},
+        "b": {"en": "Bachendri Pal", "hi": "बछेंद्री पाल"},
+        "c": {"en": "Tenzing Norgay", "hi": "तेनजिंग नोर्गे"},
+        "d": {"en": "Ramesh Kumar", "hi": "रमेश कुमार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which expedition invited Santosh Yadav to become a member within twelve months of her first climb?",
+        "hi": "पहली चढ़ाई के बारह महीनों के भीतर किस अभियान ने संतोष यादव को सदस्य बनने के लिए आमंत्रित किया?"
+      },
+      "options": {
+        "a": {"en": "Indo-Japanese Expedition", "hi": "भारत-जापान अभियान"},
+        "b": {"en": "Indo-Nepalese Women's Expedition", "hi": "भारत-नेपाली महिला अभियान"},
+        "c": {"en": "European Alpine Club", "hi": "यूरोपियन अल्पाइन क्लब"},
+        "d": {"en": "British Everest Team", "hi": "ब्रिटिश एवरेस्ट टीम"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which prestigious national honour did the Indian government bestow upon Santosh Yadav?",
+        "hi": "भारत सरकार ने संतोष यादव को किस प्रतिष्ठित राष्ट्रीय सम्मान से सम्मानित किया?"
+      },
+      "options": {
+        "a": {"en": "Bharat Ratna", "hi": "भारत रत्न"},
+        "b": {"en": "Padmashri", "hi": "पद्मश्री"},
+        "c": {"en": "Arjuna Award", "hi": "अर्जुन पुरस्कार"},
+        "d": {"en": "Padma Bhushan", "hi": "पद्म भूषण"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "How much garbage did Santosh bring down from the Himalayas as a fervent environmentalist?",
+        "hi": "एक उत्साही पर्यावरणविद् के रूप में संतोष हिमालय से कितना कचरा नीचे लाई थीं?"
+      },
+      "options": {
+        "a": {"en": "200 kilograms", "hi": "200 किलोग्राम"},
+        "b": {"en": "500 kilograms", "hi": "500 किलोग्राम"},
+        "c": {"en": "1000 kilograms", "hi": "1000 किलोग्राम"},
+        "d": {"en": "100 kilograms", "hi": "100 किलोग्राम"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What did Santosh unfurl on top of Mount Everest?",
+        "hi": "संतोष ने माउंट एवरेस्ट की चोटी पर क्या फहराया था?"
+      },
+      "options": {
+        "a": {"en": "A white flag", "hi": "एक सफेद झंडा"},
+        "b": {"en": "The Indian tricolour", "hi": "भारतीय तिरंगा"},
+        "c": {"en": "Her college flag", "hi": "अपने कॉलेज का झंडा"},
+        "d": {"en": "The UN flag", "hi": "संयुक्त राष्ट्र का झंडा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which sport made Maria Sharapova world number one in 2005?",
+        "hi": "किस खेल ने 2005 में मारिया शारापोवा को दुनिया की नंबर एक खिलाड़ी बनाया?"
+      },
+      "options": {
+        "a": {"en": "Badminton", "hi": "बैडमिंटन"},
+        "b": {"en": "Women's tennis", "hi": "महिला टेनिस"},
+        "c": {"en": "Gymnastics", "hi": "जिमनास्टिक्स"},
+        "d": {"en": "Table tennis", "hi": "टेबल टेनिस"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which country does Maria Sharapova originally belong to?",
+        "hi": "मारिया शारापोवा मूल रूप से किस देश से संबंधित हैं?"
+      },
+      "options": {
+        "a": {"en": "United States", "hi": "संयुक्त राज्य अमेरिका"},
+        "b": {"en": "Russia (Siberia)", "hi": "रूस (साइबेरिया)"},
+        "c": {"en": "France", "hi": "फ्रांस"},
+        "d": {"en": "Switzerland", "hi": "स्विट्ज़रलैंड"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "On what exact date did Maria Sharapova reach the number one position in women's tennis?",
+        "hi": "मारिया शारापोवा किस तारीख को महिला टेनिस में नंबर एक स्थान पर पहुँचीं?"
+      },
+      "options": {
+        "a": {"en": "22 August 2005", "hi": "22 अगस्त 2005"},
+        "b": {"en": "15 July 2004", "hi": "15 जुलाई 2004"},
+        "c": {"en": "10 June 2005", "hi": "10 जून 2005"},
+        "d": {"en": "1 January 2006", "hi": "1 जनवरी 2006"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "At what age was Maria sent to the United States for tennis training?",
+        "hi": "टेनिस प्रशिक्षण के लिए मारिया को किस उम्र में अमेरिका भेजा गया था?"
+      },
+      "options": {
+        "a": {"en": "Seven years", "hi": "सात वर्ष"},
+        "b": {"en": "Nine years", "hi": "नौ वर्ष"},
+        "c": {"en": "Eleven years", "hi": "ग्यारह वर्ष"},
+        "d": {"en": "Thirteen years", "hi": "तेरह वर्ष"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which U.S. state did Maria travel to with her father for training?",
+        "hi": "प्रशिक्षण के लिए मारिया अपने पिता के साथ अमेरिका के किस राज्य में गईं?"
+      },
+      "options": {
+        "a": {"en": "California", "hi": "कैलिफ़ोर्निया"},
+        "b": {"en": "Florida", "hi": "फ्लोरिडा"},
+        "c": {"en": "Texas", "hi": "टेक्सास"},
+        "d": {"en": "New York", "hi": "न्यूयॉर्क"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Why could Maria's mother, Yelena, not accompany her to the United States?",
+        "hi": "मारिया की माँ येलेना उनके साथ अमेरिका क्यों नहीं जा सकीं?"
+      },
+      "options": {
+        "a": {"en": "Because she was unwell", "hi": "क्योंकि वह अस्वस्थ थीं"},
+        "b": {"en": "Because of visa restrictions", "hi": "वीज़ा प्रतिबंधों के कारण"},
+        "c": {"en": "Because she did not like America", "hi": "क्योंकि उन्हें अमेरिका पसंद नहीं था"},
+        "d": {"en": "Because she had a job in Siberia", "hi": "क्योंकि साइबेरिया में उनकी नौकरी थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "How long was Maria separated from her mother while training in the U.S.?",
+        "hi": "अमेरिका में प्रशिक्षण के दौरान मारिया अपनी माँ से कितने समय तक दूर रहीं?"
+      },
+      "options": {
+        "a": {"en": "Six months", "hi": "छह महीने"},
+        "b": {"en": "Two years", "hi": "दो वर्ष"},
+        "c": {"en": "Four years", "hi": "चार वर्ष"},
+        "d": {"en": "One year", "hi": "एक वर्ष"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What was the name of Maria Sharapova's father?",
+        "hi": "मारिया शारापोवा के पिता का नाम क्या था?"
+      },
+      "options": {
+        "a": {"en": "Yuri", "hi": "यूरी"},
+        "b": {"en": "Vladimir", "hi": "व्लादिमीर"},
+        "c": {"en": "Sergei", "hi": "सर्गेई"},
+        "d": {"en": "Alexei", "hi": "अलेक्सी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "How did the older tennis pupils treat Maria when she went to bed at 8 p.m.?",
+        "hi": "जब मारिया रात 8 बजे सो जाती थीं, तो वरिष्ठ टेनिस छात्र उनके साथ कैसा व्यवहार करते थे?"
+      },
+      "options": {
+        "a": {"en": "They helped her study", "hi": "वे उसकी पढ़ाई में मदद करते थे"},
+        "b": {"en": "They woke her up at 11 p.m. and ordered her to tidy up the room and clean it", "hi": "वे उसे रात 11 बजे जगाते थे और कमरा साफ करने का आदेश देते थे"},
+        "c": {"en": "They sang lullabies to her", "hi": "वे उसे लोरी सुनाते थे"},
+        "d": {"en": "They played tennis with her", "hi": "वे उसके साथ टेनिस खेलते थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which Grand Slam tournament did Maria Sharapova win in 2004?",
+        "hi": "2004 में मारिया शारापोवा ने कौन सा ग्रैंड स्लैम टूर्नामेंट जीता?"
+      },
+      "options": {
+        "a": {"en": "French Open", "hi": "फ्रेंच ओपन"},
+        "b": {"en": "Wimbledon women's singles crown", "hi": "विंबलडन महिला एकल खिताब"},
+        "c": {"en": "US Open", "hi": "यूएस ओपन"},
+        "d": {"en": "Australian Open", "hi": "ऑस्ट्रेलियन ओपन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What are Maria Sharapova's favorite hobbies mentioned in the chapter?",
+        "hi": "अध्याय में मारिया शारापोवा के पसंदीदा शौक क्या बताए गए हैं?"
+      },
+      "options": {
+        "a": {"en": "Painting and cooking", "hi": "पेंटिंग और खाना बनाना"},
+        "b": {"en": "Fashion, singing, and dancing", "hi": "फैशन, गायन और नृत्य"},
+        "c": {"en": "Gardening and swimming", "hi": "बागवानी और तैराकी"},
+        "d": {"en": "Chess and cycling", "hi": "शतरंज और साइकिलिंग"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What food and drinks does Maria Sharapova love?",
+        "hi": "मारिया शारापोवा को कौन सा खाना और पेय पसंद है?"
+      },
+      "options": {
+        "a": {"en": "Pizza and coffee", "hi": "पिज़्ज़ा और कॉफी"},
+        "b": {"en": "Pancakes with chocolate spread and fizzy orange drinks", "hi": "चॉकलेट स्प्रेड के साथ पैनकेक और फिज़ी ऑरेंज ड्रिंक्स"},
+        "c": {"en": "Ice cream and tea", "hi": "आइसक्रीम और चाय"},
+        "d": {"en": "Burgers and lemonade", "hi": "बर्गर और नींबू पानी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Whose novels does Maria Sharapova love to read?",
+        "hi": "मारिया शारापोवा को किसके उपन्यास पढ़ना पसंद है?"
+      },
+      "options": {
+        "a": {"en": "William Shakespeare", "hi": "विलियम शेक्सपियर"},
+        "b": {"en": "Arthur Conan Doyle", "hi": "आर्थर कॉनन डॉयल"},
+        "c": {"en": "Charles Dickens", "hi": "चार्ल्स डिकेंस"},
+        "d": {"en": "J.K. Rowling", "hi": "जे.के. रोलिंग"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What did Maria Sharapova say about her nationality and playing for Russia?",
+        "hi": "अपनी राष्ट्रीयता और रूस के लिए खेलने के बारे में मारिया शारापोवा ने क्या कहा?"
+      },
+      "options": {
+        "a": {"en": "She wants to play only for the USA", "hi": "वह केवल अमेरिका के लिए खेलना चाहती है"},
+        "b": {"en": "Her blood is totally Russian and she will play the Olympics for Russia if they want her", "hi": "उसका खून पूरी तरह से रूसी है और यदि वे चाहें तो वह रूस के लिए ओलंपिक खेलेगी"},
+        "c": {"en": "She does not like the Olympics", "hi": "उसे ओलंपिक पसंद नहीं हैं"},
+        "d": {"en": "She forgot Russia completely", "hi": "वह रूस को पूरी तरह भूल गई है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the single most important thing for Maria Sharapova, even more than money?",
+        "hi": "पैसे से भी बढ़कर मारिया शारापोवा के लिए सबसे महत्वपूर्ण चीज़ क्या है?"
+      },
+      "options": {
+        "a": {"en": "Fame in movies", "hi": "फिल्मों में प्रसिद्धि"},
+        "b": {"en": "To become number one in the world", "hi": "दुनिया में नंबर एक बनना"},
+        "c": {"en": "Buying a big house", "hi": "एक बड़ा घर खरीदना"},
+        "d": {"en": "Traveling the world", "hi": "दुनिया की यात्रा करना"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
