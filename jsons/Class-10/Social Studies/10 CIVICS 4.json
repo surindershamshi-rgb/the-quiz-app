@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "chapter_title": "Political Parties",
+    "chapter_title_hindi": "राजनीतिक दल",
+    "subject": "Civics / Political Science (Democratic Politics - II) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Civics_Ch4_Political_Parties_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:21:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering components and functions of political parties, party systems, national and state parties, challenges, and party reforms."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "What is a political party?",
+        "hi": "राजनीतिक दल क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "A group of people who come together to contest elections and hold power in the government", "hi": "लोगों का एक ऐसा संगठित समूह जो चुनाव लड़ने और सरकार में राजनीतिक सत्ता हासिल करने के उद्देश्य से काम करता है"},
+        "b": {"en": "A court appointed to settle land disputes", "hi": "भूमि विवाद सुलझाने के लिए नियुक्त न्यायालय"},
+        "c": {"en": "A trade union restricted to factory workers", "hi": "केवल कारखाना मजदूरों तक सीमित मजदूर संघ"},
+        "d": {"en": "A government department that collects taxes", "hi": "कर वसूलने वाला सरकारी विभाग"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Which are the three main components of a political party?",
+        "hi": "किसी राजनीतिक दल के तीन प्रमुख हिस्से कौन से होते हैं?"
+      },
+      "options": {
+        "a": {"en": "The leaders, the active members, and the followers", "hi": "नेता, सक्रिय सदस्य और अनुयायी (समर्थक)"},
+        "b": {"en": "The judges, the police, and the army", "hi": "न्यायाधीश, पुलिस और सेना"},
+        "c": {"en": "The bankers, the traders, and the farmers", "hi": "बैंकर, व्यापारी और किसान"},
+        "d": {"en": "The President, the Governor, and the Mayor", "hi": "राष्ट्रपति, राज्यपाल और मेयर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What is a person called who is strongly committed to a party, group, or faction and unable to take a balanced view?",
+        "hi": "किसी दल, समूह या गुट के प्रति पूरी तरह समर्पित और संतुलित राय न रख पाने वाले व्यक्ति को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Partisan", "hi": "पक्षपाती (Partisan)"},
+        "b": {"en": "Referee", "hi": "रेफरी"},
+        "c": {"en": "Auditor", "hi": "लेखा परीक्षक"},
+        "d": {"en": "Civil servant", "hi": "सिविल सेवक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What role do parties play when they lose in an election?",
+        "hi": "चुनाव हारने पर राजनीतिक दल क्या भूमिका निभाते हैं?"
+      },
+      "options": {
+        "a": {"en": "Role of Opposition, voicing different views and criticising the government for its failures", "hi": "विपक्ष की भूमिका, अलग राय रखते हुए सरकार की विफलताओं की आलोचना करना"},
+        "b": {"en": "They dissolve the Constitution", "hi": "वे संविधान को भंग कर देते हैं"},
+        "c": {"en": "They stop voting in future elections", "hi": "वे भविष्य के चुनावों में मतदान बंद कर देते हैं"},
+        "d": {"en": "They take over the Supreme Court", "hi": "वे सर्वोच्च न्यायालय पर नियंत्रण कर लेते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which country is an example of a one-party system?",
+        "hi": "निम्नलिखित में से कौन सा देश एकदलीय व्यवस्था का उदाहरण है?"
+      },
+      "options": {
+        "a": {"en": "China", "hi": "चीन"},
+        "b": {"en": "India", "hi": "भारत"},
+        "c": {"en": "United States of America", "hi": "संयुक्त राज्य अमेरिका"},
+        "d": {"en": "United Kingdom", "hi": "यूनाइटेड किंगडम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Which two countries are classic examples of a two-party system?",
+        "hi": "निम्नलिखित में से कौन से दो देश द्वि-दलीय व्यवस्था के प्रमुख उदाहरण हैं?"
+      },
+      "options": {
+        "a": {"en": "United States of America and United Kingdom", "hi": "संयुक्त राज्य अमेरिका और यूनाइटेड किंगडम"},
+        "b": {"en": "India and France", "hi": "भारत और फ्रांस"},
+        "c": {"en": "China and Cuba", "hi": "चीन और क्यूबा"},
+        "d": {"en": "Sri Lanka and Pakistan", "hi": "श्रीलंका और पाकिस्तान"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What kind of party system does India have?",
+        "hi": "भारत में किस प्रकार की दलीय व्यवस्था है?"
+      },
+      "options": {
+        "a": {"en": "Multi-party system", "hi": "बहुदलीय व्यवस्था"},
+        "b": {"en": "One-party system", "hi": "एकदलीय व्यवस्था"},
+        "c": {"en": "Two-party system", "hi": "द्वि-दलीय व्यवस्था"},
+        "d": {"en": "No-party system", "hi": "निर्दलीय व्यवस्था"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "When several parties in a multi-party system join hands to contest elections and win power, it is called...",
+        "hi": "जब किसी बहुदलीय व्यवस्था में अनेक पार्टियाँ चुनाव लड़ने और सत्ता में आने के लिए आपस में हाथ मिला लेती हैं, तो इसे क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Alliance or Front", "hi": "गठबंधन या मोर्चा"},
+        "b": {"en": "Monarchy", "hi": "राजतंत्र"},
+        "c": {"en": "Dictatorship", "hi": "तानाशाही"},
+        "d": {"en": "Bureaucracy", "hi": "नौकरशाही"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which constitutional institution in India recognises parties as 'National' or 'State' parties and allots election symbols?",
+        "hi": "भारत में कौन सी संवैधानिक संस्था दलों को 'राष्ट्रीय' या 'राज्य' दल के रूप में मान्यता देती है और चुनाव चिह्न आवंटित करती है?"
+      },
+      "options": {
+        "a": {"en": "Election Commission of India", "hi": "भारत निर्वाचन आयोग"},
+        "b": {"en": "Supreme Court of India", "hi": "भारत का सर्वोच्च न्यायालय"},
+        "c": {"en": "NITI Aayog", "hi": "नीति आयोग"},
+        "d": {"en": "Finance Commission", "hi": "वित्त आयोग"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What is the minimum vote percentage required in Lok Sabha or Assembly elections in four states for a party to be recognised as a National Party?",
+        "hi": "किसी दल को राष्ट्रीय दल के रूप में मान्यता पाने के लिए लोकसभा चुनाव या चार राज्यों के विधानसभा चुनावों में कम से कम कितने प्रतिशत वोट चाहिए?"
+      },
+      "options": {
+        "a": {"en": "6% of total votes and at least 4 seats in the Lok Sabha", "hi": "कुल वोटों का कम से कम 6% और लोकसभा में कम से कम 4 सीटें"},
+        "b": {"en": "2% of total votes and 1 seat", "hi": "कुल वोटों का 2% और 1 सीट"},
+        "c": {"en": "25% of total votes in 10 states", "hi": "10 राज्यों में 25% वोट"},
+        "d": {"en": "50% of total votes nationwide", "hi": "देशभर में 50% वोट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "To be recognised as a State Party, a party must secure at least...",
+        "hi": "किसी राज्य दल के रूप में मान्यता पाने के लिए एक पार्टी को विधानसभा चुनाव में कम से कम क्या हासिल करना होता है?"
+      },
+      "options": {
+        "a": {"en": "6% of total votes and win at least 2 seats in the Legislative Assembly", "hi": "कुल वोटों का कम से कम 6% और कम से कम 2 विधानसभा सीटें"},
+        "b": {"en": "10% of votes in Parliament", "hi": "संसद में 10% वोट"},
+        "c": {"en": "50% of seats in the state", "hi": "राज्य की 50% सीटें"},
+        "d": {"en": "1% of votes without winning any seat", "hi": "बिना कोई सीट जीते 1% वोट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which is the oldest political party in India, founded in 1885?",
+        "hi": "1885 में स्थापित भारत का सबसे पुराना राजनीतिक दल कौन सा है?"
+      },
+      "options": {
+        "a": {"en": "Indian National Congress (INC)", "hi": "भारतीय राष्ट्रीय कांग्रेस (INC)"},
+        "b": {"en": "Bharatiya Janata Party (BJP)", "hi": "भारतीय जनता पार्टी (BJP)"},
+        "c": {"en": "Bahujan Samaj Party (BSP)", "hi": "बहुजन समाज पार्टी (BSP)"},
+        "d": {"en": "Aam Aadmi Party (AAP)", "hi": "आम आदमी पार्टी (AAP)"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "When was the Bharatiya Janata Party (BJP) founded by reviving the erstwhile Bharatiya Jana Sangh?",
+        "hi": "पूर्ववर्ती भारतीय जनसंघ को पुनर्जीवित करके भारतीय जनता पार्टी (भाजपा) की स्थापना कब की गई थी?"
+      },
+      "options": {
+        "a": {"en": "1980", "hi": "1980"},
+        "b": {"en": "1964", "hi": "1964"},
+        "c": {"en": "1984", "hi": "1984"},
+        "d": {"en": "1999", "hi": "1999"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Who founded the Bahujan Samaj Party (BSP) in 1984?",
+        "hi": "1984 में बहुजन समाज पार्टी (बसपा) की स्थापना किसने की थी?"
+      },
+      "options": {
+        "a": {"en": "Kanshi Ram", "hi": "कांशीराम"},
+        "b": {"en": "Jyotiba Phule", "hi": "ज्योतिबा फुले"},
+        "c": {"en": "Syama Prasad Mukherjee", "hi": "श्यामा प्रसाद मुखर्जी"},
+        "d": {"en": "Deendayal Upadhyaya", "hi": "दीनदयाल उपाध्याय"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Which national party was founded in 1964 and believes in Marxism-Leninism?",
+        "hi": "1964 में स्थापित कौन सा राष्ट्रीय दल मार्क्सवाद-लेनिनवाद में विश्वास रखता है?"
+      },
+      "options": {
+        "a": {"en": "Communist Party of India - Marxist (CPI-M)", "hi": "भारतीय कम्युनिस्ट पार्टी - मार्क्सवादी (CPI-M)"},
+        "b": {"en": "Indian National Congress", "hi": "भारतीय राष्ट्रीय कांग्रेस"},
+        "c": {"en": "Bharatiya Janata Party", "hi": "भारतीय जनता पार्टी"},
+        "d": {"en": "National People's Party", "hi": "नेशनल पीपुल्स पार्टी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "In which year was the Aam Aadmi Party (AAP) formed following the anti-corruption movement?",
+        "hi": "भ्रष्टाचार विरोधी आंदोलन के बाद आम आदमी पार्टी (AAP) का गठन किस वर्ष हुआ?"
+      },
+      "options": {
+        "a": {"en": "2012", "hi": "2012"},
+        "b": {"en": "2004", "hi": "2004"},
+        "c": {"en": "1999", "hi": "1999"},
+        "d": {"en": "2018", "hi": "2018"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which political party formed in July 2013 under the leadership of P.A. Sangma is the first from North East India to attain National Party status?",
+        "hi": "जुलाई 2013 में पी.ए. संगमा के नेतृत्व में गठित कौन सा दल पूर्वोत्तर भारत से राष्ट्रीय दल का दर्जा पाने वाला पहला दल है?"
+      },
+      "options": {
+        "a": {"en": "National People's Party (NPP)", "hi": "नेशनल पीपुल्स पार्टी (NPP)"},
+        "b": {"en": "Telugu Desam Party", "hi": "तेलुगु देशम पार्टी"},
+        "c": {"en": "Shiv Sena", "hi": "शिव सेना"},
+        "d": {"en": "DMK", "hi": "डीएमके (DMK)"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What is 'defection' in Indian politics?",
+        "hi": "भारतीय राजनीति में 'दलबदल' (Defection) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Changing party allegiance from the party on which a person got elected to a different party", "hi": "किसी व्यक्ति का उस दल को छोड़कर दूसरे दल में चले जाना जिसके चुनाव चिह्न पर वह चुना गया था"},
+        "b": {"en": "Voting for the same party twice", "hi": "एक ही दल को दो बार वोट देना"},
+        "c": {"en": "Resigning from government service", "hi": "सरकारी नौकरी से इस्तीफा देना"},
+        "d": {"en": "Forming a youth wing", "hi": "युवा मोर्चा बनाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which law was passed to prevent elected MLAs and MPs from changing parties after winning elections?",
+        "hi": "चुनाव जीतने के बाद विधायकों और सांसदों को दल बदलने से रोकने के लिए कौन सा कानून पारित किया गया?"
+      },
+      "options": {
+        "a": {"en": "Anti-Defection Law", "hi": "दलबदल विरोधी कानून"},
+        "b": {"en": "Right to Information Act", "hi": "सूचना का अधिकार अधिनियम"},
+        "c": {"en": "Consumer Protection Act", "hi": "उपभोक्ता संरक्षण अधिनियम"},
+        "d": {"en": "Equal Remuneration Act", "hi": "समान पारिश्रमिक अधिनियम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What is an 'affidavit' that every candidate contesting elections must file as per Supreme Court orders?",
+        "hi": "सुप्रीम कोर्ट के आदेशानुसार चुनाव लड़ने वाले प्रत्येक उम्मीदवार को जो 'शपथपत्र' (Affidavit) दाखिल करना होता है, उसमें क्या जानकारी होती है?"
+      },
+      "options": {
+        "a": {"en": "Signed document giving details of property and criminal cases pending against the candidate", "hi": "संपत्ति और उम्मीदवार के खिलाफ लंबित आपराधिक मामलों का विवरण देने वाला हस्ताक्षरित दस्तावेज"},
+        "b": {"en": "Only the candidate's school timetable", "hi": "केवल उम्मीदवार की स्कूल समय-सारणी"},
+        "c": {"en": "List of foreign countries visited as a tourist", "hi": "पर्यटक के रूप में देखे गए विदेशों की सूची"},
+        "d": {"en": "A pledge to ban local elections", "hi": "स्थानीय चुनाव बंद करने की शपथ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which of the following is NOT one of the four major challenges faced by political parties discussed in NCERT?",
+        "hi": "निम्नलिखित में से कौन सी NCERT में वर्णित राजनीतिक दलों के सामने चार प्रमुख चुनौतियों में से एक नहीं है?"
+      },
+      "options": {
+        "a": {"en": "Lack of internal democracy", "hi": "आंतरिक लोकतंत्र का अभाव"},
+        "b": {"en": "Dynastic succession", "hi": "वंशवाद की चुनौती"},
+        "c": {"en": "Growing role of money and muscle power", "hi": "धन और बाहुबल की बढ़ती भूमिका"},
+        "d": {"en": "Excessive use of secret ballots", "hi": "गुप्त मतदान का अत्यधिक उपयोग"}
+      },
+      "correct_option": "d"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Why do voters often complain that parties do not offer a 'meaningful choice'?",
+        "hi": "मतदाता अक्सर क्यों शिकायत करते हैं कि दल उन्हें 'सार्थक विकल्प' नहीं देते?"
+      },
+      "options": {
+        "a": {"en": "Because ideological differences among major parties have declined in recent years", "hi": "क्योंकि हाल के वर्षों में प्रमुख दलों के बीच वैचारिक अंतर कम हो गए हैं"},
+        "b": {"en": "Because only one party is allowed to contest in India", "hi": "क्योंकि भारत में केवल एक ही दल को चुनाव लड़ने की अनुमति है"},
+        "c": {"en": "Because elections are held without voting machines", "hi": "क्योंकि चुनाव बिना वोटिंग मशीन के होते हैं"},
+        "d": {"en": "Because political parties do not publish manifestos", "hi": "क्योंकि राजनीतिक दल घोषणापत्र नहीं छापते"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which reform has been suggested to increase women's representation inside political parties?",
+        "hi": "राजनीतिक दलों के भीतर महिलाओं का प्रतिनिधित्व बढ़ाने के लिए कौन सा सुधार सुझाया गया है?"
+      },
+      "options": {
+        "a": {"en": "Mandatory minimum number (about one-third) of party tickets given to women candidates", "hi": "महिला उम्मीदवारों को कम से कम एक-तिहाई टिकट देना अनिवार्य करना"},
+        "b": {"en": "Banning women from joining political parties", "hi": "महिलाओं के दलों में शामिल होने पर प्रतिबंध लगाना"},
+        "c": {"en": "Reducing the number of women voters", "hi": "महिला मतदाताओं की संख्या कम करना"},
+        "d": {"en": "Allowing only one state to hold elections", "hi": "केवल एक राज्य को चुनाव कराने की अनुमति देना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What is meant by 'State funding of elections'?",
+        "hi": "'चुनावों के राजकीय खर्च' (State funding of elections) से क्या तात्पर्य है?"
+      },
+      "options": {
+        "a": {"en": "The government gives parties money or resources like petrol, paper, and telephone to support election expenses", "hi": "सरकार द्वारा चुनाव खर्च के लिए दलों को धन या पेट्रोल, कागज और टेलीफोन जैसी सुविधाएँ देना"},
+        "b": {"en": "Parties paying taxes to foreign banks", "hi": "दलों द्वारा विदेशी बैंकों को कर देना"},
+        "c": {"en": "Candidates buying votes openly", "hi": "उम्मीदवारों द्वारा खुलेआम वोट खरीदना"},
+        "d": {"en": "Cancelling all election campaigns", "hi": "सभी चुनाव प्रचार रद्द करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What order did the Election Commission pass to encourage internal democracy and financial transparency in parties?",
+        "hi": "दलों में आंतरिक लोकतंत्र और वित्तीय पारदर्शिता को बढ़ावा देने के लिए चुनाव आयोग ने क्या आदेश जारी किया?"
+      },
+      "options": {
+        "a": {"en": "Parties must hold organisational elections and file income tax returns", "hi": "दलों के लिए संगठनात्मक चुनाव कराना और आयकर रिटर्न दाखिल करना अनिवार्य"},
+        "b": {"en": "Parties must merge into a single national party", "hi": "सभी दलों को एक ही राष्ट्रीय दल में विलय करना होगा"},
+        "c": {"en": "Parties cannot hold public rallies", "hi": "दल सार्वजनिक रैलियाँ नहीं कर सकते"},
+        "d": {"en": "Parties must abandon their symbols", "hi": "दलों को अपने चुनाव चिह्न छोड़ने होंगे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Which of the following is an example of a 'Ruling Party'?",
+        "hi": "निम्नलिखित में से कौन सा 'सत्ताधारी दल' (Ruling Party) का उदाहरण है?"
+      },
+      "options": {
+        "a": {"en": "A political party that runs the government after winning a majority or leading a coalition", "hi": "वह राजनीतिक दल जो बहुमत जीतकर या गठबंधन का नेतृत्व करके सरकार चलाता है"},
+        "b": {"en": "A party that has never contested elections", "hi": "ऐसा दल जिसने कभी चुनाव नहीं लड़ा"},
+        "c": {"en": "An association of retired judges", "hi": "सेवानिवृत्त न्यायाधीशों का संघ"},
+        "d": {"en": "A foreign diplomatic mission", "hi": "एक विदेशी राजनयिक मिशन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "How do political parties help in making laws for a country?",
+        "hi": "राजनीतिक दल किसी देश के लिए कानून बनाने में कैसे मदद करते हैं?"
+      },
+      "options": {
+        "a": {"en": "Most legislators belong to a party and follow party leadership when debating and passing laws in legislatures", "hi": "अधिकांश विधायक किसी दल से जुड़े होते हैं और विधायिका में कानून पारित करते समय दल के नेतृत्व का पालन करते हैं"},
+        "b": {"en": "Parties issue laws without Parliament's approval", "hi": "दल बिना संसद की मंजूरी के कानून जारी करते हैं"},
+        "c": {"en": "Laws are drafted only by foreign consultants", "hi": "कानून केवल विदेशी सलाहकार बनाते हैं"},
+        "d": {"en": "Parties ban parliamentary debates", "hi": "दल संसदीय बहसों पर प्रतिबंध लगाते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Why did India evolve a multi-party system rather than a two-party system?",
+        "hi": "भारत में द्वि-दलीय व्यवस्था की बजाय बहुदलीय व्यवस्था क्यों विकसित हुई?"
+      },
+      "options": {
+        "a": {"en": "Because social and geographical diversity in such a large country cannot easily be absorbed by two or three parties", "hi": "क्योंकि इतने बड़े देश की सामाजिक और भौगोलिक विविधता को दो या तीन पार्टियाँ आसानी से नहीं समेट सकतीं"},
+        "b": {"en": "Because the Constitution banned two-party contests", "hi": "क्योंकि संविधान ने दो-दलीय मुकाबलों पर रोक लगाई थी"},
+        "c": {"en": "Because voters can only vote once in ten years", "hi": "क्योंकि मतदाता दस साल में केवल एक बार वोट दे सकते हैं"},
+        "d": {"en": "Because states have no regional languages", "hi": "क्योंकि राज्यों की कोई क्षेत्रीय भाषा नहीं है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What is the role of 'Recognised Political Parties' regarding election symbols?",
+        "hi": "चुनाव चिह्नों के संबंध में 'मान्यता प्राप्त राजनीतिक दलों' की क्या विशेष सुविधा होती है?"
+      },
+      "options": {
+        "a": {"en": "They are allotted a unique official symbol that only their official candidates can use", "hi": "उन्हें एक विशेष आधिकारिक चुनाव चिह्न दिया जाता है जिसका उपयोग केवल उनके आधिकारिक उम्मीदवार ही कर सकते हैं"},
+        "b": {"en": "They can print their own currency notes", "hi": "वे अपने खुद के नोट छाप सकते हैं"},
+        "c": {"en": "They do not have to follow the Model Code of Conduct", "hi": "उन्हें आदर्श आचार संहिता का पालन नहीं करना पड़ता"},
+        "d": {"en": "They are exempt from filing nomination papers", "hi": "उन्हें नामांकन पत्र दाखिल करने से छूट होती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Which of the following is a regional (State) political party in India?",
+        "hi": "निम्नलिखित में से कौन सा भारत का एक क्षेत्रीय (राज्य) राजनीतिक दल है?"
+      },
+      "options": {
+        "a": {"en": "Samajwadi Party / DMK / Shiromani Akali Dal", "hi": "समाजवादी पार्टी / डीएमके / शिरोमणि अकाली दल"},
+        "b": {"en": "Bharatiya Janata Party", "hi": "भारतीय जनता पार्टी"},
+        "c": {"en": "Indian National Congress", "hi": "भारतीय राष्ट्रीय कांग्रेस"},
+        "d": {"en": "Communist Party of India - Marxist", "hi": "भारतीय कम्युनिस्ट पार्टी - मार्क्सवादी"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
