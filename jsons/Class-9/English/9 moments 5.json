@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "chapter_title": "The Happy Prince",
+    "chapter_title_hindi": "द हैप्पी प्रिंस (खुश राजकुमार)",
+    "subject": "English (Moments) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Moments_Ch5_TheHappyPrince_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:35:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the plot, characters, symbols, sacrifice, and central themes of The Happy Prince by Oscar Wilde."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of the story 'The Happy Prince'?",
+        "hi": "'द हैप्पी प्रिंस' कहानी के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Oscar Wilde", "hi": "ऑस्कर वाइल्ड"},
+        "b": {"en": "O. Henry", "hi": "ओ. हेनरी"},
+        "c": {"en": "R.K. Laxman", "hi": "आर.के. लक्ष्मण"},
+        "d": {"en": "Ruskin Bond", "hi": "रस्किन बॉन्ड"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Where did the statue of the Happy Prince stand?",
+        "hi": "हैप्पी प्रिंस की मूर्ति कहाँ खड़ी थी?"
+      },
+      "options": {
+        "a": {"en": "Inside the royal palace", "hi": "शाही महल के अंदर"},
+        "b": {"en": "High above the city, on a tall column", "hi": "शहर के ऊपर एक ऊँचे स्तंभ पर"},
+        "c": {"en": "In the middle of a forest", "hi": "जंगल के बीच में"},
+        "d": {"en": "Near the railway station", "hi": "रेलवे स्टेशन के पास"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What was the statue of the Happy Prince covered with?",
+        "hi": "हैप्पी प्रिंस की मूर्ति किस चीज़ से ढकी हुई थी?"
+      },
+      "options": {
+        "a": {"en": "Thin leaves of fine gold", "hi": "शुद्ध सोने की पतली पत्तियों से"},
+        "b": {"en": "Silver paint", "hi": "चाँदी के रंग से"},
+        "c": {"en": "White marble", "hi": "सफेद संगमरमर से"},
+        "d": {"en": "Copper sheets", "hi": "तांबे की चादरों से"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What were the eyes of the Happy Prince made of?",
+        "hi": "हैप्पी प्रिंस की आँखें किस चीज़ की बनी थीं?"
+      },
+      "options": {
+        "a": {"en": "Two bright diamonds", "hi": "दो चमकते हीरों से"},
+        "b": {"en": "Two bright sapphires", "hi": "दो चमकते नीलम (sapphires) से"},
+        "c": {"en": "Two green emeralds", "hi": "दो हरे पन्नों से"},
+        "d": {"en": "Two glass beads", "hi": "दो काँच के मोतियों से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What glowed on the hilt of the Happy Prince's sword?",
+        "hi": "हैप्पी प्रिंस की तलवार की मूठ (hilt) पर क्या चमक रहा था?"
+      },
+      "options": {
+        "a": {"en": "A large blue sapphire", "hi": "एक बड़ा नीला नीलम"},
+        "b": {"en": "A large red ruby", "hi": "एक बड़ा लाल माणिक (ruby)"},
+        "c": {"en": "A white pearl", "hi": "एक सफेद मोती"},
+        "d": {"en": "A golden bell", "hi": "एक सुनहरी घंटी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Where was the little swallow flying to for the winter?",
+        "hi": "नन्हा अबाबील (swallow) सर्दियों के लिए कहाँ उड़कर जा रहा था?"
+      },
+      "options": {
+        "a": {"en": "India", "hi": "भारत"},
+        "b": {"en": "Egypt", "hi": "मिस्र (Egypt)"},
+        "c": {"en": "England", "hi": "इंग्लैंड"},
+        "d": {"en": "Japan", "hi": "जापान"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Why had the swallow stayed behind after his friends left for Egypt?",
+        "hi": "अपने दोस्तों के मिस्र जाने के बाद अबाबील पीछे क्यों रह गया था?"
+      },
+      "options": {
+        "a": {"en": "He had broken his wing", "hi": "उसका पंख टूट गया था"},
+        "b": {"en": "He had fallen in love with the most beautiful reed", "hi": "उसे एक सबसे सुंदर सरकंडे (reed) से प्यार हो गया था"},
+        "c": {"en": "He forgot the way", "hi": "वह रास्ता भूल गया था"},
+        "d": {"en": "He wanted to meet the Prince", "hi": "वह राजकुमार से मिलना चाहता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Where did the swallow decide to sleep for the night?",
+        "hi": "अबाबील ने रात में सोने के लिए कहाँ रुकने का फैसला किया?"
+      },
+      "options": {
+        "a": {"en": "On a tree branch", "hi": "पेड़ की डाल पर"},
+        "b": {"en": "Between the feet of the Happy Prince", "hi": "हैप्पी प्रिंस के पैरों के बीच"},
+        "c": {"en": "Inside a chimney", "hi": "चिमनी के अंदर"},
+        "d": {"en": "On the palace roof", "hi": "महल की छत पर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What fell on the swallow just as he was about to go to sleep?",
+        "hi": "जब अबाबील सोने ही वाला था, तो उस पर क्या गिरा?"
+      },
+      "options": {
+        "a": {"en": "A dry leaf", "hi": "एक सूखा पत्ता"},
+        "b": {"en": "Large drops of water (the Prince's tears)", "hi": "पानी की बड़ी बूँदें (राजकुमार के आँसू)"},
+        "c": {"en": "Snowflakes", "hi": "बर्फ के टुकड़े"},
+        "d": {"en": "Small pebbles", "hi": "छोटे पत्थर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Why was the Happy Prince weeping?",
+        "hi": "हैप्पी प्रिंस क्यों रो रहा था?"
+      },
+      "options": {
+        "a": {"en": "Because he was cold", "hi": "क्योंकि उसे ठंड लग रही थी"},
+        "b": {"en": "Because he could see all the ugliness and misery of his city", "hi": "क्योंकि वह अपने शहर की सारी बदसूरती और दुख देख सकता था"},
+        "c": {"en": "Because birds sat on him", "hi": "क्योंकि पक्षी उस पर बैठते थे"},
+        "d": {"en": "Because he wanted to go to Egypt", "hi": "क्योंकि वह मिस्र जाना चाहता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Why did the Prince not know what tears were when he was alive?",
+        "hi": "जब राजकुमार जीवित था, तो उसे यह क्यों नहीं पता था कि आँसू क्या होते हैं?"
+      },
+      "options": {
+        "a": {"en": "He lived in the Palace of Sans-Souci where sorrow was not allowed to enter", "hi": "वह 'सैंस-सौसी' महल में रहता था जहाँ दुख का प्रवेश वर्जित था"},
+        "b": {"en": "He was blind", "hi": "वह अंधा था"},
+        "c": {"en": "He never went outside", "hi": "वह कभी बाहर नहीं निकला"},
+        "d": {"en": "He had a stone heart", "hi": "उसका दिल पत्थर का था"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What was the Prince's heart made of inside the statue?",
+        "hi": "मूर्ति के अंदर राजकुमार का दिल किस चीज़ का बना था?"
+      },
+      "options": {
+        "a": {"en": "Gold", "hi": "सोने का"},
+        "b": {"en": "Lead", "hi": "सीसे (lead) का"},
+        "c": {"en": "Iron", "hi": "लोहे का"},
+        "d": {"en": "Silver", "hi": "चाँदी का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Who was the first person the Prince asked the swallow to help?",
+        "hi": "राजकुमार ने अबाबील से सबसे पहले किसकी मदद करने को कहा?"
+      },
+      "options": {
+        "a": {"en": "A young playwright", "hi": "एक युवा नाटककार की"},
+        "b": {"en": "A poor seamstress whose little boy was ill", "hi": "एक गरीब दर्ज़िन (seamstress) जिसका छोटा बेटा बीमार था"},
+        "c": {"en": "A little matchgirl", "hi": "एक छोटी माचिस बेचने वाली लड़की की"},
+        "d": {"en": "A beggar", "hi": "एक भिखारी की"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What did the Prince send to the poor seamstress?",
+        "hi": "राजकुमार ने गरीब दर्ज़िन को क्या भेजा?"
+      },
+      "options": {
+        "a": {"en": "A sapphire", "hi": "एक नीलम"},
+        "b": {"en": "The ruby from his sword hilt", "hi": "अपनी तलवार की मूठ का लाल माणिक (ruby)"},
+        "c": {"en": "A leaf of gold", "hi": "सोने की एक पत्ती"},
+        "d": {"en": "Oranges", "hi": "संतरे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What was the seamstress's sick boy asking for?",
+        "hi": "दर्ज़िन का बीमार बेटा क्या माँग रहा था?"
+      },
+      "options": {
+        "a": {"en": "Toys", "hi": "खिलौने"},
+        "b": {"en": "Oranges", "hi": "संतरे"},
+        "c": {"en": "New clothes", "hi": "नए कपड़े"},
+        "d": {"en": "Milk", "hi": "दूध"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "How did the swallow help the sick boy feel better?",
+        "hi": "अबाबील ने बीमार बच्चे को बेहतर महसूस कराने में कैसे मदद की?"
+      },
+      "options": {
+        "a": {"en": "He sang a song", "hi": "उसने एक गाना गाया"},
+        "b": {"en": "He fanned the boy's forehead with his wings", "hi": "उसने अपने पंखों से बच्चे के माथे पर हवा की"},
+        "c": {"en": "He brought him medicine", "hi": "वह उसके लिए दवा लाया"},
+        "d": {"en": "He told him a story", "hi": "उसने उसे एक कहानी सुनाई"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "To whom did the Happy Prince send his first sapphire eye?",
+        "hi": "हैप्पी प्रिंस ने अपनी पहली नीलम वाली आँख किसे भेजी?"
+      },
+      "options": {
+        "a": {"en": "The seamstress", "hi": "दर्ज़िन को"},
+        "b": {"en": "A young playwright in a garret", "hi": "एक अटारी (garret) में रहने वाले युवा नाटककार को"},
+        "c": {"en": "The little matchgirl", "hi": "छोटी माचिस बेचने वाली लड़की को"},
+        "d": {"en": "The Mayor", "hi": "मेयर को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Why was the young playwright unable to finish his play?",
+        "hi": "युवा नाटककार अपना नाटक पूरा क्यों नहीं कर पा रहा था?"
+      },
+      "options": {
+        "a": {"en": "He had no pen", "hi": "उसके पास कलम नहीं थी"},
+        "b": {"en": "He was too cold and faint with hunger", "hi": "उसे बहुत ठंड लग रही थी और वह भूख से बेहोश होने वाला था"},
+        "c": {"en": "He had no paper", "hi": "उसके पास कागज़ नहीं था"},
+        "d": {"en": "He was sleepy", "hi": "उसे नींद आ रही थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "To whom did the Happy Prince send his second sapphire eye?",
+        "hi": "हैप्पी प्रिंस ने अपनी दूसरी नीलम वाली आँख किसे भेजी?"
+      },
+      "options": {
+        "a": {"en": "The young playwright", "hi": "युवा नाटककार को"},
+        "b": {"en": "A little matchgirl in the square below", "hi": "नीचे चौक पर खड़ी एक छोटी माचिस बेचने वाली लड़की को"},
+        "c": {"en": "The seamstress", "hi": "दर्ज़िन को"},
+        "d": {"en": "The Town Councillors", "hi": "नगर पार्षदों को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Why was the little matchgirl crying?",
+        "hi": "माचिस बेचने वाली छोटी लड़की क्यों रो रही थी?"
+      },
+      "options": {
+        "a": {"en": "She had lost her shoes", "hi": "उसके जूते खो गए थे"},
+        "b": {"en": "Her matches had fallen into the gutter and she feared her father would beat her", "hi": "उसकी माचिसें नाली में गिर गई थीं और उसे डर था कि उसके पिता उसे पीटेंगे"},
+        "c": {"en": "She was lost", "hi": "वह खो गई थी"},
+        "d": {"en": "Someone stole her money", "hi": "किसी ने उसके पैसे चुरा लिए थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Why did the swallow decide to stay with the Happy Prince forever?",
+        "hi": "अबाबील ने हमेशा के लिए हैप्पी प्रिंस के साथ रहने का फैसला क्यों किया?"
+      },
+      "options": {
+        "a": {"en": "He forgot the way to Egypt", "hi": "वह मिस्र का रास्ता भूल गया"},
+        "b": {"en": "Because the Prince had become completely blind after giving away both eyes", "hi": "क्योंकि दोनों आँखें दे देने के बाद राजकुमार पूरी तरह अंधा हो गया था"},
+        "c": {"en": "He wanted the gold leaves", "hi": "उसे सोने की पत्तियाँ चाहिए थीं"},
+        "d": {"en": "He liked the statue's height", "hi": "उसे मूर्ति की ऊँचाई पसंद थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What did the Prince ask the swallow to do with the fine gold covering his body?",
+        "hi": "राजकुमार ने अबाबील से अपने शरीर पर लगे शुद्ध सोने की पत्तियों के साथ क्या करने को कहा?"
+      },
+      "options": {
+        "a": {"en": "Hide them in a cave", "hi": "उन्हें एक गुफा में छिपा दो"},
+        "b": {"en": "Take them off leaf by leaf and give them to the poor", "hi": "उन्हें एक-एक करके निकालकर गरीबों में बाँट दो"},
+        "c": {"en": "Sell them in Egypt", "hi": "उन्हें मिस्र में बेच दो"},
+        "d": {"en": "Give them to the Mayor", "hi": "उन्हें मेयर को दे दो"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What happened to the swallow when the snow and frost arrived?",
+        "hi": "जब बर्फ और पाला पड़ा तो अबाबील का क्या हुआ?"
+      },
+      "options": {
+        "a": {"en": "He finally flew to Egypt", "hi": "वह आखिरकार मिस्र उड़ गया"},
+        "b": {"en": "He grew colder and colder, kissed the Prince, and died at his feet", "hi": "उसे बहुत ठंड लगने लगी, उसने राजकुमार को चूमा और उसके पैरों में मर गया"},
+        "c": {"en": "He built a nest inside the palace", "hi": "उसने महल के अंदर घोंसला बना लिया"},
+        "d": {"en": "A boy caught him", "hi": "एक लड़के ने उसे पकड़ लिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What happened inside the statue the exact moment the swallow died?",
+        "hi": "ठीक जिस क्षण अबाबील मरा, मूर्ति के अंदर क्या हुआ?"
+      },
+      "options": {
+        "a": {"en": "The statue fell down", "hi": "मूर्ति नीचे गिर गई"},
+        "b": {"en": "A curious crack sounded as the Prince's leaden heart snapped right in two", "hi": "एक अजीब सी चटकने की आवाज़ आई और राजकुमार का सीसे का दिल दो टुकड़ों में टूट गया"},
+        "c": {"en": "The sword broke", "hi": "तलवार टूट गई"},
+        "d": {"en": "Music started playing", "hi": "संगीत बजने लगा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "How did the Mayor describe the statue the next morning?",
+        "hi": "अगली सुबह मेयर ने मूर्ति का वर्णन कैसे किया?"
+      },
+      "options": {
+        "a": {"en": "More beautiful than ever", "hi": "पहले से कहीं अधिक सुंदर"},
+        "b": {"en": "Shabby, little better than a beggar", "hi": "बदसूरत (shabby), किसी भिखारी से थोड़ा ही बेहतर"},
+        "c": {"en": "Shining like the sun", "hi": "सूरज की तरह चमकती हुई"},
+        "d": {"en": "Worth millions of coins", "hi": "लाखों सिक्कों के बराबर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What did the workmen do with the statue of the Happy Prince?",
+        "hi": "मज़दूरों ने हैप्पी प्रिंस की मूर्ति के साथ क्या किया?"
+      },
+      "options": {
+        "a": {"en": "Painted it again", "hi": "उसे फिर से पेंट कर दिया"},
+        "b": {"en": "Pulled it down and melted it in a furnace", "hi": "उसे गिराकर एक भट्टी में पिघला दिया"},
+        "c": {"en": "Put it in a museum", "hi": "उसे एक संग्रहालय में रख दिया"},
+        "d": {"en": "Threw it into the river", "hi": "उसे नदी में फेंक दिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What part of the Happy Prince would NOT melt in the furnace?",
+        "hi": "हैप्पी प्रिंस का कौन सा हिस्सा भट्टी में नहीं पिघला?"
+      },
+      "options": {
+        "a": {"en": "His crown", "hi": "उसका मुकुट"},
+        "b": {"en": "His broken lead heart", "hi": "उसका टूटा हुआ सीसे का दिल"},
+        "c": {"en": "His sword", "hi": "उसकी तलवार"},
+        "d": {"en": "His feet", "hi": "उसके पैर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Where did the foundry workers throw the broken lead heart?",
+        "hi": "भट्टी के मज़दूरों ने टूटे हुए सीसे के दिल को कहाँ फेंक दिया?"
+      },
+      "options": {
+        "a": {"en": "Into the sea", "hi": "समुद्र में"},
+        "b": {"en": "On a dust-heap where the dead swallow was also lying", "hi": "कचरे के ढेर पर जहाँ मरा हुआ अबाबील भी पड़ा था"},
+        "c": {"en": "Inside the Mayor's office", "hi": "मेयर के दफ्तर के अंदर"},
+        "d": {"en": "In a garden", "hi": "एक बगीचे में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What two things did the Angel bring to God as the most precious things in the city?",
+        "hi": "देवदूत ने शहर की दो सबसे कीमती चीज़ों के रूप में भगवान के पास क्या लाए?"
+      },
+      "options": {
+        "a": {"en": "The ruby and the sapphires", "hi": "माणिक और नीलम"},
+        "b": {"en": "The leaden heart and the dead bird", "hi": "सीसे का टूटा दिल और मरा हुआ पक्षी (अबाबील)"},
+        "c": {"en": "The gold leaves and the sword", "hi": "सोने की पत्तियाँ और तलवार"},
+        "d": {"en": "The Mayor's statue and a coin", "hi": "मेयर की मूर्ति और एक सिक्का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central theme of 'The Happy Prince'?",
+        "hi": "'द हैप्पी प्रिंस' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "The value of gold and jewels", "hi": "सोने और गहनों का मूल्य"},
+        "b": {"en": "True beauty lies in compassion, charity, and self-sacrifice", "hi": "सच्ची सुंदरता करुणा, दान और आत्म-बलिदान में निहित है"},
+        "c": {"en": "Winter migration of birds", "hi": "पक्षियों का शीतकालीन प्रवास"},
+        "d": {"en": "Power of mayors and councillors", "hi": "मेयर और पार्षदों की शक्ति"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
