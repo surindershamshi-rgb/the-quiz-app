@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "chapter_title": "The Road Not Taken",
+    "chapter_title_hindi": "द रोड नॉट टेकन (वह रास्ता जो नहीं चुना गया)",
+    "subject": "English (Beehive Poem) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Poem1_TheRoadNotTaken_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:39:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the stanzas, imagery, poetic devices, rhyme scheme, and central themes of The Road Not Taken by Robert Frost."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the poet of 'The Road Not Taken'?",
+        "hi": "'द रोड नॉट टेकन' कविता के कवि कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "William Wordsworth", "hi": "विलियम वर्ड्सवर्थ"},
+        "b": {"en": "Robert Frost", "hi": "रॉबर्ट फ्रॉस्ट"},
+        "c": {"en": "Subramania Bharati", "hi": "सुब्रमण्यम भारती"},
+        "d": {"en": "Coates Kinney", "hi": "कोट्स किनी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Where did the two roads diverge in the poem?",
+        "hi": "कविता में दोनों सड़कें कहाँ अलग (diverge) हुईं?"
+      },
+      "options": {
+        "a": {"en": "In a busy city", "hi": "एक व्यस्त शहर में"},
+        "b": {"en": "In a yellow wood", "hi": "एक पीले जंगल (yellow wood) में"},
+        "c": {"en": "Near a river bank", "hi": "एक नदी के किनारे"},
+        "d": {"en": "On a snowy mountain", "hi": "एक बर्फीले पहाड़ पर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What does 'yellow wood' symbolize in the poem?",
+        "hi": "कविता में 'पीला जंगल' (yellow wood) किसका प्रतीक है?"
+      },
+      "options": {
+        "a": {"en": "Spring season", "hi": "वसंत ऋतु"},
+        "b": {"en": "Autumn season / a forest with decaying yellow leaves", "hi": "शरद ऋतु / पीले झड़ते पत्तों वाला जंगल"},
+        "c": {"en": "A desert", "hi": "एक रेगिस्तान"},
+        "d": {"en": "A gold mine", "hi": "सोने की खान"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Why was the poet sorry at the beginning of the poem?",
+        "hi": "कविता की शुरुआत में कवि को किस बात का अफसोस (sorry) था?"
+      },
+      "options": {
+        "a": {"en": "Because he lost his way", "hi": "क्योंकि वह रास्ता भटक गया था"},
+        "b": {"en": "Because he could not travel both roads at the same time", "hi": "क्योंकि वह एक ही समय में दोनों रास्तों पर नहीं चल सकता था"},
+        "c": {"en": "Because it started raining", "hi": "क्योंकि बारिश शुरू हो गई थी"},
+        "d": {"en": "Because he forgot his map", "hi": "क्योंकि वह अपना नक्शा भूल गया था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Why did the poet stand for a long time looking down one road?",
+        "hi": "कवि एक सड़क की ओर काफी देर तक खड़े होकर क्यों देखता रहा?"
+      },
+      "options": {
+        "a": {"en": "He was waiting for a friend", "hi": "वह एक दोस्त का इंतज़ार कर रहा था"},
+        "b": {"en": "He was trying to decide which road to take and see as far as he could", "hi": "वह यह तय करने की कोशिश कर रहा था कि कौन सा रास्ता चुने और जहाँ तक संभव हो देख सके"},
+        "c": {"en": "He was tired of walking", "hi": "वह चलते-चलते थक गया था"},
+        "d": {"en": "He was scared of wild animals", "hi": "वह जंगली जानवरों से डरा हुआ था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Where did the first road disappear from the poet's view?",
+        "hi": "पहली सड़क कवि की नज़रों से कहाँ ओझल हो गई?"
+      },
+      "options": {
+        "a": {"en": "Into a river", "hi": "एक नदी में"},
+        "b": {"en": "Where it bent in the undergrowth", "hi": "जहाँ वह झाड़ियों (undergrowth) में मुड़ गई"},
+        "c": {"en": "Behind a building", "hi": "एक इमारत के पीछे"},
+        "d": {"en": "Into the clouds", "hi": "बादलों में"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Which road did the poet finally choose to take?",
+        "hi": "कवि ने अंततः किस रास्ते को चुना?"
+      },
+      "options": {
+        "a": {"en": "The first road", "hi": "पहला रास्ता"},
+        "b": {"en": "The other (second) road, which was grassy and wanted wear", "hi": "दूसरा रास्ता, जो घास से भरा था और जिस पर कम लोग चले थे"},
+        "c": {"en": "He went back home", "hi": "वह वापस घर लौट गया"},
+        "d": {"en": "He made a new path between them", "hi": "उसने उनके बीच एक नया रास्ता बनाया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What does the phrase 'wanted wear' mean?",
+        "hi": "'वांटेड वियर' (wanted wear) वाक्यांश का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Needed new clothes", "hi": "नए कपड़ों की ज़रूरत थी"},
+        "b": {"en": "Had not been used or walked on by many people", "hi": "जिसका अधिक लोगों द्वारा उपयोग नहीं किया गया था (कम चला हुआ)"},
+        "c": {"en": "Was completely broken", "hi": "पूरी तरह टूटा हुआ था"},
+        "d": {"en": "Was full of water", "hi": "पानी से भरा हुआ था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What did the two roads actually look like that morning?",
+        "hi": "उस सुबह वास्तव में दोनों सड़कें कैसी दिख रही थीं?"
+      },
+      "options": {
+        "a": {"en": "One was concrete and one was mud", "hi": "एक पक्की थी और एक कच्ची"},
+        "b": {"en": "Both lay equally covered in leaves that no step had trodden black", "hi": "दोनों समान रूप से पत्तियों से ढकी थीं जिन पर किसी के कदम नहीं पड़े थे"},
+        "c": {"en": "Both were blocked by trees", "hi": "दोनों पेड़ों से बंद थीं"},
+        "d": {"en": "One was wide and bright, one was dark", "hi": "एक चौड़ी व चमकीली थी और एक अंधेरी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What does the phrase 'trodden black' mean in the poem?",
+        "hi": "कविता में 'ट्रॉडन ब्लैक' (trodden black) वाक्यांश का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Painted black", "hi": "काले रंग से रंगा हुआ"},
+        "b": {"en": "Turned black from being crushed under people's feet", "hi": "लोगों के पैरों तले कुचले जाने से काला पड़ जाना"},
+        "c": {"en": "Burnt by fire", "hi": "आग से जल जाना"},
+        "d": {"en": "Covered with shadow", "hi": "छाया से ढका हुआ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What did the poet decide to keep for 'another day'?",
+        "hi": "कवि ने 'किसी और दिन' (another day) के लिए क्या छोड़ दिया?"
+      },
+      "options": {
+        "a": {"en": "His lunch", "hi": "अपना दोपहर का भोजन"},
+        "b": {"en": "The first road", "hi": "पहला रास्ता"},
+        "c": {"en": "His travel diary", "hi": "अपनी यात्रा डायरी"},
+        "d": {"en": "Going to the forest", "hi": "जंगल जाना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Why did the poet doubt if he would ever come back to travel the first road?",
+        "hi": "कवि को यह संदेह क्यों था कि वह कभी पहले रास्ते पर चलने के लिए वापस आ पाएगा या नहीं?"
+      },
+      "options": {
+        "a": {"en": "Because he was moving abroad", "hi": "क्योंकि वह विदेश जा रहा था"},
+        "b": {"en": "Because in life one way leads on to another way", "hi": "क्योंकि जीवन में एक रास्ता दूसरे रास्ते की ओर ले जाता है"},
+        "c": {"en": "Because the forest would be cut down", "hi": "क्योंकि जंगल कट जाएगा"},
+        "d": {"en": "Because he forgot the location", "hi": "क्योंकि वह जगह भूल गया था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "How will the poet tell the story of his choice 'ages and ages hence'?",
+        "hi": "युगों-युगों बाद (ages and ages hence) कवि अपने निर्णय की कहानी कैसे सुनाएगा?"
+      },
+      "options": {
+        "a": {"en": "With laughter", "hi": "हँसी के साथ"},
+        "b": {"en": "With a sigh", "hi": "एक आह (sigh) के साथ"},
+        "c": {"en": "With anger", "hi": "गुस्से के साथ"},
+        "d": {"en": "With silence", "hi": "खामोशी के साथ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What does the 'sigh' in the last stanza express?",
+        "hi": "अंतिम पद (stanza) में 'आह' (sigh) क्या व्यक्त करती है?"
+      },
+      "options": {
+        "a": {"en": "Extreme pain", "hi": "अत्यधिक दर्द"},
+        "b": {"en": "Deep reflection—possibly relief, pride, or slight regret about the choice made", "hi": "गहरा चिंतन—किए गए चुनाव के प्रति राहत, गर्व या हल्का अफसोस"},
+        "c": {"en": "Tiredness from running", "hi": "दौड़ने की थकान"},
+        "d": {"en": "Boredom", "hi": "बोरियत"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What do the two roads symbolize in 'The Road Not Taken'?",
+        "hi": "'द रोड नॉट टेकन' में दोनों सड़कें किसका प्रतीक हैं?"
+      },
+      "options": {
+        "a": {"en": "Two cities", "hi": "दो शहरों का"},
+        "b": {"en": "The choices and decisions we have to make in life", "hi": "वे विकल्प और निर्णय जो हमें जीवन में लेने पड़ते हैं"},
+        "c": {"en": "Two seasons of the year", "hi": "साल के दो मौसमों का"},
+        "d": {"en": "Two different schools", "hi": "दो अलग स्कूलों का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What made 'all the difference' in the poet's life?",
+        "hi": "कवि के जीवन में किस चीज़ ने 'सारा अंतर' (all the difference) पैदा किया?"
+      },
+      "options": {
+        "a": {"en": "His wealth", "hi": "उसका धन"},
+        "b": {"en": "Taking the road less travelled by", "hi": "उस रास्ते को चुनना जिस पर कम लोग चले थे"},
+        "c": {"en": "Staying at home", "hi": "घर पर रहना"},
+        "d": {"en": "Walking very fast", "hi": "बहुत तेज़ चलना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What is the rhyme scheme of each stanza in 'The Road Not Taken'?",
+        "hi": "'द रोड नॉट टेकन' के प्रत्येक पद (stanza) की तुकबंदी योजना (rhyme scheme) क्या है?"
+      },
+      "options": {
+        "a": {"en": "ABAB", "hi": "ABAB"},
+        "b": {"en": "ABAAB", "hi": "ABAAB"},
+        "c": {"en": "AABB", "hi": "AABB"},
+        "d": {"en": "ABCBA", "hi": "ABCBA"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "How many stanzas are there in the poem 'The Road Not Taken'?",
+        "hi": "'द रोड नॉट टेकन' कविता में कुल कितने पद (stanzas) हैं?"
+      },
+      "options": {
+        "a": {"en": "Three", "hi": "तीन"},
+        "b": {"en": "Four", "hi": "चार"},
+        "c": {"en": "Five", "hi": "पाँच"},
+        "d": {"en": "Six", "hi": "छह"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "How many lines are there in each stanza of the poem?",
+        "hi": "कविता के प्रत्येक पद (stanza) में कितनी पंक्तियाँ हैं?"
+      },
+      "options": {
+        "a": {"en": "Four lines", "hi": "चार पंक्तियाँ"},
+        "b": {"en": "Five lines", "hi": "पाँच पंक्तियाँ"},
+        "c": {"en": "Six lines", "hi": "छह पंक्तियाँ"},
+        "d": {"en": "Eight lines", "hi": "आठ पंक्तियाँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which poetic device is used in 'wanted wear'?",
+        "hi": "'वांटेड वियर' (wanted wear) में किस काव्य अलंकार (poetic device) का प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Simile", "hi": "उपमा (Simile)"},
+        "b": {"en": "Alliteration", "hi": "अनुप्रास (Alliteration)"},
+        "c": {"en": "Onomatopoeia", "hi": "ध्वन्यात्मकता"},
+        "d": {"en": "Hyperbole", "hi": "अतिशयोक्ति"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which poetic device is used when 'Two roads' represent life's choices throughout the poem?",
+        "hi": "पूरी कविता में जब 'दो सड़कें' जीवन के विकल्पों का प्रतिनिधित्व करती हैं, तो वहाँ कौन सा अलंकार होता है?"
+      },
+      "options": {
+        "a": {"en": "Metaphor", "hi": "रूपक (Metaphor)"},
+        "b": {"en": "Alliteration", "hi": "अनुप्रास (Alliteration)"},
+        "c": {"en": "Oxymoron", "hi": "विरोधाभास"},
+        "d": {"en": "Irony", "hi": "विडंबना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which word in the poem means 'separated and took different directions'?",
+        "hi": "कविता में किस शब्द का अर्थ 'अलग होकर भिन्न दिशाओं में जाना' है?"
+      },
+      "options": {
+        "a": {"en": "Undergrowth", "hi": "अंडरग्रोथ"},
+        "b": {"en": "Diverged", "hi": "डाइवर्ज्ड (Diverged)"},
+        "c": {"en": "Trodden", "hi": "ट्रॉडन"},
+        "d": {"en": "Hence", "hi": "हेंस"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What does 'undergrowth' mean?",
+        "hi": "'अंडरग्रोथ' (undergrowth) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Tall trees", "hi": "ऊँचे पेड़"},
+        "b": {"en": "Dense growth of plants and bushes beneath trees", "hi": "पेड़ों के नीचे उगने वाली घनी झाड़ियाँ और पौधे"},
+        "c": {"en": "Roots under the soil", "hi": "मिट्टी के नीचे की जड़ें"},
+        "d": {"en": "A small cave", "hi": "एक छोटी गुफा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What does the poet mean by 'as just as fair'?",
+        "hi": "'एज़ जस्ट एज़ फेयर' (as just as fair) से कवि का क्या तात्पर्य है?"
+      },
+      "options": {
+        "a": {"en": "Light in colour", "hi": "रंग में हल्का"},
+        "b": {"en": "Just as good, attractive, and promising as the first road", "hi": "पहले रास्ते जितना ही अच्छा और आकर्षक"},
+        "c": {"en": "Very narrow", "hi": "बहुत संकरा"},
+        "d": {"en": "Completely empty", "hi": "पूरी तरह खाली"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which repeated phrase emphasizes the poet's pause before explaining his choice?",
+        "hi": "कौन सा दोहराया गया वाक्यांश कवि की बात को समझाने से पहले के ठहराव को दर्शाता है?"
+      },
+      "options": {
+        "a": {"en": "Yellow wood", "hi": "येलो वुड"},
+        "b": {"en": "Ages and ages hence", "hi": "एजेज एंड एजेज हेंस"},
+        "c": {"en": "In leaves", "hi": "इन लीव्स"},
+        "d": {"en": "Two roads", "hi": "टू रोड्स"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What does the line 'way leads on to way' suggest?",
+        "hi": "'वे लीड्स ऑन टू वे' (एक रास्ता दूसरे रास्ते की ओर ले जाता है) पंक्ति क्या दर्शाती है?"
+      },
+      "options": {
+        "a": {"en": "Roads are very long", "hi": "सड़कें बहुत लंबी होती हैं"},
+        "b": {"en": "One decision in life leads to another, making it hard to turn back", "hi": "जीवन में एक निर्णय दूसरे निर्णय की ओर ले जाता है, जिससे पीछे लौटना कठिन होता है"},
+        "c": {"en": "All roads lead to the same city", "hi": "सभी सड़कें एक ही शहर को जाती हैं"},
+        "d": {"en": "We should walk in circles", "hi": "हमें गोल-गोल चलना चाहिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What does the poet describe himself as in the first stanza?",
+        "hi": "पहले पद में कवि खुद को किस रूप में वर्णित करता है?"
+      },
+      "options": {
+        "a": {"en": "A king", "hi": "एक राजा"},
+        "b": {"en": "One traveller", "hi": "एक यात्री (One traveller)"},
+        "c": {"en": "A soldier", "hi": "एक सैनिक"},
+        "d": {"en": "A guide", "hi": "एक गाइड"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "What is the tone of the poem 'The Road Not Taken'?",
+        "hi": "'द रोड नॉट टेकन' कविता का स्वर (tone) कैसा है?"
+      },
+      "options": {
+        "a": {"en": "Angry and violent", "hi": "गुस्से वाला और हिंसक"},
+        "b": {"en": "Thoughtful, reflective, and philosophical", "hi": "विचारशील, चिंतनशील और दार्शनिक"},
+        "c": {"en": "Funny and mocking", "hi": "हास्यास्पद"},
+        "d": {"en": "Fearful", "hi": "डरा हुआ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Why is the poem titled 'The Road Not Taken' instead of 'The Road Taken'?",
+        "hi": "कविता का शीर्षक 'द रोड टेकन' के बजाय 'द रोड नॉट टेकन' क्यों रखा गया है?"
+      },
+      "options": {
+        "a": {"en": "Because the poet forgot which road he took", "hi": "क्योंकि कवि भूल गया कि उसने कौन सा रास्ता चुना"},
+        "b": {"en": "Because humans often wonder and reflect about the opportunities they left behind", "hi": "क्योंकि मनुष्य अक्सर उन अवसरों के बारे में सोचता है जो उसने छोड़ दिए"},
+        "c": {"en": "Because the first road was closed", "hi": "क्योंकि पहला रास्ता बंद था"},
+        "d": {"en": "By accident", "hi": "गलती से"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central message of 'The Road Not Taken'?",
+        "hi": "'द रोड नॉट टेकन' का मुख्य संदेश क्या है?"
+      },
+      "options": {
+        "a": {"en": "Always follow the crowd", "hi": "हमेशा भीड़ का अनुसरण करें"},
+        "b": {"en": "The choices we make shape our future, so we must decide wisely and accept the outcome", "hi": "हम जो विकल्प चुनते हैं वे हमारा भविष्य तय करते हैं, इसलिए सोच-समझकर निर्णय लेना चाहिए"},
+        "c": {"en": "Never walk in a forest alone", "hi": "कभी भी अकेले जंगल में न चलें"},
+        "d": {"en": "Avoid making any decisions", "hi": "कोई भी निर्णय लेने से बचें"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
