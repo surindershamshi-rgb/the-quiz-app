@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 8,
+    "chapter_title": "A Slumber Did My Spirit Seal",
+    "chapter_title_hindi": "अ स्लंबर डिड माई स्पिरिट सील (एक गहरी नींद ने मेरी आत्मा को जकड़ लिया)",
+    "subject": "English (Beehive Poem) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Poem8_ASlumberDidMySpiritSeal_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:42:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the poet, stanzas, imagery, poetic devices, rhyme scheme, and philosophical themes of A Slumber Did My Spirit Seal by William Wordsworth."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the poet of 'A Slumber Did My Spirit Seal'?",
+        "hi": "'अ स्लंबर डिड माई स्पिरिट सील' कविता के कवि कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Gieve Patel", "hi": "जीव पटेल"},
+        "b": {"en": "William Wordsworth", "hi": "विलियम वर्ड्सवर्थ"},
+        "c": {"en": "Robert Frost", "hi": "रॉबर्ट फ्रॉस्ट"},
+        "d": {"en": "W.B. Yeats", "hi": "डब्ल्यू.बी. यीट्स"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What does the word 'slumber' mean in the poem?",
+        "hi": "कविता में 'स्लंबर' (slumber) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Deep sleep", "hi": "गहरी नींद (Deep sleep)"},
+        "b": {"en": "Loud noise", "hi": "तेज़ शोर"},
+        "c": {"en": "Bright light", "hi": "तेज़ रोशनी"},
+        "d": {"en": "Running water", "hi": "बहता पानी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What did the slumber do to the poet's spirit?",
+        "hi": "उस गहरी नींद ने कवि की आत्मा (spirit) के साथ क्या किया?"
+      },
+      "options": {
+        "a": {"en": "It woke it up", "hi": "उसे जगा दिया"},
+        "b": {"en": "It sealed it", "hi": "उसे बंद/सीलबंद कर दिया (sealed it)"},
+        "c": {"en": "It made it fly", "hi": "उसे उड़ा दिया"},
+        "d": {"en": "It made it angry", "hi": "उसे क्रोधित कर दिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "How did the poet feel about 'human fears' when the slumber sealed his spirit?",
+        "hi": "जब गहरी नींद ने कवि की आत्मा को जकड़ लिया, तो उसे 'मानवीय भयों' (human fears) के बारे में कैसा महसूस हुआ?"
+      },
+      "options": {
+        "a": {"en": "He had many human fears", "hi": "उसे कई मानवीय डर थे"},
+        "b": {"en": "He had no human fears", "hi": "उसे कोई मानवीय डर नहीं था"},
+        "c": {"en": "He was terrified of death", "hi": "वह मृत्यु से डरा हुआ था"},
+        "d": {"en": "He was scared of darkness", "hi": "वह अंधेरे से डरा हुआ था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What did the poet think about the beloved (Lucy) in the first stanza?",
+        "hi": "पहले पद में कवि अपनी प्रियतमा (लूसी) के बारे में क्या सोचता था?"
+      },
+      "options": {
+        "a": {"en": "She would grow old quickly", "hi": "वह जल्दी बूढ़ी हो जाएगी"},
+        "b": {"en": "She seemed a thing that could not feel the touch of earthly years", "hi": "उसे लगा कि वह ऐसी चीज़ है जो सांसारिक वर्षों (उम्र/मृत्यु) के स्पर्श को महसूस नहीं कर सकती"},
+        "c": {"en": "She would leave the city", "hi": "वह शहर छोड़ देगी"},
+        "d": {"en": "She was very weak", "hi": "वह बहुत कमजोर थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What does 'the touch of earthly years' mean?",
+        "hi": "'द टच ऑफ अर्थली ईयर्स' (सांसारिक वर्षों का स्पर्श) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Cold winter wind", "hi": "सर्दियों की ठंडी हवा"},
+        "b": {"en": "The passage of time, ageing, and death", "hi": "समय बीतना, बुढ़ापा और मृत्यु"},
+        "c": {"en": "Growing plants on earth", "hi": "धरती पर पौधे उगना"},
+        "d": {"en": "Touching mud", "hi": "मिट्टी को छूना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What happened to the poet's loved one in the second stanza?",
+        "hi": "दूसरे पद में कवि की प्रियतमा को क्या हो गया है?"
+      },
+      "options": {
+        "a": {"en": "She travelled abroad", "hi": "वह विदेश यात्रा पर चली गई"},
+        "b": {"en": "She had died and became a part of the earth", "hi": "उसकी मृत्यु हो गई और वह धरती का हिस्सा बन गई"},
+        "c": {"en": "She moved to a new house", "hi": "वह एक नए घर में चली गई"},
+        "d": {"en": "She forgot the poet", "hi": "वह कवि को भूल गई"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Which two abilities does she NOT have now, according to the second stanza?",
+        "hi": "दूसरे पद के अनुसार अब उसमें कौन सी दो क्षमताएँ नहीं हैं?"
+      },
+      "options": {
+        "a": {"en": "Walking and singing", "hi": "चलना और गाना"},
+        "b": {"en": "Motion and force", "hi": "गति (motion) और बल (force)"},
+        "c": {"en": "Eating and drinking", "hi": "खाना और पीना"},
+        "d": {"en": "Writing and reading", "hi": "लिखना और पढ़ना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What senses are gone from the dead beloved?",
+        "hi": "मृत प्रियतमा से कौन सी इंद्रियाँ (senses) जा चुकी हैं?"
+      },
+      "options": {
+        "a": {"en": "Taste and smell", "hi": "स्वाद और गंध"},
+        "b": {"en": "She neither hears nor sees", "hi": "वह न तो सुनती है और न ही देखती है"},
+        "c": {"en": "Only hearing", "hi": "केवल सुनना"},
+        "d": {"en": "Only seeing", "hi": "केवल देखना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What is she 'rolled round' in during the earth's daily course?",
+        "hi": "धरती की दैनिक गति (diurnal course) में वह किसके साथ घूमती है?"
+      },
+      "options": {
+        "a": {"en": "Clouds and stars", "hi": "बादलों और तारों के साथ"},
+        "b": {"en": "Rocks, and stones, and trees", "hi": "चट्टानों, पत्थरों और पेड़ों के साथ"},
+        "c": {"en": "Birds and animals", "hi": "पक्षियों और जानवरों के साथ"},
+        "d": {"en": "Rivers and oceans", "hi": "नदियों और महासागरों के साथ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What does 'earth's diurnal course' mean?",
+        "hi": "'अर्थ्स डायर्नल कोर्स' (earth's diurnal course) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Earth's yearly movement around the sun", "hi": "सूर्य के चारों ओर पृथ्वी की वार्षिक गति"},
+        "b": {"en": "Earth's daily rotation on its axis", "hi": "अपनी धुरी पर पृथ्वी का दैनिक घूर्णन (चक्कर लगाना)"},
+        "c": {"en": "The changing of seasons", "hi": "मौसम का बदलना"},
+        "d": {"en": "Earthquakes", "hi": "भूकंप"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "How many stanzas are there in 'A Slumber Did My Spirit Seal'?",
+        "hi": "'अ स्लंबर डिड माई स्पिरिट सील' कविता में कुल कितने पद (stanzas) हैं?"
+      },
+      "options": {
+        "a": {"en": "Two", "hi": "दो"},
+        "b": {"en": "Three", "hi": "तीन"},
+        "c": {"en": "Four", "hi": "चार"},
+        "d": {"en": "Five", "hi": "पाँच"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "How many lines are there in total in this poem?",
+        "hi": "इस कविता में कुल कितनी पंक्तियाँ हैं?"
+      },
+      "options": {
+        "a": {"en": "Four lines", "hi": "चार पंक्तियाँ"},
+        "b": {"en": "Six lines", "hi": "छह पंक्तियाँ"},
+        "c": {"en": "Eight lines", "hi": "आठ पंक्तियाँ"},
+        "d": {"en": "Ten lines", "hi": "दस पंक्तियाँ"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What is the rhyme scheme of 'A Slumber Did My Spirit Seal'?",
+        "hi": "'अ स्लंबर डिड माई स्पिरिट सील' कविता की तुकबंदी योजना (rhyme scheme) क्या है?"
+      },
+      "options": {
+        "a": {"en": "AABB", "hi": "AABB"},
+        "b": {"en": "ABAB CDCD", "hi": "ABAB CDCD"},
+        "c": {"en": "ABCB", "hi": "ABCB"},
+        "d": {"en": "Free verse", "hi": "मुक्त छंद"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Which poetic device is used in 'A slumber did my spirit seal' (repetition of 's' sound)?",
+        "hi": "'अ स्लंबर डिड माई स्पिरिट सील' में किस काव्य अलंकार का प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Simile", "hi": "उपमा (Simile)"},
+        "b": {"en": "Alliteration", "hi": "अनुप्रास (Alliteration)"},
+        "c": {"en": "Onomatopoeia", "hi": "ध्वन्यात्मकता"},
+        "d": {"en": "Hyperbole", "hi": "अतिशयोक्ति"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which poetic device is used in 'rolled round'?",
+        "hi": "'रोल्ड राउंड' (rolled round) में कौन सा अलंकार है?"
+      },
+      "options": {
+        "a": {"en": "Alliteration", "hi": "अनुप्रास (Alliteration)"},
+        "b": {"en": "Metaphor", "hi": "रूपक (Metaphor)"},
+        "c": {"en": "Simile", "hi": "उपमा (Simile)"},
+        "d": {"en": "Irony", "hi": "विडंबना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which word in the first stanza is used as a metaphor for deep grief or ignorance of death?",
+        "hi": "पहले पद में कौन सा शब्द गहरे दुख या मृत्यु के प्रति अनभिज्ञता के रूपक के रूप में प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Years", "hi": "वर्ष"},
+        "b": {"en": "Slumber", "hi": "स्लंबर (गहरी नींद)"},
+        "c": {"en": "Fears", "hi": "डर"},
+        "d": {"en": "Touch", "hi": "स्पर्श"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which poetic device is used when 'earthly years' are given the ability to 'touch'?",
+        "hi": "जब 'सांसारिक वर्षों' को 'छूने' (touch) की क्षमता दी जाती है, तो कौन सा अलंकार होता है?"
+      },
+      "options": {
+        "a": {"en": "Personification", "hi": "मानवीकरण (Personification)"},
+        "b": {"en": "Simile", "hi": "उपमा"},
+        "c": {"en": "Onomatopoeia", "hi": "ध्वन्यात्मकता"},
+        "d": {"en": "Oxymoron", "hi": "विरोधाभास"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What is the mood of the poem 'A Slumber Did My Spirit Seal'?",
+        "hi": "'अ स्लंबर डिड माई स्पिरिट सील' कविता का भाव (mood) कैसा है?"
+      },
+      "options": {
+        "a": {"en": "Cheerful and funny", "hi": "खुशमिज़ाज और मज़ेदार"},
+        "b": {"en": "Solemn, melancholic, and philosophical", "hi": "गंभीर, उदास और दार्शनिक"},
+        "c": {"en": "Angry and violent", "hi": "क्रोधित और हिंसक"},
+        "d": {"en": "Excited", "hi": "उत्साहित"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Who is this poem traditionally believed to be written about?",
+        "hi": "पारंपरिक रूप से यह कविता किसके बारे में लिखी मानी जाती है?"
+      },
+      "options": {
+        "a": {"en": "Lucy (a part of Wordsworth's 'Lucy Poems')", "hi": "लूसी (वर्ड्सवर्थ की 'लूसी कविताओं' का हिस्सा)"},
+        "b": {"en": "His mother", "hi": "उसकी माँ"},
+        "c": {"en": "His teacher", "hi": "उसके शिक्षक"},
+        "d": {"en": "A queen", "hi": "एक रानी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What does the phrase 'a thing' in 'She seemed a thing that could not feel' convey?",
+        "hi": "'शी सीम्ड अ थिंग' में 'अ थिंग' (एक चीज़) वाक्यांश क्या व्यक्त करता है?"
+      },
+      "options": {
+        "a": {"en": "She was an inanimate wooden toy", "hi": "वह एक निर्जीव लकड़ी का खिलौना थी"},
+        "b": {"en": "She seemed immortal, untouched by time and death in the poet's eyes", "hi": "कवि की नज़रों में वह अमर लगती थी, जिसे समय और मृत्यु छू नहीं सकते"},
+        "c": {"en": "He did not like her", "hi": "वह उसे पसंद नहीं करता था"},
+        "d": {"en": "She was very small", "hi": "वह बहुत छोटी थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What is the tense shift between the first stanza and the second stanza?",
+        "hi": "पहले पद और दूसरे पद के बीच काल (tense) में क्या बदलाव है?"
+      },
+      "options": {
+        "a": {"en": "From future to past", "hi": "भविष्य से भूतकाल"},
+        "b": {"en": "From past tense (before her death) to present tense (after her death)", "hi": "भूतकाल (उसकी मृत्यु से पहले) से वर्तमान काल (उसकी मृत्यु के बाद)"},
+        "c": {"en": "From present to future", "hi": "वर्तमान से भविष्य"},
+        "d": {"en": "No tense shift", "hi": "कोई बदलाव नहीं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which word in the poem means 'happening every day'?",
+        "hi": "कविता में किस शब्द का अर्थ 'प्रतिदिन होने वाला' (daily) है?"
+      },
+      "options": {
+        "a": {"en": "Slumber", "hi": "स्लंबर"},
+        "b": {"en": "Diurnal", "hi": "डायर्नल (Diurnal)"},
+        "c": {"en": "Earthly", "hi": "अर्थली"},
+        "d": {"en": "Spirit", "hi": "स्पिरिट"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What does 'neither hears nor sees' emphasize about the beloved?",
+        "hi": "'नाइदर हियर्स नॉर सीज़' (न सुनती है न देखती है) प्रियतमा के बारे में किस बात पर ज़ोर देता है?"
+      },
+      "options": {
+        "a": {"en": "She is playing hide and seek", "hi": "वह लुका-छिपी खेल रही है"},
+        "b": {"en": "She is dead and completely lifeless", "hi": "वह मर चुकी है और पूरी तरह निर्जीव है"},
+        "c": {"en": "She is ignoring the poet", "hi": "वह कवि को नज़रअंदाज़ कर रही है"},
+        "d": {"en": "She is wearing earplugs", "hi": "उसने ईयरप्लग लगाए हैं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What comfort or consolation does the poet find in the last two lines?",
+        "hi": "अंतिम दो पंक्तियों में कवि को क्या सांत्वना (consolation) मिलती है?"
+      },
+      "options": {
+        "a": {"en": "That he will never grow old", "hi": "कि वह कभी बूढ़ा नहीं होगा"},
+        "b": {"en": "That his beloved has merged with nature and is forever part of the earth", "hi": "कि उसकी प्रियतमा प्रकृति में विलीन हो गई है और हमेशा के लिए धरती का हिस्सा है"},
+        "c": {"en": "That she will wake up tomorrow", "hi": "कि वह कल जाग जाएगी"},
+        "d": {"en": "That he can travel in space", "hi": "कि वह अंतरिक्ष की यात्रा कर सकता है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Which poetic device is used in 'No motion has she now, no force'?",
+        "hi": "'नो मोशन हैज़ शी नाउ, नो फोर्स' में किस काव्य अलंकार का प्रयोग हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Simile", "hi": "उपमा"},
+        "b": {"en": "Repetition (of 'no') / Inversion", "hi": "पुनरावृत्ति ('no' की) / व्युत्क्रम (Inversion)"},
+        "c": {"en": "Onomatopoeia", "hi": "ध्वन्यात्मकता"},
+        "d": {"en": "Irony", "hi": "विडंबना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What does 'seal' mean in the line 'A slumber did my spirit seal'?",
+        "hi": "'अ स्लंबर डिड माई स्पिरिट सील' पंक्ति में 'सील' (seal) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "A sea animal", "hi": "एक समुद्री जीव"},
+        "b": {"en": "To close or shut tightly", "hi": "मजबूती से बंद करना या जकड़ देना"},
+        "c": {"en": "To open wide", "hi": "पूरा खोल देना"},
+        "d": {"en": "To paint", "hi": "पेंट करना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Why did the poet NOT have any human fears initially?",
+        "hi": "शुरुआत में कवि को कोई मानवीय डर क्यों नहीं था?"
+      },
+      "options": {
+        "a": {"en": "Because he was a soldier", "hi": "क्योंकि वह एक सैनिक था"},
+        "b": {"en": "Because he never thought his beloved could ever die or be affected by time", "hi": "क्योंकि उसने कभी नहीं सोचा था कि उसकी प्रियतमा मर सकती है या समय से प्रभावित हो सकती है"},
+        "c": {"en": "Because he lived in a castle", "hi": "क्योंकि वह एक किले में रहता था"},
+        "d": {"en": "Because he had no friends", "hi": "क्योंकि उसका कोई दोस्त नहीं था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What does the poem show about William Wordsworth's view of death?",
+        "hi": "यह कविता मृत्यु के प्रति विलियम वर्ड्सवर्थ के किस दृष्टिकोण को दर्शाती है?"
+      },
+      "options": {
+        "a": {"en": "Death is purely frightening and meaningless", "hi": "मृत्यु केवल डरावनी और अर्थहीन है"},
+        "b": {"en": "Through death, humans reunite with the eternal cycle of nature", "hi": "मृत्यु के माध्यम से मनुष्य प्रकृति के शाश्वत चक्र में पुनः मिल जाता है"},
+        "c": {"en": "Death only happens to animals", "hi": "मृत्यु केवल जानवरों की होती है"},
+        "d": {"en": "Death can be avoided by sleeping", "hi": "सोने से मृत्यु से बचा जा सकता है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central theme of 'A Slumber Did My Spirit Seal'?",
+        "hi": "'अ स्लंबर डिड माई स्पिरिट सील' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "The importance of sleeping eight hours a day", "hi": "दिन में आठ घंटे सोने का महत्व"},
+        "b": {"en": "The inevitability of death, grief, and becoming one with nature", "hi": "मृत्यु की अनिवार्यता, शोक और प्रकृति के साथ एकाकार हो जाना"},
+        "c": {"en": "How rocks and trees grow", "hi": "चट्टानें और पेड़ कैसे बढ़ते हैं"},
+        "d": {"en": "The rotation of planets", "hi": "ग्रहों का घूर्णन"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
