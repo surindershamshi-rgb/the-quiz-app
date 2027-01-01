@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 7,
+    "chapter_title": "The Last Leaf",
+    "chapter_title_hindi": "द लास्ट लीफ (आखिरी पत्ता)",
+    "subject": "English (Moments) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Moments_Ch7_TheLastLeaf_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:36:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the plot, characters, themes, and sacrifice in The Last Leaf by O. Henry."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of the story 'The Last Leaf'?",
+        "hi": "'द लास्ट लीफ' कहानी के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Oscar Wilde", "hi": "ऑस्कर वाइल्ड"},
+        "b": {"en": "O. Henry", "hi": "ओ. हेनरी"},
+        "c": {"en": "Harsh Mander", "hi": "हर्ष मंदर"},
+        "d": {"en": "R.K. Laxman", "hi": "आर.के. लक्ष्मण"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Who were the two young artists who shared a small flat?",
+        "hi": "वे दो युवा कलाकार कौन थे जो एक छोटे से फ्लैट में साथ रहती थीं?"
+      },
+      "options": {
+        "a": {"en": "Sue and Johnsy", "hi": "स्यू और जॉन्सी"},
+        "b": {"en": "Margie and Kezia", "hi": "मार्जी और केज़िया"},
+        "c": {"en": "Johnsy and Maria", "hi": "जॉन्सी और मारिया"},
+        "d": {"en": "Sue and Evelyn", "hi": "स्यू और एवलिन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "On which floor of the old house was their flat situated?",
+        "hi": "उनका फ्लैट पुराने घर की किस मंजिल पर स्थित था?"
+      },
+      "options": {
+        "a": {"en": "First storey", "hi": "पहली मंजिल"},
+        "b": {"en": "Second storey", "hi": "दूसरी मंजिल"},
+        "c": {"en": "Third storey", "hi": "तीसरी मंजिल"},
+        "d": {"en": "Ground floor", "hi": "भूतल"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which illness did Johnsy fall seriously ill with in November?",
+        "hi": "नवंबर में जॉन्सी किस गंभीर बीमारी से पीड़ित हो गई थी?"
+      },
+      "options": {
+        "a": {"en": "Malaria", "hi": "मलेरिया"},
+        "b": {"en": "Pneumonia", "hi": "निमोनिया"},
+        "c": {"en": "Typhoid", "hi": "टाइफाइड"},
+        "d": {"en": "Cholera", "hi": "हैजा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What did the doctor tell Sue about Johnsy's condition?",
+        "hi": "डॉक्टर ने स्यू को जॉन्सी की स्थिति के बारे में क्या बताया?"
+      },
+      "options": {
+        "a": {"en": "She would recover in two days", "hi": "वह दो दिन में ठीक हो जाएगी"},
+        "b": {"en": "She had made up her mind that she was not going to get well, so medicines wouldn't help", "hi": "उसने मन बना लिया है कि वह ठीक नहीं होगी, इसलिए दवाइयाँ काम नहीं करेंगी"},
+        "c": {"en": "She needed to be taken to a hill station", "hi": "उसे किसी पहाड़ी स्थान पर ले जाने की जरूरत है"},
+        "d": {"en": "She had only a mild cold", "hi": "उसे केवल हल्की सर्दी है"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Why did Sue bring her drawing-board into Johnsy's room and start painting?",
+        "hi": "स्यू अपना ड्राइंग-बोर्ड जॉन्सी के कमरे में लाकर पेंटिंग क्यों करने लगी?"
+      },
+      "options": {
+        "a": {"en": "There was more light there", "hi": "वहाँ अधिक रोशनी थी"},
+        "b": {"en": "To take Johnsy's mind off her illness", "hi": "जॉन्सी का ध्यान उसकी बीमारी से हटाने के लिए"},
+        "c": {"en": "To sell the painting to the doctor", "hi": "पेंटिंग डॉक्टर को बेचने के लिए"},
+        "d": {"en": "Because her own room was locked", "hi": "क्योंकि उसका अपना कमरा बंद था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What did Sue do while painting to cheer Johnsy up?",
+        "hi": "जॉन्सी का मन बहलाने के लिए पेंटिंग करते समय स्यू ने क्या किया?"
+      },
+      "options": {
+        "a": {"en": "She danced", "hi": "उसने नृत्य किया"},
+        "b": {"en": "She whistled", "hi": "उसने सीटी बजाई"},
+        "c": {"en": "She read a comic book", "hi": "उसने एक कॉमिक बुक पढ़ी"},
+        "d": {"en": "She played the violin", "hi": "उसने वायलिन बजाया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What was Johnsy counting backwards as she looked out of the window?",
+        "hi": "खिड़की से बाहर देखते हुए जॉन्सी क्या उल्टा गिन रही थी?"
+      },
+      "options": {
+        "a": {"en": "The cars on the road", "hi": "सड़क पर चलती गाड़ियाँ"},
+        "b": {"en": "The falling leaves of an old ivy creeper", "hi": "एक पुरानी आइवी बेल से गिरते हुए पत्ते"},
+        "c": {"en": "The birds in the sky", "hi": "आकाश में उड़ते पक्षी"},
+        "d": {"en": "The bricks on the opposite wall", "hi": "सामने की दीवार की ईंटें"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What superstitious belief did Johnsy have about the last leaf on the ivy creeper?",
+        "hi": "आइवी बेल के आखिरी पत्ते को लेकर जॉन्सी का क्या अंधविश्वास था?"
+      },
+      "options": {
+        "a": {"en": "She would win a painting prize", "hi": "वह पेंटिंग प्रतियोगिता जीत जाएगी"},
+        "b": {"en": "She would die when the last leaf fell", "hi": "जब आखिरी पत्ता गिरेगा तो उसकी मृत्यु हो जाएगी"},
+        "c": {"en": "The winter would end immediately", "hi": "सर्दी तुरंत खत्म हो जाएगी"},
+        "d": {"en": "Her friend Sue would leave her", "hi": "उसकी सहेली स्यू उसे छोड़कर चली जाएगी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "How many leaves were left on the ivy creeper when Johnsy told Sue about her fear?",
+        "hi": "जब जॉन्सी ने स्यू को अपने डर के बारे में बताया तो आइवी बेल पर कितने पत्ते बचे थे?"
+      },
+      "options": {
+        "a": {"en": "Twelve", "hi": "बारह"},
+        "b": {"en": "Four", "hi": "चार"},
+        "c": {"en": "One", "hi": "एक"},
+        "d": {"en": "Ten", "hi": "दस"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Why did Sue ask Johnsy not to look out of the window while she finished her painting?",
+        "hi": "स्यू ने जॉन्सी से पेंटिंग पूरी होने तक खिड़की से बाहर न देखने के लिए क्यों कहा?"
+      },
+      "options": {
+        "a": {"en": "Because it was snowing heavily", "hi": "क्योंकि बाहर भारी बर्फबारी हो रही थी"},
+        "b": {"en": "Because she needed the light to finish the painting and sell it for money", "hi": "क्योंकि उसे पेंटिंग पूरी करने के लिए रोशनी चाहिए थी ताकि वह उसे बेचकर पैसे कमा सके"},
+        "c": {"en": "Because Behrman was standing outside", "hi": "क्योंकि बेहरमैन बाहर खड़ा था"},
+        "d": {"en": "Because she was afraid of the dark", "hi": "क्योंकि उसे अंधेरे से डर लगता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Who was Behrman?",
+        "hi": "बेहरमैन कौन था?"
+      },
+      "options": {
+        "a": {"en": "A young doctor", "hi": "एक युवा डॉक्टर"},
+        "b": {"en": "A sixty-year-old painter who lived on the ground floor", "hi": "एक साठ वर्षीय चित्रकार जो भूतल (ग्राउंड फ्लोर) पर रहता था"},
+        "c": {"en": "The owner of the building", "hi": "इमारत का मालिक"},
+        "d": {"en": "Johnsy's uncle", "hi": "जॉन्सी का चाचा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What was Behrman's lifelong dream?",
+        "hi": "बेहरमैन का जीवन भर का सपना क्या था?"
+      },
+      "options": {
+        "a": {"en": "To become a rich landlord", "hi": "एक अमीर मकान मालिक बनना"},
+        "b": {"en": "To paint a masterpiece", "hi": "एक उत्कृष्ट कृति (masterpiece) पेंट करना"},
+        "c": {"en": "To travel around the world", "hi": "दुनिया भर की यात्रा करना"},
+        "d": {"en": "To open an art school", "hi": "एक कला स्कूल खोलना"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Why did Sue go to Behrman's room on the ground floor?",
+        "hi": "स्यू भूतल पर बेहरमैन के कमरे में क्यों गई?"
+      },
+      "options": {
+        "a": {"en": "To borrow some medicine", "hi": "कुछ दवाइयाँ उधार लेने के लिए"},
+        "b": {"en": "To ask him to be a model for her painting and tell him about Johnsy's fancy", "hi": "उसे अपनी पेंटिंग के लिए मॉडल बनने को कहने और जॉन्सी के वहम के बारे में बताने के लिए"},
+        "c": {"en": "To complain about the noise", "hi": "शोर की शिकायत करने के लिए"},
+        "d": {"en": "To ask for money", "hi": "पैसे माँगने के लिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "How did Behrman react when he heard about Johnsy's belief about the leaves?",
+        "hi": "पत्तों के बारे में जॉन्सी के विश्वास को सुनकर बेहरमैन की क्या प्रतिक्रिया थी?"
+      },
+      "options": {
+        "a": {"en": "He agreed with her", "hi": "वह उससे सहमत हो गया"},
+        "b": {"en": "He called it foolish and lamented her silly fancy", "hi": "उसने इसे मूर्खतापूर्ण बताया और उसकी इस अजीब सोच पर अफसोस जताया"},
+        "c": {"en": "He laughed at her", "hi": "वह उस पर हँसने लगा"},
+        "d": {"en": "He refused to come upstairs", "hi": "उसने ऊपर आने से मना कर दिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What was the weather like on the night when Johnsy expected the last leaf to fall?",
+        "hi": "जिस रात जॉन्सी को आखिरी पत्ता गिरने की आशंका थी, उस रात मौसम कैसा था?"
+      },
+      "options": {
+        "a": {"en": "Calm and starry", "hi": "शांत और तारों भरा"},
+        "b": {"en": "Heavy rain and an icy-cold wind blowing fiercely", "hi": "तेज़ बारिश और बर्फीली ठंडी हवा ज़ोर से चल रही थी"},
+        "c": {"en": "Warm and pleasant", "hi": "गर्म और सुहावना"},
+        "d": {"en": "Thick fog with no wind", "hi": "घना कोहरा और कोई हवा नहीं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What did Johnsy ask Sue to do the next morning as soon as she woke up?",
+        "hi": "अगली सुबह जागते ही जॉन्सी ने स्यू से क्या करने को कहा?"
+      },
+      "options": {
+        "a": {"en": "Bring her some hot soup", "hi": "उसके लिए थोड़ा गर्म सूप लाने को"},
+        "b": {"en": "Draw the curtains aside so she could see the ivy creeper", "hi": "पर्दे हटाने को ताकि वह आइवी बेल देख सके"},
+        "c": {"en": "Call the doctor immediately", "hi": "तुरंत डॉक्टर को बुलाने को"},
+        "d": {"en": "Give her a mirror", "hi": "उसे एक दर्पण देने को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What surprised both Sue and Johnsy when they looked out of the window the next morning?",
+        "hi": "अगली सुबह खिड़की से बाहर देखने पर स्यू और जॉन्सी दोनों को क्या देखकर आश्चर्य हुआ?"
+      },
+      "options": {
+        "a": {"en": "All the leaves had fallen", "hi": "सभी पत्ते गिर चुके थे"},
+        "b": {"en": "The last leaf was still clinging to the creeper despite the fierce storm", "hi": "भयानक तूफान के बावजूद आखिरी पत्ता अभी भी बेल पर टिका हुआ था"},
+        "c": {"en": "The creeper had turned bright red", "hi": "बेल चमकीले लाल रंग की हो गई थी"},
+        "d": {"en": "A bird had built a nest on the wall", "hi": "एक पक्षी ने दीवार पर घोंसला बना लिया था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What color was the last leaf that remained on the creeper?",
+        "hi": "बेल पर बचे हुए आखिरी पत्ते का रंग कैसा था?"
+      },
+      "options": {
+        "a": {"en": "Completely brown and dry", "hi": "पूरी तरह भूरा और सूखा"},
+        "b": {"en": "Still green and healthy near the stem, with a yellow tint at the edges", "hi": "डंडी के पास अभी भी हरा और स्वस्थ, किनारों पर हल्का पीलापन"},
+        "c": {"en": "Bright blue", "hi": "चमकीला नीला"},
+        "d": {"en": "Pure white", "hi": "शुद्ध सफेद"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What lesson did Johnsy learn from the last leaf?",
+        "hi": "जॉन्सी ने आखिरी पत्ते से क्या सबक सीखा?"
+      },
+      "options": {
+        "a": {"en": "That leaves never fall in November", "hi": "कि नवंबर में पत्ते कभी नहीं गिरते"},
+        "b": {"en": "That it is a sin to want to die, and she had been wicked and depressed", "hi": "कि मरने की इच्छा करना पाप है, और वह बहुत निराश व गलत सोच रही थी"},
+        "c": {"en": "That painting is very hard", "hi": "कि पेंटिंग करना बहुत कठिन है"},
+        "d": {"en": "That storms are harmless", "hi": "कि तूफान हानिरहित होते हैं"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What did Johnsy ask Sue for after regaining her will to live?",
+        "hi": "जीने की इच्छा वापस पाने के बाद जॉन्सी ने स्यू से क्या माँगा?"
+      },
+      "options": {
+        "a": {"en": "A new dress", "hi": "एक नई ड्रेस"},
+        "b": {"en": "Some hot soup and a mirror", "hi": "थोड़ा गर्म सूप और एक दर्पण"},
+        "c": {"en": "Her painting brushes", "hi": "उसके पेंटिंग ब्रश"},
+        "d": {"en": "A book to read", "hi": "पढ़ने के लिए एक किताब"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What news did the doctor share about Behrman the next afternoon?",
+        "hi": "अगली दोपहर डॉक्टर ने बेहरमैन के बारे में क्या समाचार दिया?"
+      },
+      "options": {
+        "a": {"en": "He had sold a painting for a million dollars", "hi": "उसने एक पेंटिंग दस लाख डॉलर में बेच दी थी"},
+        "b": {"en": "He had caught pneumonia and there was no hope for him", "hi": "उसे निमोनिया हो गया था और उसके बचने की कोई उम्मीद नहीं थी"},
+        "c": {"en": "He had moved to another city", "hi": "वह दूसरे शहर चला गया था"},
+        "d": {"en": "He was coming upstairs for tea", "hi": "वह चाय के लिए ऊपर आ रहा था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Who found Behrman lying on his bed, shivering with wet clothes and shoes?",
+        "hi": "बेहरमैन को उसके बिस्तर पर भीगे कपड़ों और जूतों में काँपते हुए किसने पाया था?"
+      },
+      "options": {
+        "a": {"en": "Sue", "hi": "स्यू ने"},
+        "b": {"en": "The janitor", "hi": "चौकीदार (janitor) ने"},
+        "c": {"en": "The doctor", "hi": "डॉक्टर ने"},
+        "d": {"en": "A policeman", "hi": "एक पुलिस वाले ने"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What objects were found near Behrman's bed when the janitor discovered him?",
+        "hi": "जब चौकीदार ने बेहरमैन को देखा तो उसके बिस्तर के पास क्या वस्तुएँ मिलीं?"
+      },
+      "options": {
+        "a": {"en": "A suitcase and a hat", "hi": "एक सूटकेस और एक टोपी"},
+        "b": {"en": "A ladder, a lighted lantern, some brushes, and green and yellow paints", "hi": "एक सीढ़ी, एक जलती लालटेन, कुछ ब्रश और हरे व पीले रंग"},
+        "c": {"en": "A thermometer and medicines", "hi": "एक थर्मामीटर और दवाइयाँ"},
+        "d": {"en": "A basket of fruits", "hi": "फलों की एक टोकरी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What was the truth about the last leaf on the wall?",
+        "hi": "दीवार पर मौजूद आखिरी पत्ते की सच्चाई क्या थी?"
+      },
+      "options": {
+        "a": {"en": "It was glued to the wall by Sue", "hi": "उसे स्यू ने दीवार पर चिपकाया था"},
+        "b": {"en": "It was painted on the wall by Behrman during the stormy night", "hi": "उसे बेहरमैन ने तूफानी रात में दीवार पर पेंट किया था"},
+        "c": {"en": "It was a plastic leaf", "hi": "वह एक प्लास्टिक का पत्ता था"},
+        "d": {"en": "It was a real leaf that somehow survived", "hi": "वह एक असली पत्ता था जो किसी तरह बच गया था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Why did the last leaf never flutter or move when the wind blew?",
+        "hi": "तेज़ हवा चलने पर भी आखिरी पत्ता कभी हिला या फड़फड़ाया क्यों नहीं?"
+      },
+      "options": {
+        "a": {"en": "It was very heavy", "hi": "वह बहुत भारी था"},
+        "b": {"en": "Because it was not a real leaf, but a painting on the wall", "hi": "क्योंकि वह असली पत्ता नहीं था, बल्कि दीवार पर बनाई गई एक पेंटिंग थी"},
+        "c": {"en": "It was tied with a wire", "hi": "वह तार से बँधा हुआ था"},
+        "d": {"en": "The wall blocked the wind", "hi": "दीवार ने हवा को रोक रखा था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What happened to Behrman at the end of the story?",
+        "hi": "कहानी के अंत में बेहरमैन के साथ क्या हुआ?"
+      },
+      "options": {
+        "a": {"en": "He recovered completely", "hi": "वह पूरी तरह ठीक हो गया"},
+        "b": {"en": "He died of pneumonia after sacrificing his life to save Johnsy", "hi": "जॉन्सी की जान बचाने के लिए अपना जीवन बलिदान करने के बाद निमोनिया से उसकी मृत्यु हो गई"},
+        "c": {"en": "He opened a gallery", "hi": "उसने एक गैलरी खोली"},
+        "d": {"en": "He left the flat", "hi": "वह फ्लैट छोड़कर चला गया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "What did Sue call Behrman's painting of the last leaf?",
+        "hi": "स्यू ने बेहरमैन द्वारा बनाए गए आखिरी पत्ते की पेंटिंग को क्या कहा?"
+      },
+      "options": {
+        "a": {"en": "A simple sketch", "hi": "एक साधारण स्केच"},
+        "b": {"en": "Behrman's masterpiece", "hi": "बेहरमैन की उत्कृष्ट कृति (masterpiece)"},
+        "c": {"en": "A childish trick", "hi": "एक बचकानी चाल"},
+        "d": {"en": "A waste of paint", "hi": "रंग की बर्बादी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What had Johnsy hoped to paint someday in her career?",
+        "hi": "जॉन्सी को अपने करियर में किसी दिन क्या पेंट करने की उम्मीद थी?"
+      },
+      "options": {
+        "a": {"en": "The Himalayas", "hi": "हिमालय"},
+        "b": {"en": "The Bay of Naples", "hi": "नेपल्स की खाड़ी (Bay of Naples)"},
+        "c": {"en": "The Eiffel Tower", "hi": "एफिल टावर"},
+        "d": {"en": "An ivy creeper", "hi": "एक आइवी बेल"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central theme of 'The Last Leaf'?",
+        "hi": "'द लास्ट लीफ' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "The danger of winter storms", "hi": "सर्दियों के तूफानों का खतरा"},
+        "b": {"en": "Hope, true friendship, and selfless sacrifice", "hi": "आशा, सच्ची मित्रता और निस्वार्थ बलिदान"},
+        "c": {"en": "How to cure pneumonia", "hi": "निमोनिया का इलाज कैसे करें"},
+        "d": {"en": "The value of expensive art", "hi": "महंगी कला का मूल्य"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
