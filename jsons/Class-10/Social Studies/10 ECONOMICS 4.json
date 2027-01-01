@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "chapter_title": "Globalisation and the Indian Economy",
+    "chapter_title_hindi": "वैश्वीकरण और भारतीय अर्थव्यवस्था",
+    "subject": "Economics (Understanding Economic Development) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Economics_Ch4_Globalisation_and_the_Indian_Economy_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:29:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering MNCs, foreign investment, foreign trade, globalisation, enabling technology, liberalisation (1991), WTO, SEZs, and fair globalisation."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "What is a Multinational Corporation (MNC)?",
+        "hi": "बहुराष्ट्रीय कंपनी (MNC) क्या होती है?"
+      },
+      "options": {
+        "a": {"en": "A company that owns or controls production in more than one nation", "hi": "एक कंपनी जो एक से अधिक देशों में उत्पादन पर नियंत्रण अथवा स्वामित्व रखती है"},
+        "b": {"en": "A company that operates only inside one village", "hi": "केवल एक गाँव के भीतर काम करने वाली कंपनी"},
+        "c": {"en": "A government department that collects taxes", "hi": "कर वसूलने वाला सरकारी विभाग"},
+        "d": {"en": "A cooperative bank run by farmers", "hi": "किसानों द्वारा संचालित सहकारी बैंक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Money spent by MNCs to buy assets such as land, building, machines, and other equipment is called...",
+        "hi": "भूमि, भवन, मशीन और अन्य उपकरणों जैसी परिसंपत्तियों की खरीद में MNC द्वारा व्यय की गई मुद्रा को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Foreign investment", "hi": "विदेशी निवेश"},
+        "b": {"en": "Domestic tax", "hi": "घरेलू कर"},
+        "c": {"en": "Subsidy", "hi": "सब्सिडी"},
+        "d": {"en": "Barter exchange", "hi": "वस्तु-विनिमय"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What is the most common route for MNC investments in a country like India?",
+        "hi": "भारत जैसे देश में MNC निवेश का सबसे आम मार्ग क्या है?"
+      },
+      "options": {
+        "a": {"en": "Buying up local companies and then expanding production", "hi": "स्थानीय कंपनियों को खरीदना और फिर उत्पादन का विस्तार करना"},
+        "b": {"en": "Banning local banks", "hi": "स्थानीय बैंकों पर प्रतिबंध लगाना"},
+        "c": {"en": "Stopping all exports", "hi": "सभी निर्यात रोक देना"},
+        "d": {"en": "Closing down highways", "hi": "राजमार्ग बंद करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which Indian company was bought over by the large American MNC Cargill Foods?",
+        "hi": "किस भारतीय कंपनी को बड़ी अमेरिकी MNC कारगिल फूड्स ने खरीद लिया था?"
+      },
+      "options": {
+        "a": {"en": "Parakh Foods", "hi": "परख फूड्स"},
+        "b": {"en": "Amul Dairy", "hi": "अमूल डेयरी"},
+        "c": {"en": "BHEL", "hi": "BHEL"},
+        "d": {"en": "Tata Steel", "hi": "टाटा स्टील"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which American automobile MNC came to India in 1995 and set up a large plant near Chennai in collaboration with Mahindra and Mahindra?",
+        "hi": "कौन सी अमेरिकी ऑटोमोबाइल MNC 1995 में भारत आई और महिंद्रा एंड महिंद्रा के सहयोग से चेन्नई के पास एक बड़ा संयंत्र स्थापित किया?"
+      },
+      "options": {
+        "a": {"en": "Ford Motors", "hi": "फोर्ड मोटर्स"},
+        "b": {"en": "Tesla", "hi": "टेस्ला"},
+        "c": {"en": "Boeing", "hi": "बोइंग"},
+        "d": {"en": "Volkswagen", "hi": "वोक्सवैगन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What is the process of rapid integration or interconnection between countries called?",
+        "hi": "विभिन्न देशों के बीच परस्पर संबंध और तीव्र एकीकरण की प्रक्रिया को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Globalisation", "hi": "वैश्वीकरण"},
+        "b": {"en": "Nationalisation", "hi": "राष्ट्रीयकरण"},
+        "c": {"en": "Colonisation", "hi": "उपनिवेशीकरण"},
+        "d": {"en": "Privatisation", "hi": "निजीकरण"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Which two major factors have stimulated the globalisation process in recent decades?",
+        "hi": "हाल के दशकों में किन दो प्रमुख कारकों ने वैश्वीकरण की प्रक्रिया को उत्प्रेरित किया है?"
+      },
+      "options": {
+        "a": {"en": "Rapid improvement in technology (transport & IT) and liberalisation of foreign trade/investment", "hi": "प्रौद्योगिकी (परिवहन और आईटी) में तीव्र उन्नति तथा विदेशी व्यापार व निवेश का उदारीकरण"},
+        "b": {"en": "High import taxes and banning internet", "hi": "उच्च आयात कर और इंटरनेट पर प्रतिबंध"},
+        "c": {"en": "Closure of ports and airports", "hi": "बंदरगाहों और हवाई अड्डों को बंद करना"},
+        "d": {"en": "Stopping international flights", "hi": "अंतर्राष्ट्रीय उड़ानें रोकना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What is an example of a 'trade barrier'?",
+        "hi": "'व्यापार अवरोधक' (Trade barrier) का उदाहरण क्या है?"
+      },
+      "options": {
+        "a": {"en": "Tax on imports (customs duty) and quotas", "hi": "आयात पर कर (सीमा शुल्क) और कोटा"},
+        "b": {"en": "Building a highway", "hi": "राजमार्ग का निर्माण"},
+        "c": {"en": "Using the internet", "hi": "इंटरनेट का उपयोग"},
+        "d": {"en": "Sending an email", "hi": "ईमेल भेजना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Why did the Indian government put barriers to foreign trade and foreign investment after Independence?",
+        "hi": "स्वतंत्रता के बाद भारत सरकार ने विदेशी व्यापार और विदेशी निवेश पर अवरोधक क्यों लगाए थे?"
+      },
+      "options": {
+        "a": {"en": "To protect domestic producers from foreign competition", "hi": "विदेशी प्रतिस्पर्धा से देश के उत्पादकों का संरक्षण करने के लिए"},
+        "b": {"en": "To stop Indians from manufacturing goods", "hi": "भारतीयों को वस्तुएँ बनाने से रोकने के लिए"},
+        "c": {"en": "Because ports were not invented yet", "hi": "क्योंकि तब तक बंदरगाहों का आविष्कार नहीं हुआ था"},
+        "d": {"en": "To eliminate agriculture", "hi": "कृषि को समाप्त करने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "In which year did India introduce major economic reforms to remove trade barriers and liberalise the economy?",
+        "hi": "भारत ने व्यापार अवरोधकों को हटाने और अर्थव्यवस्था के उदारीकरण के लिए प्रमुख आर्थिक सुधार किस वर्ष शुरू किए?"
+      },
+      "options": {
+        "a": {"en": "1991", "hi": "1991"},
+        "b": {"en": "1947", "hi": "1947"},
+        "c": {"en": "1965", "hi": "1965"},
+        "d": {"en": "2010", "hi": "2010"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What is 'Liberalisation'?",
+        "hi": "'उदारीकरण' (Liberalisation) क्या है?"
+      },
+      "options": {
+        "a": {"en": "Removing barriers or restrictions set by the government on foreign trade and investment", "hi": "सरकार द्वारा विदेशी व्यापार और निवेश पर लगाए गए अवरोधों अथवा प्रतिबंधों को हटाना"},
+        "b": {"en": "Increasing import taxes to 200%", "hi": "आयात कर को बढ़ाकर 200% करना"},
+        "c": {"en": "Closing down private factories", "hi": "निजी कारखानों को बंद करना"},
+        "d": {"en": "Banning all foreign companies", "hi": "सभी विदेशी कंपनियों पर प्रतिबंध लगाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What is the full form of WTO?",
+        "hi": "WTO का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "World Trade Organisation", "hi": "विश्व व्यापार संगठन"},
+        "b": {"en": "World Transport Office", "hi": "विश्व परिवहन कार्यालय"},
+        "c": {"en": "World Tourism Organisation", "hi": "विश्व पर्यटन संगठन"},
+        "d": {"en": "World Tax Office", "hi": "विश्व कर कार्यालय"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What is the stated aim of the World Trade Organisation (WTO)?",
+        "hi": "विश्व व्यापार संगठन (WTO) का घोषित उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {"en": "To liberalise international trade and establish rules regarding international trade", "hi": "अंतर्राष्ट्रीय व्यापार को उदार बनाना और इससे संबंधित नियम निर्धारित करना"},
+        "b": {"en": "To stop all trade between countries", "hi": "देशों के बीच सभी व्यापार को रोकना"},
+        "c": {"en": "To build dams in developing countries", "hi": "विकासशील देशों में बाँध बनाना"},
+        "d": {"en": "To issue paper currency notes", "hi": "कागज के करेंसी नोट जारी करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What is a common criticism of the WTO in NCERT Class 10 Economics?",
+        "hi": "NCERT कक्षा 10 अर्थशास्त्र में WTO की एक आम आलोचना क्या है?"
+      },
+      "options": {
+        "a": {"en": "Developed countries have unfairly retained trade barriers while forcing developing countries to remove theirs", "hi": "विकसित देशों ने अनुचित ढंग से व्यापार अवरोधकों को बरकरार रखा है जबकि विकासशील देशों को अपने अवरोधक हटाने पर मजबूर किया है"},
+        "b": {"en": "Developing countries charge zero taxes on exports", "hi": "विकासशील देश निर्यात पर शून्य कर लगाते हैं"},
+        "c": {"en": "WTO has banned mobile phones", "hi": "WTO ने मोबाइल फोन पर प्रतिबंध लगा दिया है"},
+        "d": {"en": "WTO only governs local village markets", "hi": "WTO केवल स्थानीय ग्रामीण बाजारों को नियंत्रित करता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What are Special Economic Zones (SEZs)?",
+        "hi": "विशेष आर्थिक क्षेत्र (SEZs) क्या होते हैं?"
+      },
+      "options": {
+        "a": {"en": "Industrial zones set up by governments with world-class facilities and initial tax exemptions to attract foreign investment", "hi": "विदेशी निवेश आकर्षित करने के लिए विश्व स्तरीय सुविधाओं और प्रारंभिक कर छूट के साथ सरकार द्वारा स्थापित औद्योगिक क्षेत्र"},
+        "b": {"en": "Protected national parks for wildlife", "hi": "वन्यजीवों के लिए संरक्षित राष्ट्रीय उद्यान"},
+        "c": {"en": "Areas where foreign trade is completely illegal", "hi": "ऐसे क्षेत्र जहाँ विदेशी व्यापार पूरी तरह अवैध है"},
+        "d": {"en": "Residential colonies exclusively for retired teachers", "hi": "केवल सेवानिवृत्त शिक्षकों के लिए आवासीय कॉलोनियाँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which Indian companies have emerged as multinational companies themselves due to globalisation?",
+        "hi": "वैश्वीकरण के कारण कौन सी भारतीय कंपनियाँ स्वयं बहुराष्ट्रीय कंपनियों (MNCs) के रूप में उभरी हैं?"
+      },
+      "options": {
+        "a": {"en": "Tata Motors, Infosys, Ranbaxy, Asian Paints, and Sundaram Fasteners", "hi": "टाटा मोटर्स, इंफोसिस, रैनबैक्सी, एशियन पेंट्स और सुंदरम फास्टनर्स"},
+        "b": {"en": "Only local village kirana stores", "hi": "केवल स्थानीय ग्रामीण किराना दुकानें"},
+        "c": {"en": "Only municipal water boards", "hi": "केवल नगरपालिका जल बोर्ड"},
+        "d": {"en": "Only district post offices", "hi": "केवल जिला डाकघर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which sector of the Indian economy has benefited the most from IT and telecommunication-led globalisation?",
+        "hi": "आईटी और दूरसंचार आधारित वैश्वीकरण से भारतीय अर्थव्यवस्था के किस क्षेत्रक को सबसे अधिक लाभ हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Service sector (especially IT, call centres, and BPOs)", "hi": "सेवा क्षेत्रक (विशेष रूप से आईटी, कॉल सेंटर और BPO)"},
+        "b": {"en": "Small toy-making cottage units", "hi": "छोटी खिलौना बनाने वाली कुटीर इकाइयाँ"},
+        "c": {"en": "Subsistence farming", "hi": "जीविका निर्वाह कृषि"},
+        "d": {"en": "Handloom weaving in remote villages", "hi": "दूरदराज के गाँवों में हथकरघा बुनाई"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which small-scale producers in India have been hit hard by competition from cheaper foreign imports?",
+        "hi": "सस्ते विदेशी आयात की प्रतिस्पर्धा से भारत में किन छोटे उत्पादकों को भारी नुकसान हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Batteries, capacitors, plastics, toys, tyres, dairy products, and vegetable oil manufacturers", "hi": "बैटरी, कैपेसिटर, प्लास्टिक, खिलौने, टायर, डेयरी उत्पाद और वनस्पति तेल निर्माता"},
+        "b": {"en": "Software exporting giants", "hi": "सॉफ्टवेयर निर्यात करने वाली बड़ी कंपनियाँ"},
+        "c": {"en": "International airlines", "hi": "अंतर्राष्ट्रीय एयरलाइंस"},
+        "d": {"en": "Telecom network owners", "hi": "दूरसंचार नेटवर्क मालिक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "How has globalisation affected the job security of many workers in export-oriented industries like garments?",
+        "hi": "परिधान जैसे निर्यातोन्मुखी उद्योगों में कई श्रमिकों की नौकरी की सुरक्षा पर वैश्वीकरण का क्या प्रभाव पड़ा है?"
+      },
+      "options": {
+        "a": {"en": "Employers increasingly hire workers flexibly on a temporary basis to cut labour costs", "hi": "श्रम लागत कम करने के लिए नियोक्ता तेजी से अस्थायी आधार पर श्रमिकों को काम पर रखते हैं"},
+        "b": {"en": "Every worker gets a guaranteed lifetime pension", "hi": "हर श्रमिक को आजीवन गारंटीकृत पेंशन मिलती है"},
+        "c": {"en": "Working hours are reduced to 2 hours a day", "hi": "काम के घंटे घटकर दिन में 2 घंटे हो गए हैं"},
+        "d": {"en": "Wages doubled immediately across all factories", "hi": "सभी कारखानों में मजदूरी तुरंत दोगुनी हो गई"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What is meant by 'Fair Globalisation'?",
+        "hi": "'न्यायसंगत वैश्वीकरण' (Fair Globalisation) से क्या तात्पर्य है?"
+      },
+      "options": {
+        "a": {"en": "Globalisation that creates opportunities for all and ensures that its benefits are shared more equitably", "hi": "ऐसा वैश्वीकरण जो सभी के लिए अवसर सृजित करे और यह सुनिश्चित करे कि इसके लाभों का समान वितरण हो"},
+        "b": {"en": "Globalisation that benefits only the richest 1%", "hi": "ऐसा वैश्वीकरण जो केवल सबसे अमीर 1% को लाभ दे"},
+        "c": {"en": "Banning all labour laws", "hi": "सभी श्रम कानूनों पर प्रतिबंध लगाना"},
+        "d": {"en": "Eliminating small farmers completely", "hi": "छोटे किसानों को पूरी तरह समाप्त करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "How can the government make globalisation fairer for workers and small producers?",
+        "hi": "सरकार श्रमिकों और छोटे उत्पादकों के लिए वैश्वीकरण को अधिक न्यायसंगत कैसे बना सकती है?"
+      },
+      "options": {
+        "a": {"en": "By properly implementing labour laws, supporting small producers to improve performance, and negotiating fairer rules at the WTO", "hi": "श्रम कानूनों का सही कार्यान्वयन करके, छोटे उत्पादकों की मदद करके और WTO में न्यायसंगत नियमों के लिए बातचीत करके"},
+        "b": {"en": "By removing all rights of factory workers", "hi": "कारखाना श्रमिकों के सभी अधिकार समाप्त करके"},
+        "c": {"en": "By banning domestic education", "hi": "घरेलू शिक्षा पर प्रतिबंध लगाकर"},
+        "d": {"en": "By ignoring unfair subsidies by rich nations", "hi": "अमीर देशों की अनुचित सब्सिडी की अनदेखी करके"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which function does 'foreign trade' perform for producers and consumers?",
+        "hi": "'विदेशी व्यापार' उत्पादकों और उपभोक्ताओं के लिए कौन सा कार्य करता है?"
+      },
+      "options": {
+        "a": {"en": "It connects markets across countries, giving producers wider markets and consumers a greater choice of goods", "hi": "यह देशों के बाजारों को जोड़ता है, जिससे उत्पादकों को बड़ा बाजार और उपभोक्ताओं को वस्तुओं के अधिक विकल्प मिलते हैं"},
+        "b": {"en": "It stops consumers from comparing prices", "hi": "यह उपभोक्ताओं को कीमतों की तुलना करने से रोकता है"},
+        "c": {"en": "It forces every country to produce only one crop", "hi": "यह हर देश को केवल एक फसल उगाने पर मजबूर करता है"},
+        "d": {"en": "It eliminates all competition", "hi": "यह सभी प्रतिस्पर्धा समाप्त कर देता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What is the role of 'containers' in international transport technology?",
+        "hi": "अंतर्राष्ट्रीय परिवहन प्रौद्योगिकी में 'कंटेनरों' की क्या भूमिका है?"
+      },
+      "options": {
+        "a": {"en": "They enable goods to be loaded intact onto ships, railways, planes, and trucks, greatly reducing port handling costs and delivery time", "hi": "इनसे माल को बिना क्षति पहुँचाए जहाजों, रेलों, विमानों और ट्रकों पर लादा जा सकता है, जिससे लागत और समय में बड़ी कमी आई है"},
+        "b": {"en": "They are used only to store drinking water", "hi": "इनका उपयोग केवल पीने का पानी रखने में होता है"},
+        "c": {"en": "They slow down shipping speed", "hi": "ये जहाजों की गति को धीमा कर देते हैं"},
+        "d": {"en": "They prevent goods from being exported", "hi": "ये वस्तुओं के निर्यात को रोकते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Before MNCs set up production in a country, what key factors do they typically look for?",
+        "hi": "किसी देश में उत्पादन स्थापित करने से पहले MNC सामान्यतः किन प्रमुख कारकों को देखती हैं?"
+      },
+      "options": {
+        "a": {"en": "Closeness to markets, availability of skilled and unskilled labour at low costs, and favourable government policies", "hi": "बाजारों की निकटता, कम लागत पर कुशल और अकुशल श्रम की उपलब्धता तथा अनुकूल सरकारी नीतियाँ"},
+        "b": {"en": "Lack of electricity and poor roads", "hi": "बिजली की कमी और खराब सड़कें"},
+        "c": {"en": "Extremely high taxes on factories", "hi": "कारखानों पर अत्यधिक उच्च कर"},
+        "d": {"en": "Absence of consumers", "hi": "उपभोक्ताओं की अनुपस्थिति"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What is the difference between 'investment' and 'foreign investment'?",
+        "hi": "'निवेश' और 'विदेशी निवेश' में क्या अंतर है?"
+      },
+      "options": {
+        "a": {"en": "Investment made by MNCs from other countries is called foreign investment", "hi": "अन्य देशों की MNCs द्वारा किया गया निवेश विदेशी निवेश कहलाता है"},
+        "b": {"en": "Foreign investment can only be made by farmers", "hi": "विदेशी निवेश केवल किसान कर सकते हैं"},
+        "c": {"en": "There is no difference between them", "hi": "दोनों में कोई अंतर नहीं है"},
+        "d": {"en": "Investment never uses money", "hi": "निवेश में कभी धन का उपयोग नहीं होता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Which Indian consumer group has benefited significantly from globalisation through greater choice, improved quality, and lower prices?",
+        "hi": "अधिक विकल्प, बेहतर गुणवत्ता और कम कीमतों के माध्यम से किस भारतीय उपभोक्ता वर्ग को वैश्वीकरण से काफी लाभ हुआ है?"
+      },
+      "options": {
+        "a": {"en": "Well-off sections in urban areas", "hi": "शहरी क्षेत्रों के संपन्न वर्ग"},
+        "b": {"en": "Only landless forest dwellers", "hi": "केवल भूमिहीन वनवासी"},
+        "c": {"en": "Only unpaid domestic workers", "hi": "केवल अवैतनिक घरेलू श्रमिक"},
+        "d": {"en": "No consumers in India benefited", "hi": "भारत में किसी उपभोक्ता को लाभ नहीं हुआ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which example in NCERT illustrates how Chinese toys affected the Indian market?",
+        "hi": "NCERT में कौन सा उदाहरण दर्शाता है कि चीनी खिलौनों ने भारतीय बाजार को कैसे प्रभावित किया?"
+      },
+      "options": {
+        "a": {"en": "Cheaper Chinese toys with new designs replaced many Indian toys within a year, hurting Indian toy makers", "hi": "नए डिजाइन वाले सस्ते चीनी खिलौनों ने एक साल के भीतर कई भारतीय खिलौनों की जगह ले ली, जिससे भारतीय खिलौना निर्माताओं को नुकसान हुआ"},
+        "b": {"en": "Indian toys became ten times cheaper than Chinese toys", "hi": "भारतीय खिलौने चीनी खिलौनों से दस गुना सस्ते हो गए"},
+        "c": {"en": "China stopped making plastic toys", "hi": "चीन ने प्लास्टिक के खिलौने बनाना बंद कर दिया"},
+        "d": {"en": "Indian buyers refused to buy affordable toys", "hi": "भारतीय खरीदारों ने सस्ते खिलौने खरीदने से इनकार कर दिया"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "How did Indian consumers benefit from the competition between Chinese and Indian toys?",
+        "hi": "चीनी और भारतीय खिलौनों की प्रतिस्पर्धा से भारतीय उपभोक्ताओं को क्या लाभ हुआ?"
+      },
+      "options": {
+        "a": {"en": "They got more choice at cheaper prices", "hi": "उन्हें सस्ती कीमतों पर अधिक विकल्प मिले"},
+        "b": {"en": "They had to pay higher prices", "hi": "उन्हें अधिक कीमत चुकानी पड़ी"},
+        "c": {"en": "No toys were sold in markets", "hi": "बाजार में कोई खिलौना नहीं बिका"},
+        "d": {"en": "Only wooden blocks remained legal", "hi": "केवल लकड़ी के ब्लॉक वैध रहे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which telecommunication and IT tools have enabled services like designing magazines or running call centres from India for clients in London or the USA?",
+        "hi": "किन दूरसंचार और आईटी साधनों ने भारत से लंदन या अमेरिका के ग्राहकों के लिए पत्रिका डिजाइन करने या कॉल सेंटर चलाने जैसी सेवाओं को संभव बनाया है?"
+      },
+      "options": {
+        "a": {"en": "Computers, Internet, e-mail, voice-mail, and satellite communication", "hi": "कंप्यूटर, इंटरनेट, ई-मेल, वॉयस-मेल और उपग्रह संचार"},
+        "b": {"en": "Bullock carts and pigeons", "hi": "बैलगाड़ी और कबूतर"},
+        "c": {"en": "Steam locomotives only", "hi": "केवल भाप के इंजन"},
+        "d": {"en": "Handwritten palm-leaf scrolls", "hi": "हाथ से लिखे ताड़पत्र"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Why did the government also allow 'flexibility in labour laws' in recent years to attract foreign investment?",
+        "hi": "विदेशी निवेश आकर्षित करने के लिए सरकार ने हाल के वर्षों में 'श्रम कानूनों में लचीलेपन' की अनुमति क्यों दी?"
+      },
+      "options": {
+        "a": {"en": "To allow companies to hire workers for short periods during intense work pressure and lower labour costs", "hi": "ताकि कंपनियाँ अधिक काम के दबाव में कम अवधि के लिए श्रमिक रख सकें और श्रम लागत कम कर सकें"},
+        "b": {"en": "To double mandatory paid holidays", "hi": "अनिवार्य सवैतनिक अवकाश दोगुना करने के लिए"},
+        "c": {"en": "To stop MNCs from entering SEZs", "hi": "MNCs को SEZs में आने से रोकने के लिए"},
+        "d": {"en": "To ban export factories", "hi": "निर्यात कारखानों पर प्रतिबंध लगाने के लिए"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
