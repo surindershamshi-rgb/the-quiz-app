@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 6,
+    "chapter_title": "Manufacturing Industries",
+    "chapter_title_hindi": "विनिर्माण उद्योग",
+    "subject": "Geography (Contemporary India - II) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Geography_Ch6_Manufacturing_Industries_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T13:59:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering classification of industries, agro-based and mineral-based industries, industrial pollution, and NTPC environmental practices."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Production of goods in large quantities after processing from raw materials to more valuable products is called...",
+        "hi": "कच्चे माल को मूल्यवान उत्पाद में परिवर्तित कर अधिक मात्रा में वस्तुओं के उत्पादन को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Agriculture", "hi": "कृषि"},
+        "b": {"en": "Manufacturing", "hi": "विनिर्माण"},
+        "c": {"en": "Mining", "hi": "खनन"},
+        "d": {"en": "Fishing", "hi": "मत्स्य पालन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Manufacturing industries fall under which sector of the economy?",
+        "hi": "विनिर्माण उद्योग अर्थव्यवस्था के किस क्षेत्रक के अंतर्गत आते हैं?"
+      },
+      "options": {
+        "a": {"en": "Primary sector", "hi": "प्राथमिक क्षेत्रक"},
+        "b": {"en": "Secondary sector", "hi": "द्वितीयक क्षेत्रक"},
+        "c": {"en": "Tertiary sector", "hi": "तृतीयक क्षेत्रक"},
+        "d": {"en": "Quaternary sector", "hi": "चतुर्थक क्षेत्रक"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Which of the following is an agro-based industry?",
+        "hi": "निम्नलिखित में से कौन सा एक कृषि आधारित उद्योग है?"
+      },
+      "options": {
+        "a": {"en": "Iron and steel", "hi": "लोहा और इस्पात"},
+        "b": {"en": "Cotton textile", "hi": "सूती वस्त्र"},
+        "c": {"en": "Cement", "hi": "सीमेंट"},
+        "d": {"en": "Aluminium smelting", "hi": "एल्युमिनियम प्रगलन"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which industry is the only one in India that is self-reliant and complete in the value chain?",
+        "hi": "भारत में कौन सा उद्योग मूल्य श्रृंखला में आत्मनिर्भर और पूर्ण है?"
+      },
+      "options": {
+        "a": {"en": "Sugar industry", "hi": "चीनी उद्योग"},
+        "b": {"en": "Textile industry", "hi": "वस्त्र उद्योग"},
+        "c": {"en": "Paper industry", "hi": "कागज उद्योग"},
+        "d": {"en": "Jute industry", "hi": "पटसन उद्योग"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Where was the first successful cotton textile mill established in India in 1854?",
+        "hi": "1854 में भारत में पहली सफल सूती वस्त्र मिल कहाँ स्थापित की गई थी?"
+      },
+      "options": {
+        "a": {"en": "Kolkata", "hi": "कोलकाता"},
+        "b": {"en": "Mumbai", "hi": "मुंबई"},
+        "c": {"en": "Ahmedabad", "hi": "अहमदाबाद"},
+        "d": {"en": "Surat", "hi": "सूरत"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Which two states historically had the highest concentration of the cotton textile industry?",
+        "hi": "ऐतिहासिक रूप से किन दो राज्यों में सूती वस्त्र उद्योग का सर्वाधिक संकेंद्रण था?"
+      },
+      "options": {
+        "a": {"en": "Maharashtra and Gujarat", "hi": "महाराष्ट्र और गुजरात"},
+        "b": {"en": "Bihar and Jharkhand", "hi": "बिहार और झारखंड"},
+        "c": {"en": "Odisha and Assam", "hi": "ओडिशा और असम"},
+        "d": {"en": "Punjab and Himachal Pradesh", "hi": "पंजाब और हिमाचल प्रदेश"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Where was the first jute mill set up in India in 1855?",
+        "hi": "1855 में भारत में पहली पटसन (जूट) मिल कहाँ स्थापित की गई थी?"
+      },
+      "options": {
+        "a": {"en": "Rishra near Kolkata", "hi": "कोलकाता के पास रिशरा"},
+        "b": {"en": "Mumbai", "hi": "मुंबई"},
+        "c": {"en": "Kanpur", "hi": "कानपुर"},
+        "d": {"en": "Chennai", "hi": "चेन्नई"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Most jute mills in India are located along the banks of which river?",
+        "hi": "भारत की अधिकांश पटसन मिलें किस नदी के तट पर स्थित हैं?"
+      },
+      "options": {
+        "a": {"en": "Hugli River", "hi": "हुगली नदी"},
+        "b": {"en": "Narmada River", "hi": "नर्मदा नदी"},
+        "c": {"en": "Godavari River", "hi": "गोदावरी नदी"},
+        "d": {"en": "Yamuna River", "hi": "यमुना नदी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Why is the sugar industry shifting towards the southern and western states, especially Maharashtra?",
+        "hi": "चीनी उद्योग दक्षिणी और पश्चिमी राज्यों, विशेषकर महाराष्ट्र की ओर क्यों स्थानांतरित हो रहा है?"
+      },
+      "options": {
+        "a": {"en": "Lower sucrose content in cane", "hi": "गन्ने में सुक्रोज की कम मात्रा"},
+        "b": {"en": "Higher sucrose content and cooler climate ensuring a longer crushing season", "hi": "अधिक सुक्रोज की मात्रा और ठंडी जलवायु से लंबी पेराई अवधि"},
+        "c": {"en": "Absence of cooperatives", "hi": "सहकारी समितियों का अभाव"},
+        "d": {"en": "Lack of transport facilities", "hi": "परिवहन सुविधाओं की कमी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Which industry is considered the 'basic industry' because all other industries depend on it for machinery?",
+        "hi": "किस उद्योग को 'आधारभूत उद्योग' माना जाता है क्योंकि अन्य सभी उद्योग मशीनरी के लिए इस पर निर्भर हैं?"
+      },
+      "options": {
+        "a": {"en": "Iron and steel industry", "hi": "लोहा और इस्पात उद्योग"},
+        "b": {"en": "Sugar industry", "hi": "चीनी उद्योग"},
+        "c": {"en": "Tea industry", "hi": "चाय उद्योग"},
+        "d": {"en": "Toy industry", "hi": "खिलौना उद्योग"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "In what approximate ratio are iron ore, coking coal, and limestone required to manufacture steel?",
+        "hi": "इस्पात बनाने के लिए लौह अयस्क, कोकिंग कोयला और चूना पत्थर का लगभग क्या अनुपात आवश्यक होता है?"
+      },
+      "options": {
+        "a": {"en": "4 : 2 : 1", "hi": "4 : 2 : 1"},
+        "b": {"en": "1 : 1 : 1", "hi": "1 : 1 : 1"},
+        "c": {"en": "2 : 4 : 1", "hi": "2 : 4 : 1"},
+        "d": {"en": "1 : 2 : 4", "hi": "1 : 2 : 4"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which region in India has the maximum concentration of iron and steel industries?",
+        "hi": "भारत के किस क्षेत्र में लोहा और इस्पात उद्योगों का सर्वाधिक संकेंद्रण है?"
+      },
+      "options": {
+        "a": {"en": "Chhotanagpur Plateau region", "hi": "छोटानागपुर पठारी क्षेत्र"},
+        "b": {"en": "Thar Desert region", "hi": "थार मरुस्थलीय क्षेत्र"},
+        "c": {"en": "Malabar Coast", "hi": "मालाबार तट"},
+        "d": {"en": "Himachal Valleys", "hi": "हिमाचल की घाटियाँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which metal is light, resistant to corrosion, a good conductor of heat, and used to manufacture aircraft?",
+        "hi": "कौन सी धातु हल्की, जंग-रोधी, ऊष्मा की सुचालक और हवाई जहाज बनाने में प्रयुक्त होती है?"
+      },
+      "options": {
+        "a": {"en": "Aluminium", "hi": "एल्युमिनियम"},
+        "b": {"en": "Iron", "hi": "लोहा"},
+        "c": {"en": "Lead", "hi": "सीसा"},
+        "d": {"en": "Zinc", "hi": "जस्ता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What is the raw material used in aluminium smelting?",
+        "hi": "एल्युमिनियम प्रगलन में किस कच्चे माल का उपयोग होता है?"
+      },
+      "options": {
+        "a": {"en": "Bauxite", "hi": "बॉक्साइट"},
+        "b": {"en": "Hematite", "hi": "हेमेटाइट"},
+        "c": {"en": "Mica", "hi": "अभ्रक"},
+        "d": {"en": "Gypsum", "hi": "जिप्सम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "The chemical industry is its own...",
+        "hi": "रासायनिक उद्योग स्वयं का..."
+      },
+      "options": {
+        "a": {"en": "Largest consumer", "hi": "सबसे बड़ा उपभोक्ता है"},
+        "b": {"en": "Smallest supplier", "hi": "सबसे छोटा आपूर्तिकर्ता है"},
+        "c": {"en": "Primary agricultural base", "hi": "प्राथमिक कृषि आधार है"},
+        "d": {"en": "Non-industrial sector", "hi": "गैर-औद्योगिक क्षेत्रक है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which fertilizer nutrient is entirely imported by India as it lacks any reserves of commercially usable compounds?",
+        "hi": "कौन सा उर्वरक पोषक तत्व भारत पूरी तरह आयात करता है क्योंकि इसके वाणिज्यिक भंडार देश में उपलब्ध नहीं हैं?"
+      },
+      "options": {
+        "a": {"en": "Potash", "hi": "पोटाश"},
+        "b": {"en": "Nitrogen", "hi": "नाइट्रोजन"},
+        "c": {"en": "Limestone", "hi": "चूना पत्थर"},
+        "d": {"en": "Coal", "hi": "कोयला"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Where was the first cement plant set up in India in 1904?",
+        "hi": "1904 में भारत का पहला सीमेंट संयंत्र कहाँ स्थापित किया गया था?"
+      },
+      "options": {
+        "a": {"en": "Chennai", "hi": "चेन्नई"},
+        "b": {"en": "Mumbai", "hi": "मुंबई"},
+        "c": {"en": "Delhi", "hi": "दिल्ली"},
+        "d": {"en": "Jaipur", "hi": "जयपुर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which city has emerged as the 'electronic capital of India'?",
+        "hi": "कौन सा शहर 'भारत की इलेक्ट्रॉनिक राजधानी' के रूप में उभरा है?"
+      },
+      "options": {
+        "a": {"en": "Bengaluru", "hi": "बेंगलुरु"},
+        "b": {"en": "Kolkata", "hi": "कोलकाता"},
+        "c": {"en": "Patna", "hi": "पटना"},
+        "d": {"en": "Lucknow", "hi": "लखनऊ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which of the following is an example of a joint sector industry?",
+        "hi": "निम्नलिखित में से कौन सा संयुक्त क्षेत्रक उद्योग का उदाहरण है?"
+      },
+      "options": {
+        "a": {"en": "Oil India Limited (OIL)", "hi": "ऑयल इंडिया लिमिटेड (OIL)"},
+        "b": {"en": "BHEL", "hi": "BHEL"},
+        "c": {"en": "SAIL", "hi": "SAIL"},
+        "d": {"en": "TISCO", "hi": "TISCO"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which of the following is a public sector enterprise?",
+        "hi": "निम्नलिखित में से कौन सा सार्वजनिक क्षेत्रक का उद्यम है?"
+      },
+      "options": {
+        "a": {"en": "BHEL and SAIL", "hi": "BHEL और SAIL"},
+        "b": {"en": "Bajaj Auto", "hi": "बजाज ऑटो"},
+        "c": {"en": "Dabur Industries", "hi": "डाबर इंडस्ट्रीज"},
+        "d": {"en": "TISCO", "hi": "TISCO"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Industries owned and operated by the producers or suppliers of raw materials, workers, or both are called...",
+        "hi": "कच्चे माल के उत्पादकों या आपूर्तिकर्ताओं, कामगारों या दोनों के स्वामित्व और संचालन वाले उद्योग क्या कहलाते हैं?"
+      },
+      "options": {
+        "a": {"en": "Cooperative sector industries", "hi": "सहकारी क्षेत्रक उद्योग"},
+        "b": {"en": "Public sector industries", "hi": "सार्वजनिक क्षेत्रक उद्योग"},
+        "c": {"en": "Private sector industries", "hi": "निजी क्षेत्रक उद्योग"},
+        "d": {"en": "Foreign industries", "hi": "विदेशी उद्योग"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which type of pollution is caused when hot water from factories and thermal plants is drained into rivers before cooling?",
+        "hi": "जब कारखानों और ताप संयंत्रों से गर्म पानी को ठंडा किए बिना नदियों में बहाया जाता है, तो किस प्रकार का प्रदूषण होता है?"
+      },
+      "options": {
+        "a": {"en": "Thermal pollution", "hi": "तापीय प्रदूषण"},
+        "b": {"en": "Noise pollution", "hi": "ध्वनि प्रदूषण"},
+        "c": {"en": "Air pollution", "hi": "वायु प्रदूषण"},
+        "d": {"en": "Light pollution", "hi": "प्रकाश प्रदूषण"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which harmful gas is a major cause of industrial air pollution?",
+        "hi": "कौन सी हानिकारक गैस औद्योगिक वायु प्रदूषण का एक प्रमुख कारण है?"
+      },
+      "options": {
+        "a": {"en": "Sulphur dioxide and carbon monoxide", "hi": "सल्फर डाइऑक्साइड और कार्बन मोनोऑक्साइड"},
+        "b": {"en": "Pure oxygen", "hi": "शुद्ध ऑक्सीजन"},
+        "c": {"en": "Nitrogen gas only", "hi": "केवल नाइट्रोजन गैस"},
+        "d": {"en": "Water vapour", "hi": "जल वाष्प"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "How many phases are involved in the treatment of industrial effluents?",
+        "hi": "औद्योगिक अपशिष्ट जल के शोधन (treatment) में कितने चरण शामिल होते हैं?"
+      },
+      "options": {
+        "a": {"en": "Three phases (Primary, Secondary, Tertiary)", "hi": "तीन चरण (प्राथमिक, द्वितीयक, तृतीयक)"},
+        "b": {"en": "Only one phase", "hi": "केवल एक चरण"},
+        "c": {"en": "Five phases", "hi": "पाँच चरण"},
+        "d": {"en": "No treatment needed", "hi": "किसी शोधन की आवश्यकता नहीं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What does ISO 14001 certification relate to for power corporations like NTPC?",
+        "hi": "NTPC जैसी विद्युत निगमों के लिए ISO 14001 प्रमाणन किससे संबंधित है?"
+      },
+      "options": {
+        "a": {"en": "Environmental Management System (EMS)", "hi": "पर्यावरण प्रबंधन तंत्र (EMS)"},
+        "b": {"en": "Agricultural export pricing", "hi": "कृषि निर्यात मूल्य निर्धारण"},
+        "c": {"en": "Railway ticketing", "hi": "रेलवे टिकटिंग"},
+        "d": {"en": "Textile weaving speed", "hi": "कपड़ा बुनाई की गति"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Which of the following is a consumer industry?",
+        "hi": "निम्नलिखित में से कौन सा एक उपभोक्ता उद्योग है?"
+      },
+      "options": {
+        "a": {"en": "Toothpaste and sugar", "hi": "टूथपेस्ट और चीनी"},
+        "b": {"en": "Iron smelting", "hi": "लोहा प्रगलन"},
+        "c": {"en": "Aluminium refining", "hi": "एल्युमिनियम शोधन"},
+        "d": {"en": "Heavy machinery forging", "hi": "भारी मशीनरी निर्माण"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which city is a major centre of the automobile industry in India?",
+        "hi": "भारत में मोटर गाड़ी (ऑटोमोबाइल) उद्योग का एक प्रमुख केंद्र कौन सा शहर है?"
+      },
+      "options": {
+        "a": {"en": "Gurugram / Pune / Chennai", "hi": "गुरुग्राम / पुणे / चेन्नई"},
+        "b": {"en": "Shimla", "hi": "शिमला"},
+        "c": {"en": "Darjeeling", "hi": "दार्जिलिंग"},
+        "d": {"en": "Gangtok", "hi": "गंगटोक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Airborne particulate matter in smoke can be reduced by fitting factory smokestacks with...",
+        "hi": "कारखानों की चिमनियों में क्या लगाकर धुएँ के सूक्ष्म कणों को कम किया जा सकता है?"
+      },
+      "options": {
+        "a": {"en": "Electrostatic precipitators and fabric filters", "hi": "इलेक्ट्रोस्टैटिक प्रेसिपिटेटर और फैब्रिक फिल्टर"},
+        "b": {"en": "Open wooden pipes", "hi": "खुले लकड़ी के पाइप"},
+        "c": {"en": "Water sprinklers on roofs", "hi": "छतों पर पानी के फव्वारे"},
+        "d": {"en": "Plastic curtains", "hi": "प्लास्टिक के पर्दे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which sector includes industries like Amul (dairy) and the sugar mills in Maharashtra?",
+        "hi": "अमूल (डेयरी) और महाराष्ट्र की चीनी मिलें किस क्षेत्रक के उद्योगों में शामिल हैं?"
+      },
+      "options": {
+        "a": {"en": "Cooperative sector", "hi": "सहकारी क्षेत्रक"},
+        "b": {"en": "Public sector", "hi": "सार्वजनिक क्षेत्रक"},
+        "c": {"en": "Private sector", "hi": "निजी क्षेत्रक"},
+        "d": {"en": "Joint sector", "hi": "संयुक्त क्षेत्रक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the main advantage of noise-absorbing materials and silencers on industrial machinery?",
+        "hi": "औद्योगिक मशीनरी में ध्वनि-अवशोषक सामग्री और साइलेंसर लगाने का मुख्य लाभ क्या है?"
+      },
+      "options": {
+        "a": {"en": "Reducing industrial noise pollution and hearing impairment", "hi": "औद्योगिक ध्वनि प्रदूषण और श्रवण क्षति को कम करना"},
+        "b": {"en": "Increasing raw material weight", "hi": "कच्चे माल का वजन बढ़ाना"},
+        "c": {"en": "Speeding up chemical reactions", "hi": "रासायनिक अभिक्रियाओं को तेज करना"},
+        "d": {"en": "Generating thermal electricity", "hi": "ताप विद्युत उत्पन्न करना"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
