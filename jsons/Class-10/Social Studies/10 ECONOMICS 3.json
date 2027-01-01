@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "chapter_title": "Money and Credit",
+    "chapter_title_hindi": "मुद्रा और साख",
+    "subject": "Economics (Understanding Economic Development) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Economics_Ch3_Money_and_Credit_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:28:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering double coincidence of wants, modern forms of money, RBI, demand deposits, cheque payments, terms of credit, formal vs. informal credit, and Self-Help Groups (SHGs)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "What is the essential feature of the barter system where both parties have to agree to sell and buy each other's commodities?",
+        "hi": "वस्तु-विनिमय प्रणाली की वह आवश्यक विशेषता क्या है जिसमें दोनों पक्ष एक-दूसरे की वस्तुओं को खरीदने और बेचने के लिए सहमत हों?"
+      },
+      "options": {
+        "a": {"en": "Double coincidence of wants", "hi": "आवश्यकताओं का दोहरा संयोग"},
+        "b": {"en": "Demand deposit", "hi": "माँग जमा"},
+        "c": {"en": "Collateral security", "hi": "समर्थक ऋणाधार"},
+        "d": {"en": "Digital banking", "hi": "डिजिटल बैंकिंग"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Why does money eliminate the need for double coincidence of wants?",
+        "hi": "मुद्रा आवश्यकताओं के दोहरे संयोग की जरूरत को क्यों समाप्त कर देती है?"
+      },
+      "options": {
+        "a": {"en": "Because it acts as a medium of exchange", "hi": "क्योंकि यह विनिमय के माध्यम के रूप में कार्य करती है"},
+        "b": {"en": "Because it is made of gold", "hi": "क्योंकि यह सोने की बनी होती है"},
+        "c": {"en": "Because banks distribute it for free", "hi": "क्योंकि बैंक इसे मुफ्त में बाँटते हैं"},
+        "d": {"en": "Because it can only be used in cities", "hi": "क्योंकि इसका उपयोग केवल शहरों में हो सकता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Which institution issues currency notes in India on behalf of the central government?",
+        "hi": "भारत में केंद्र सरकार की तरफ से करेंसी नोट कौन सी संस्था जारी करती है?"
+      },
+      "options": {
+        "a": {"en": "Reserve Bank of India (RBI)", "hi": "भारतीय रिजर्व बैंक (RBI)"},
+        "b": {"en": "State Bank of India (SBI)", "hi": "भारतीय स्टेट बैंक (SBI)"},
+        "c": {"en": "Ministry of Railways", "hi": "रेल मंत्रालय"},
+        "d": {"en": "World Bank", "hi": "विश्व बैंक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Why is modern currency accepted as a medium of exchange without any use of its own?",
+        "hi": "आधुनिक मुद्रा का अपना कोई उपयोग न होने के बावजूद इसे विनिमय के माध्यम के रूप में क्यों स्वीकार किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Because it is authorised by the government of the country", "hi": "क्योंकि इसे देश की सरकार द्वारा अधिकृत (कानूनी मान्यता प्राप्त) किया गया है"},
+        "b": {"en": "Because it is made of silver", "hi": "क्योंकि यह चाँदी की बनी होती है"},
+        "c": {"en": "Because it can be eaten in emergencies", "hi": "क्योंकि इसे आपातकाल में खाया जा सकता है"},
+        "d": {"en": "Because it never tears", "hi": "क्योंकि यह कभी फटती नहीं है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Deposits in bank accounts that can be withdrawn on demand are called...",
+        "hi": "बैंक खातों में जमा धन जिसे माँग के जरिए निकाला जा सकता है, क्या कहलाता है?"
+      },
+      "options": {
+        "a": {"en": "Demand deposits", "hi": "माँग जमा (Demand deposits)"},
+        "b": {"en": "Fixed assets", "hi": "स्थायी परिसंपत्तियाँ"},
+        "c": {"en": "Informal loans", "hi": "अनौपचारिक ऋण"},
+        "d": {"en": "Collateral", "hi": "समर्थक ऋणाधार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What is a 'cheque'?",
+        "hi": "'चेक' (Cheque) क्या है?"
+      },
+      "options": {
+        "a": {"en": "A paper instructing the bank to pay a specific amount from the person's account to the person in whose name the cheque is issued", "hi": "एक ऐसा कागज जो बैंक को किसी व्यक्ति के खाते से उस व्यक्ति को एक खास रकम भुगतान करने का आदेश देता है जिसके नाम चेक जारी किया गया है"},
+        "b": {"en": "A government tax receipt", "hi": "एक सरकारी कर रसीद"},
+        "c": {"en": "A land ownership deed", "hi": "भूमि स्वामित्व दस्तावेज"},
+        "d": {"en": "A currency coin issued by states", "hi": "राज्यों द्वारा जारी एक सिक्का"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What do banks do with the major portion of the deposits received from people?",
+        "hi": "बैंक लोगों से प्राप्त जमा राशि के एक बड़े हिस्से का क्या करते हैं?"
+      },
+      "options": {
+        "a": {"en": "Extend loans to borrowers", "hi": "कर्जदारों को ऋण देते हैं"},
+        "b": {"en": "Keep it locked in vaults forever", "hi": "इसे हमेशा के लिए तिजोरी में बंद रखते हैं"},
+        "c": {"en": "Donate it to foreign countries", "hi": "इसे विदेशों को दान कर देते हैं"},
+        "d": {"en": "Convert it into gold bars", "hi": "इसे सोने की ईंटों में बदल देते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What is the main source of income for commercial banks?",
+        "hi": "वाणिज्यिक बैंकों की आय का मुख्य स्रोत क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "The difference between the interest charged from borrowers and the interest paid to depositors", "hi": "कर्जदारों से लिए गए ब्याज और जमाकर्ताओं को दिए गए ब्याज के बीच का अंतर"},
+        "b": {"en": "Selling postage stamps", "hi": "डाक टिकट बेचना"},
+        "c": {"en": "Collecting municipal property tax", "hi": "नगरपालिका संपत्ति कर वसूलना"},
+        "d": {"en": "Printing school textbooks", "hi": "स्कूल की पाठ्यपुस्तकें छापना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which term refers to an agreement in which the lender supplies the borrower with money, goods, or services in return for the promise of future payment?",
+        "hi": "उस सहमति को क्या कहते हैं जिसमें ऋणदाता भविष्य में भुगतान के वादे के बदले कर्जदार को धन, वस्तुएँ या सेवाएँ देता है?"
+      },
+      "options": {
+        "a": {"en": "Credit (loan)", "hi": "साख (ऋण)"},
+        "b": {"en": "Barter", "hi": "वस्तु-विनिमय"},
+        "c": {"en": "Inflation", "hi": "मुद्रास्फीति"},
+        "d": {"en": "Subsidy", "hi": "सब्सिडी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What is a 'debt-trap'?",
+        "hi": "'कर्ज-जाल' (Debt-trap) क्या है?"
+      },
+      "options": {
+        "a": {"en": "A situation in which credit pushes the borrower into a state from which recovery is very painful", "hi": "ऐसी स्थिति जिसमें ऋण कर्जदार को ऐसी अवस्था में धकेल दे जिससे बाहर निकलना काफी कष्टदायक हो"},
+        "b": {"en": "A bank savings scheme for students", "hi": "छात्रों के लिए बैंक बचत योजना"},
+        "c": {"en": "A government bonus paid to farmers", "hi": "किसानों को दिया जाने वाला सरकारी बोनस"},
+        "d": {"en": "Paying back a loan before the due date", "hi": "नियत तारीख से पहले ऋण चुकाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What is 'collateral' in the context of a loan?",
+        "hi": "ऋण के संदर्भ में 'समर्थक ऋणाधार' (Collateral) क्या है?"
+      },
+      "options": {
+        "a": {"en": "An asset that the borrower owns (such as land, building, vehicle, or deposits) used as a guarantee to a lender until the loan is repaid", "hi": "ऐसी संपत्ति जिसका मालिक कर्जदार है (जैसे भूमि, भवन, वाहन या जमा) और जिसका उपयोग ऋण चुकता होने तक गारंटी के रूप में होता है"},
+        "b": {"en": "The interest rate charged by the RBI", "hi": "RBI द्वारा ली जाने वाली ब्याज दर"},
+        "c": {"en": "A monthly salary slip only", "hi": "केवल मासिक वेतन पर्ची"},
+        "d": {"en": "A printed cheque book", "hi": "छपी हुई चेक बुक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which of the following together constitute the 'terms of credit'?",
+        "hi": "निम्नलिखित में से कौन मिलकर 'ऋण की शर्तें' (Terms of credit) बनाते हैं?"
+      },
+      "options": {
+        "a": {"en": "Interest rate, collateral, documentation requirement, and mode of repayment", "hi": "ब्याज दर, समर्थक ऋणाधार, आवश्यक कागजात और भुगतान के तरीके"},
+        "b": {"en": "Only the borrower's favourite colour", "hi": "केवल कर्जदार का पसंदीदा रंग"},
+        "c": {"en": "Distance between the bank and railway station", "hi": "बैंक और रेलवे स्टेशन के बीच की दूरी"},
+        "d": {"en": "Number of employees in the school", "hi": "स्कूल में कर्मचारियों की संख्या"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which of the following are 'formal sources of credit'?",
+        "hi": "निम्नलिखित में से कौन से 'ऋण के औपचारिक स्रोत' हैं?"
+      },
+      "options": {
+        "a": {"en": "Banks and cooperatives", "hi": "बैंक और सहकारी समितियाँ"},
+        "b": {"en": "Moneylenders and traders", "hi": "साहूकार और व्यापारी"},
+        "c": {"en": "Relatives and friends", "hi": "रिश्तेदार और मित्र"},
+        "d": {"en": "Landlords and employers", "hi": "भूस्वामी और नियोक्ता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Which of the following is an 'informal source of credit'?",
+        "hi": "निम्नलिखित में से कौन सा 'ऋण का अनौपचारिक स्रोत' है?"
+      },
+      "options": {
+        "a": {"en": "Moneylenders", "hi": "साहूकार"},
+        "b": {"en": "Nationalised banks", "hi": "राष्ट्रीयकृत बैंक"},
+        "c": {"en": "Regional Rural Banks", "hi": "क्षेत्रीय ग्रामीण बैंक"},
+        "d": {"en": "Credit cooperatives", "hi": "साख सहकारी समितियाँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Which institution supervises the functioning of formal sources of loans in India?",
+        "hi": "भारत में ऋण के औपचारिक स्रोतों की कार्यप्रणाली पर कौन सी संस्था नजर रखती है?"
+      },
+      "options": {
+        "a": {"en": "Reserve Bank of India (RBI)", "hi": "भारतीय रिजर्व बैंक (RBI)"},
+        "b": {"en": "Election Commission of India", "hi": "भारत निर्वाचन आयोग"},
+        "c": {"en": "Supreme Court of India", "hi": "भारत का सर्वोच्च न्यायालय"},
+        "d": {"en": "NITI Aayog", "hi": "नीति आयोग"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "How does the RBI ensure that banks give loans not just to profit-making businesses and traders?",
+        "hi": "RBI यह कैसे सुनिश्चित करता है कि बैंक केवल लाभ कमाने वाले व्यवसायों और व्यापारियों को ही ऋण न दें?"
+      },
+      "options": {
+        "a": {"en": "Banks have to submit information to the RBI on how much they are lending, to whom, and at what interest rate", "hi": "बैंकों को RBI को यह जानकारी देनी होती है कि वे कितना, किसे और किस ब्याज दर पर ऋण दे रहे हैं"},
+        "b": {"en": "Banks are banned from lending to small farmers", "hi": "बैंकों को छोटे किसानों को ऋण देने से रोका जाता है"},
+        "c": {"en": "The RBI runs every local shop", "hi": "RBI हर स्थानीय दुकान चलाता है"},
+        "d": {"en": "Banks charge 0% interest to all corporations", "hi": "बैंक सभी निगमों से 0% ब्याज लेते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Why is there NO organisation that supervises the credit activities of lenders in the informal sector?",
+        "hi": "अनौपचारिक क्षेत्रक में ऋणदाताओं की साख गतिविधियों की देखरेख करने वाली कोई संस्था क्यों नहीं है?"
+      },
+      "options": {
+        "a": {"en": "Because informal lenders operate outside government/RBI regulation, charging high interest rates at will", "hi": "क्योंकि अनौपचारिक ऋणदाता सरकारी/RBI नियंत्रण से बाहर काम करते हैं और अपनी मर्जी से ऊँची ब्याज दर वसूलते हैं"},
+        "b": {"en": "Because informal lenders never lend money", "hi": "क्योंकि अनौपचारिक ऋणदाता कभी पैसा उधार नहीं देते"},
+        "c": {"en": "Because moneylenders are part of Parliament", "hi": "क्योंकि साहूकार संसद का हिस्सा होते हैं"},
+        "d": {"en": "Because borrowers refuse to take cash", "hi": "क्योंकि कर्जदार नकद लेने से मना करते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Compared to formal lenders, most informal lenders charge...",
+        "hi": "औपचारिक ऋणदाताओं की तुलना में अधिकांश अनौपचारिक ऋणदाता..."
+      },
+      "options": {
+        "a": {"en": "Much higher rates of interest on loans", "hi": "ऋण पर बहुत अधिक ब्याज दर वसूलते हैं"},
+        "b": {"en": "Much lower rates of interest", "hi": "बहुत कम ब्याज दर वसूलते हैं"},
+        "c": {"en": "Zero interest always", "hi": "हमेशा शून्य ब्याज लेते हैं"},
+        "d": {"en": "Exactly the same rate fixed by RBI", "hi": "RBI द्वारा तय बिल्कुल वही दर लेते हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Why do poor households in India still depend largely on informal sources of credit?",
+        "hi": "भारत में गरीब परिवार अभी भी काफी हद तक ऋण के अनौपचारिक स्रोतों पर क्यों निर्भर हैं?"
+      },
+      "options": {
+        "a": {"en": "Banks are not present everywhere in rural India, and poor borrowers often lack collateral and proper documents", "hi": "ग्रामीण भारत में हर जगह बैंक उपलब्ध नहीं हैं, और गरीबों के पास अक्सर समर्थक ऋणाधार व जरूरी कागजात नहीं होते"},
+        "b": {"en": "Informal lenders charge 0% interest", "hi": "अनौपचारिक ऋणदाता 0% ब्याज लेते हैं"},
+        "c": {"en": "Banks refuse to accept rupees", "hi": "बैंक रुपये स्वीकार करने से मना करते हैं"},
+        "d": {"en": "Rich households are banned from banks", "hi": "अमीर परिवारों पर बैंकों में प्रतिबंध है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which is a major reason why cheap and affordable credit is crucial for a country's development?",
+        "hi": "किसी देश के विकास के लिए सस्ता और सामर्थ्य के अनुकूल ऋण क्यों महत्वपूर्ण है?"
+      },
+      "options": {
+        "a": {"en": "It helps farmers grow crops, do business, set up small-scale industries, and increase their incomes", "hi": "यह किसानों को फसल उगाने, व्यापार करने, लघु उद्योग लगाने और अपनी आय बढ़ाने में मदद करता है"},
+        "b": {"en": "It forces borrowers into permanent debt-traps", "hi": "यह कर्जदारों को स्थायी कर्ज-जाल में फँसाता है"},
+        "c": {"en": "It shuts down cooperative societies", "hi": "यह सहकारी समितियों को बंद कर देता है"},
+        "d": {"en": "It lowers agricultural production", "hi": "यह कृषि उत्पादन को घटाता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What is a typical Self-Help Group (SHG) in rural India composed of?",
+        "hi": "ग्रामीण भारत में एक सामान्य स्वयं सहायता समूह (SHG) में कितने सदस्य होते हैं?"
+      },
+      "options": {
+        "a": {"en": "About 15–20 members, usually belonging to one neighbourhood, who meet and save regularly", "hi": "लगभग 15–20 सदस्य, आमतौर पर एक ही पड़ोस के, जो नियमित रूप से मिलते और बचत करते हैं"},
+        "b": {"en": "500 members from ten different states", "hi": "दस अलग-अलग राज्यों के 500 सदस्य"},
+        "c": {"en": "Only government bank managers", "hi": "केवल सरकारी बैंक प्रबंधक"},
+        "d": {"en": "Foreign investors only", "hi": "केवल विदेशी निवेशक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "How do Self-Help Groups (SHGs) help poor women overcome the problem of lack of collateral?",
+        "hi": "स्वयं सहायता समूह (SHG) गरीब महिलाओं को समर्थक ऋणाधार (collateral) की कमी की समस्या से उबरने में कैसे मदद करते हैं?"
+      },
+      "options": {
+        "a": {"en": "If the group is regular in savings for a year or two, banks are willing to lend to the group even without collateral", "hi": "यदि समूह एक या दो वर्ष तक नियमित रूप से बचत करता है, तो बैंक बिना ऋणाधार के भी समूह को ऋण देने को तैयार हो जाते हैं"},
+        "b": {"en": "By printing their own currency notes", "hi": "अपने स्वयं के करेंसी नोट छापकर"},
+        "c": {"en": "By refusing to repay bank loans", "hi": "बैंक ऋण चुकाने से इनकार करके"},
+        "d": {"en": "By borrowing only from moneylenders", "hi": "केवल साहूकारों से उधार लेकर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Besides providing timely loans at reasonable interest rates, what else do SHGs provide rural women?",
+        "hi": "उचित ब्याज दर पर समय पर ऋण देने के अलावा, स्वयं सहायता समूह (SHG) ग्रामीण महिलाओं को और क्या प्रदान करते हैं?"
+      },
+      "options": {
+        "a": {"en": "A platform to discuss social issues such as health, nutrition, and domestic violence", "hi": "स्वास्थ्य, पोषण और घरेलू हिंसा जैसे सामाजिक मुद्दों पर चर्चा करने का मंच"},
+        "b": {"en": "Free international flight tickets", "hi": "मुफ्त अंतर्राष्ट्रीय हवाई टिकट"},
+        "c": {"en": "Seats in the Supreme Court", "hi": "सर्वोच्च न्यायालय में सीटें"},
+        "d": {"en": "Monopoly over mining", "hi": "खनन पर एकाधिकार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Who is the founder of the Grameen Bank of Bangladesh, highlighted in NCERT as a success story of microcredit?",
+        "hi": "NCERT में सूक्ष्म-साख की सफल कहानी के रूप में वर्णित बांग्लादेश के ग्रामीण बैंक के संस्थापक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Professor Muhammad Yunus", "hi": "प्रोफेसर मुहम्मद यूनुस"},
+        "b": {"en": "Amartya Sen", "hi": "अमर्त्य सेन"},
+        "c": {"en": "Adam Smith", "hi": "एडम स्मिथ"},
+        "d": {"en": "John Maynard Keynes", "hi": "जॉन मेनार्ड कीन्स"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which of the following is NOT a modern form of money?",
+        "hi": "निम्नलिखित में से कौन सा मुद्रा का आधुनिक रूप नहीं है?"
+      },
+      "options": {
+        "a": {"en": "Gold and silver coins", "hi": "सोने और चाँदी के सिक्के"},
+        "b": {"en": "Paper currency notes", "hi": "कागज के करेंसी नोट"},
+        "c": {"en": "Demand deposits in banks", "hi": "बैंकों में माँग जमा"},
+        "d": {"en": "Coins issued under RBI/government authority", "hi": "RBI/सरकारी प्राधिकार से जारी सिक्के"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What proportion of their total deposits do banks in India typically hold as cash to pay depositors who might withdraw money on any given day?",
+        "hi": "भारत में बैंक किसी भी दिन पैसा निकालने आने वाले जमाकर्ताओं के भुगतान के लिए अपनी कुल जमा राशि का कितना हिस्सा नकद रूप में रखते हैं?"
+      },
+      "options": {
+        "a": {"en": "A small proportion (around 15%)", "hi": "एक छोटा हिस्सा (लगभग 15%)"},
+        "b": {"en": "100%", "hi": "100%"},
+        "c": {"en": "0%", "hi": "0%"},
+        "d": {"en": "90%", "hi": "90%"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "In Swapna's case study in NCERT, why did she fall into a debt-trap?",
+        "hi": "NCERT में स्वप्ना के केस स्टडी में वह कर्ज-जाल में क्यों फँस गई थी?"
+      },
+      "options": {
+        "a": {"en": "Her groundnut crop failed due to pests, so she could not repay the moneylender and had to sell a part of her land", "hi": "कीटों के कारण उसकी मूंगफली की फसल बर्बाद हो गई, जिससे वह साहूकार का कर्ज नहीं चुका सकी और उसे अपनी जमीन का कुछ हिस्सा बेचना पड़ा"},
+        "b": {"en": "She bought a luxury car with a bank loan", "hi": "उसने बैंक ऋण से एक लग्जरी कार खरीदी थी"},
+        "c": {"en": "She refused to harvest her healthy crop", "hi": "उसने अपनी अच्छी फसल काटने से मना कर दिया था"},
+        "d": {"en": "She received a government grant", "hi": "उसे सरकारी अनुदान मिला था"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "In Salim's case study in NCERT, what role did credit play?",
+        "hi": "NCERT में सलीम के केस स्टडी में साख (ऋण) ने क्या भूमिका निभाई?"
+      },
+      "options": {
+        "a": {"en": "It played a vital and positive role by helping him meet working capital needs for shoe manufacturing and earn a profit", "hi": "इसने जूते बनाने के लिए कार्यशील पूँजी की जरूरत पूरी करने और लाभ कमाने में सकारात्मक भूमिका निभाई"},
+        "b": {"en": "It forced him to close his workshop", "hi": "इसने उसे अपनी कार्यशाला बंद करने पर मजबूर किया"},
+        "c": {"en": "It made him lose his house", "hi": "इससे उसका घर छिन गया"},
+        "d": {"en": "It stopped him from buying leather", "hi": "इसने उसे चमड़ा खरीदने से रोक दिया"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What is the main advantage of settling payments through a cheque instead of cash?",
+        "hi": "नकद के बजाय चेक के माध्यम से भुगतान निपटाने का मुख्य लाभ क्या है?"
+      },
+      "options": {
+        "a": {"en": "Payments can be settled directly between bank accounts without the use of physical cash", "hi": "बिना नकद का उपयोग किए सीधे बैंक खातों के बीच भुगतान का निपटारा हो जाता है"},
+        "b": {"en": "Cheques do not require a bank account", "hi": "चेक के लिए बैंक खाते की आवश्यकता नहीं होती"},
+        "c": {"en": "Cheques expire in 5 minutes", "hi": "चेक 5 मिनट में समाप्त हो जाते हैं"},
+        "d": {"en": "Cheques avoid keeping any financial record", "hi": "चेक कोई वित्तीय रिकॉर्ड नहीं रखते"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Why should formal sector credit expand further in India, especially in rural areas?",
+        "hi": "भारत में, विशेष रूप से ग्रामीण क्षेत्रों में औपचारिक क्षेत्रक के ऋण का विस्तार क्यों होना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "To reduce dependence on expensive informal lenders and promote equitable economic growth", "hi": "महँगे अनौपचारिक ऋणदाताओं पर निर्भरता कम करने और समान आर्थिक विकास को बढ़ावा देने के लिए"},
+        "b": {"en": "To increase interest rates for small farmers", "hi": "छोटे किसानों के लिए ब्याज दरें बढ़ाने के लिए"},
+        "c": {"en": "To stop Self-Help Groups from saving money", "hi": "स्वयं सहायता समूहों को बचत करने से रोकने के लिए"},
+        "d": {"en": "To make bank deposits illegal", "hi": "बैंक जमा को अवैध बनाने के लिए"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
