@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "chapter_title": "In the Kingdom of Fools",
+    "chapter_title_hindi": "इन द किंगडम ऑफ फूल्स (मूर्खों के राज्य में)",
+    "subject": "English (Moments) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Moments_Ch4_InTheKingdomOfFools_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:34:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the plot, characters, irony, and moral of In the Kingdom of Fools by A.K. Ramanujan."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author/translator of the folktale 'In the Kingdom of Fools'?",
+        "hi": "'इन द किंगडम ऑफ फूल्स' लोककथा के लेखक/अनुवादक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "R.K. Laxman", "hi": "आर.के. लक्ष्मण"},
+        "b": {"en": "A.K. Ramanujan", "hi": "ए.के. रामानुजन"},
+        "c": {"en": "Ruskin Bond", "hi": "रस्किन बॉन्ड"},
+        "d": {"en": "Mulk Raj Anand", "hi": "मुल्क राज आनंद"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Who ruled the Kingdom of Fools?",
+        "hi": "मूर्खों के राज्य पर कौन शासन करता था?"
+      },
+      "options": {
+        "a": {"en": "A wise king and his son", "hi": "एक बुद्धिमान राजा और उसका पुत्र"},
+        "b": {"en": "A foolish king and his silly minister", "hi": "एक मूर्ख राजा और उसका मूर्ख मंत्री"},
+        "c": {"en": "A rich merchant", "hi": "एक अमीर व्यापारी"},
+        "d": {"en": "A learned guru", "hi": "एक विद्वान गुरु"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What strange order did the king and minister pass for the people?",
+        "hi": "राजा और मंत्री ने लोगों के लिए क्या अजीब आदेश जारी किया था?"
+      },
+      "options": {
+        "a": {"en": "Nobody should eat food", "hi": "कोई भी भोजन नहीं करेगा"},
+        "b": {"en": "Everyone should work at night and sleep during the day", "hi": "सभी को रात में काम करना चाहिए और दिन में सोना चाहिए"},
+        "c": {"en": "Everyone should wear red clothes", "hi": "सभी को लाल कपड़े पहनने चाहिए"},
+        "d": {"en": "Everyone should leave the kingdom", "hi": "सभी को राज्य छोड़ देना चाहिए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What was the punishment for disobeying the king's order?",
+        "hi": "राजा के आदेश की अवहेलना करने की क्या सज़ा थी?"
+      },
+      "options": {
+        "a": {"en": "Imprisonment for a year", "hi": "एक साल की कैद"},
+        "b": {"en": "A heavy fine", "hi": "भारी जुर्माना"},
+        "c": {"en": "Death", "hi": "मृत्युदंड"},
+        "d": {"en": "Banishment from the city", "hi": "शहर से निर्वासन"}
+      },
+      "correct_option": "c"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What was the price of every single item in the Kingdom of Fools?",
+        "hi": "मूर्खों के राज्य में हर एक वस्तु की कीमत क्या थी?"
+      },
+      "options": {
+        "a": {"en": "One rupee", "hi": "एक रुपया"},
+        "b": {"en": "A single duddu (one coin)", "hi": "एक सिंगल डुड्डू (एक सिक्का)"},
+        "c": {"en": "Ten gold coins", "hi": "दस सोने के सिक्के"},
+        "d": {"en": "Five silver coins", "hi": "पाँच चाँदी के सिक्के"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Who arrived in the Kingdom of Fools one day?",
+        "hi": "एक दिन मूर्खों के राज्य में कौन आया?"
+      },
+      "options": {
+        "a": {"en": "A king and a queen", "hi": "एक राजा और रानी"},
+        "b": {"en": "A guru and his disciple", "hi": "एक गुरु और उसका शिष्य"},
+        "c": {"en": "Two soldiers", "hi": "दो सैनिक"},
+        "d": {"en": "A thief and his brother", "hi": "एक चोर और उसका भाई"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Why did the guru want to leave the Kingdom of Fools immediately?",
+        "hi": "गुरु तुरंत मूर्खों के राज्य को क्यों छोड़ना चाहते थे?"
+      },
+      "options": {
+        "a": {"en": "The food was very expensive", "hi": "भोजन बहुत महंगा था"},
+        "b": {"en": "It was dangerous to stay because one could never predict what fools would do next", "hi": "वहाँ रहना खतरनाक था क्योंकि कोई नहीं जान सकता था कि मूर्ख आगे क्या करेंगे"},
+        "c": {"en": "The weather was too hot", "hi": "मौसम बहुत गर्म था"},
+        "d": {"en": "He missed his home", "hi": "उसे अपने घर की याद आ रही थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Why did the disciple decide to stay back in the city?",
+        "hi": "शिष्य ने शहर में ही रुकने का फैसला क्यों किया?"
+      },
+      "options": {
+        "a": {"en": "He wanted to become the king", "hi": "वह राजा बनना चाहता था"},
+        "b": {"en": "Everything was cheap and good food was available for a single duddu", "hi": "सब कुछ सस्ता था और एक ही डुड्डू में अच्छा खाना मिल जाता था"},
+        "c": {"en": "He found a job there", "hi": "उसे वहाँ नौकरी मिल गई थी"},
+        "d": {"en": "He fell in love with a villager", "hi": "उसे एक ग्रामीण से प्यार हो गया था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What happened to the disciple after staying in the city for some time?",
+        "hi": "कुछ समय तक शहर में रहने के बाद शिष्य का क्या हुआ?"
+      },
+      "options": {
+        "a": {"en": "He became very thin and weak", "hi": "वह बहुत पतला और कमजोर हो गया"},
+        "b": {"en": "He grew fat like a street-side sacred bull", "hi": "वह सड़क किनारे घूमने वाले पवित्र साँड की तरह मोटा हो गया"},
+        "c": {"en": "He became the new minister", "hi": "वह नया मंत्री बन गया"},
+        "d": {"en": "He left the city in anger", "hi": "वह गुस्से में शहर छोड़कर चला गया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "How did the thief die in the rich merchant's house?",
+        "hi": "अमीर व्यापारी के घर में चोर की मौत कैसे हुई?"
+      },
+      "options": {
+        "a": {"en": "He was caught and shot", "hi": "उसे पकड़कर गोली मार दी गई"},
+        "b": {"en": "The wall of the old house collapsed on his head", "hi": "पुराने घर की दीवार उसके सिर पर गिर गई"},
+        "c": {"en": "He fell into a well", "hi": "वह एक कुएं में गिर गया"},
+        "d": {"en": "He was bitten by a snake", "hi": "उसे एक साँप ने काट लिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Who went to the king to complain about the thief's death?",
+        "hi": "चोर की मौत की शिकायत लेकर राजा के पास कौन गया?"
+      },
+      "options": {
+        "a": {"en": "The thief's father", "hi": "चोर का पिता"},
+        "b": {"en": "The thief's brother", "hi": "चोर का भाई"},
+        "c": {"en": "The rich merchant", "hi": "अमीर व्यापारी"},
+        "d": {"en": "The bricklayer", "hi": "राजमिस्त्री (Bricklayer)"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Whom did the rich merchant blame for the weak wall?",
+        "hi": "अमीर व्यापारी ने कमजोर दीवार के लिए किसे दोषी ठहराया?"
+      },
+      "options": {
+        "a": {"en": "The dancing girl", "hi": "नर्तकी (Dancing girl) को"},
+        "b": {"en": "The bricklayer who built it during his father's time", "hi": "उस राजमिस्त्री को जिसने उसके पिता के समय दीवार बनाई थी"},
+        "c": {"en": "The goldsmith", "hi": "सुनार को"},
+        "d": {"en": "The minister", "hi": "मंत्री को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Whom did the old bricklayer blame for his distraction while building the wall?",
+        "hi": "दीवार बनाते समय अपना ध्यान भटकने के लिए बूढ़े राजमिस्त्री ने किसे दोषी ठहराया?"
+      },
+      "options": {
+        "a": {"en": "The thief", "hi": "चोर को"},
+        "b": {"en": "The dancing girl who walked up and down with anklets jingling", "hi": "उस नर्तकी को जो घुंघरू बजाती हुई बार-बार आ-जा रही थी"},
+        "c": {"en": "The king's soldiers", "hi": "राजा के सैनिकों को"},
+        "d": {"en": "The rich merchant's father", "hi": "अमीर व्यापारी के पिता को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Why did the dancing girl say she had to walk up and down the street that day?",
+        "hi": "नर्तकी ने क्या कहा कि उसे उस दिन गली में बार-बार क्यों आना-जाना पड़ा था?"
+      },
+      "options": {
+        "a": {"en": "She was looking for her lost ring", "hi": "वह अपनी खोई हुई अंगूठी ढूँढ रही थी"},
+        "b": {"en": "She had given gold to the goldsmith, who kept making excuses and delaying her jewellery", "hi": "उसने सुनार को सोना दिया था, जो बार-बार बहाने बनाकर उसके गहने देने में देरी कर रहा था"},
+        "c": {"en": "She was practicing her dance steps", "hi": "वह अपने नृत्य का अभ्यास कर रही थी"},
+        "d": {"en": "She was going to the market", "hi": "वह बाजार जा रही थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Why did the goldsmith delay making the dancing girl's jewellery?",
+        "hi": "सुनार ने नर्तकी के गहने बनाने में देरी क्यों की थी?"
+      },
+      "options": {
+        "a": {"en": "He was sick", "hi": "वह बीमार था"},
+        "b": {"en": "He had to finish a rich merchant's urgent wedding jewellery order first", "hi": "उसे पहले एक अमीर व्यापारी की शादी के जरूरी गहनों का ऑर्डर पूरा करना था"},
+        "c": {"en": "He lost the gold", "hi": "उससे सोना खो गया था"},
+        "d": {"en": "He had gone out of town", "hi": "वह शहर से बाहर गया हुआ था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Who turned out to be the rich merchant who gave the urgent order to the goldsmith?",
+        "hi": "सुनार को जरूरी ऑर्डर देने वाला अमीर व्यापारी कौन निकला?"
+      },
+      "options": {
+        "a": {"en": "The minister's brother", "hi": "मंत्री का भाई"},
+        "b": {"en": "The very merchant's father whose house wall collapsed on the thief", "hi": "उसी व्यापारी का पिता जिसके घर की दीवार चोर पर गिरी थी"},
+        "c": {"en": "The king's uncle", "hi": "राजा का चाचा"},
+        "d": {"en": "The thief himself", "hi": "चोर खुद"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "On what absurd logic did the king decide to punish the merchant for his dead father's crime?",
+        "hi": "मृत पिता के अपराध के लिए राजा ने व्यापारी को किस बेतुके तर्क पर दंडित करने का फैसला किया?"
+      },
+      "options": {
+        "a": {"en": "Because the merchant was rich", "hi": "क्योंकि व्यापारी अमीर था"},
+        "b": {"en": "Because he inherited his father's riches as well as his sins", "hi": "क्योंकि उसने अपने पिता की संपत्ति के साथ-साथ उनके पाप भी विरासत में पाए हैं"},
+        "c": {"en": "Because he built the wall himself", "hi": "क्योंकि उसने खुद दीवार बनाई थी"},
+        "d": {"en": "Because he looked like his father", "hi": "क्योंकि वह अपने पिता जैसा दिखता था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Why was the merchant spared from being executed on the new stake?",
+        "hi": "व्यापारी को नए फांसी के तख्ते (stake) पर चढ़ाने से क्यों छोड़ दिया गया?"
+      },
+      "options": {
+        "a": {"en": "He paid a huge bribe", "hi": "उसने भारी रिश्वत दी"},
+        "b": {"en": "He was too thin to fit properly on the stake", "hi": "वह फांसी के तख्ते पर ठीक से फिट होने के लिए बहुत पतला था"},
+        "c": {"en": "He proved his innocence", "hi": "उसने अपनी बेगुनाही साबित कर दी"},
+        "d": {"en": "The king forgave him", "hi": "राजा ने उसे माफ कर दिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Whom did the king's servants find who was fat enough to fit the stake?",
+        "hi": "राजा के सेवकों को ऐसा कौन मिला जो फांसी के तख्ते पर फिट होने के लिए काफी मोटा था?"
+      },
+      "options": {
+        "a": {"en": "The minister", "hi": "मंत्री"},
+        "b": {"en": "The guru's disciple", "hi": "गुरु का शिष्य"},
+        "c": {"en": "The goldsmith", "hi": "सुनार"},
+        "d": {"en": "The bricklayer", "hi": "राजमिस्त्री"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Whom did the helpless disciple remember in his heart while awaiting execution?",
+        "hi": "फांसी की प्रतीक्षा करते समय असहाय शिष्य ने अपने मन में किसे याद किया?"
+      },
+      "options": {
+        "a": {"en": "His parents", "hi": "अपने माता-पिता को"},
+        "b": {"en": "His wise guru", "hi": "अपने बुद्धिमान गुरु को"},
+        "c": {"en": "The minister", "hi": "मंत्री को"},
+        "d": {"en": "The merchant", "hi": "व्यापारी को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What magical quality did the guru possess?",
+        "hi": "गुरु के पास कौन सा जादुई गुण था?"
+      },
+      "options": {
+        "a": {"en": "He could fly in the sky", "hi": "वह आकाश में उड़ सकते थे"},
+        "b": {"en": "He could see far into the future, present, and past in a vision", "hi": "वह दिव्य दृष्टि से भविष्य, वर्तमान और भूत को देख सकते थे"},
+        "c": {"en": "He could turn iron into gold", "hi": "वह लोहे को सोने में बदल सकते थे"},
+        "d": {"en": "He could become invisible", "hi": "वह अदृश्य हो सकते थे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What clever trick did the guru play to save his disciple?",
+        "hi": "अपने शिष्य को बचाने के लिए गुरु ने कौन सी चतुर चाल चली?"
+      },
+      "options": {
+        "a": {"en": "He fought with the guards", "hi": "उसने पहरेदारों से लड़ाई की"},
+        "b": {"en": "He fought with the disciple insisting to be executed first on the sacred stake", "hi": "उसने पवित्र तख्ते पर पहले खुद फांसी चढ़ने के लिए शिष्य से बहस की"},
+        "c": {"en": "He bribed the king with gold", "hi": "उसने राजा को सोने की रिश्वत दी"},
+        "d": {"en": "He hid the disciple in a forest", "hi": "उसने शिष्य को जंगल में छिपा दिया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What secret did the guru whisper into the king's ear about the stake?",
+        "hi": "गुरु ने राजा के कान में तख्ते के बारे में क्या रहस्य बताया?"
+      },
+      "options": {
+        "a": {"en": "The stake was made of gold", "hi": "तख्ता सोने का बना है"},
+        "b": {"en": "Whoever dies on it first will be reborn as the king, and the second as the minister", "hi": "जो इस पर पहले मरेगा वह अगले जन्म में राजा बनेगा और दूसरा मंत्री बनेगा"},
+        "c": {"en": "The stake was cursed", "hi": "तख्ता शापित है"},
+        "d": {"en": "The stake would break if used", "hi": "इस्तेमाल करने पर तख्ता टूट जाएगा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Why did the king postpone the execution to the next day?",
+        "hi": "राजा ने फांसी को अगले दिन के लिए क्यों टाल दिया?"
+      },
+      "options": {
+        "a": {"en": "Because it started raining", "hi": "क्योंकि बारिश होने लगी थी"},
+        "b": {"en": "To secretly talk with his minister and take the guru and disciple's place themselves", "hi": "अपने मंत्री से गुप्त बात करने और खुद गुरु व शिष्य की जगह लेने के लिए"},
+        "c": {"en": "Because the guru requested a holiday", "hi": "क्योंकि गुरु ने छुट्टी माँगी थी"},
+        "d": {"en": "Because the stake needed repairs", "hi": "क्योंकि तख्ते की मरम्मत करनी थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Who were actually executed on the stake that night?",
+        "hi": "उस रात वास्तव में फांसी के तख्ते पर किन्हें चढ़ाया गया?"
+      },
+      "options": {
+        "a": {"en": "The guru and the disciple", "hi": "गुरु और शिष्य को"},
+        "b": {"en": "The foolish king and his minister in disguise", "hi": "भेष बदले हुए मूर्ख राजा और उसके मंत्री को"},
+        "c": {"en": "The merchant and the goldsmith", "hi": "व्यापारी और सुनार को"},
+        "d": {"en": "The bricklayer and the dancing girl", "hi": "राजमिस्त्री और नर्तकी को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "How did the people of the kingdom react when they saw the dead bodies of the king and minister?",
+        "hi": "राजा और मंत्री के शव देखकर राज्य के लोगों की क्या प्रतिक्रिया हुई?"
+      },
+      "options": {
+        "a": {"en": "They attacked the guru", "hi": "उन्होंने गुरु पर हमला कर दिया"},
+        "b": {"en": "They panicked, mourned, and realized they needed a wise king and minister", "hi": "वे घबरा गए, शोक मनाया और महसूस किया कि उन्हें एक बुद्धिमान राजा और मंत्री की जरूरत है"},
+        "c": {"en": "They burnt the palace", "hi": "उन्होंने महल जला दिया"},
+        "d": {"en": "They left the kingdom", "hi": "वे राज्य छोड़कर चले गए"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Whom did the people beg to become their new king and minister?",
+        "hi": "लोगों ने किन्हें अपना नया राजा और मंत्री बनने के लिए विनती की?"
+      },
+      "options": {
+        "a": {"en": "The rich merchant and the goldsmith", "hi": "अमीर व्यापारी और सुनार को"},
+        "b": {"en": "The guru and the disciple", "hi": "गुरु और शिष्य को"},
+        "c": {"en": "The thief's brother", "hi": "चोर के भाई को"},
+        "d": {"en": "The executioners", "hi": "जल्लादों को"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "On what condition did the guru agree to rule the kingdom?",
+        "hi": "गुरु किस शर्त पर राज्य पर शासन करने के लिए सहमत हुए?"
+      },
+      "options": {
+        "a": {"en": "That everyone would give him gold", "hi": "कि सभी उन्हें सोना देंगे"},
+        "b": {"en": "That he could change all the old foolish laws", "hi": "कि वह सभी पुराने मूर्खतापूर्ण कानूनों को बदल सकें"},
+        "c": {"en": "That he would sleep during the day", "hi": "कि वह दिन में सोएंगे"},
+        "d": {"en": "That food would remain free", "hi": "कि भोजन मुफ्त रहेगा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What changes occurred in the kingdom after the guru became king?",
+        "hi": "गुरु के राजा बनने के बाद राज्य में क्या परिवर्तन हुए?"
+      },
+      "options": {
+        "a": {"en": "It became even more chaotic", "hi": "वहाँ और भी अधिक अव्यवस्था फैल गई"},
+        "b": {"en": "Night became night again, day became day again, and nothing cost a single duddu anymore", "hi": "रात फिर से रात हो गई, दिन फिर से दिन हो गया और अब सब कुछ एक डुड्डू में नहीं मिलता था"},
+        "c": {"en": "People stopped working completely", "hi": "लोगों ने काम करना बिल्कुल बंद कर दिया"},
+        "d": {"en": "The kingdom was abandoned", "hi": "राज्य खाली हो गया"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the central moral of 'In the Kingdom of Fools'?",
+        "hi": "'इन द किंगडम ऑफ फूल्स' का मुख्य नैतिक संदेश क्या है?"
+      },
+      "options": {
+        "a": {"en": "Cheap food is always good", "hi": "सस्ता भोजन हमेशा अच्छा होता है"},
+        "b": {"en": "One should stay away from foolish people and always value wisdom over greed", "hi": "मूर्ख लोगों से दूर रहना चाहिए और लालच के बजाय हमेशा बुद्धिमानी को महत्व देना चाहिए"},
+        "c": {"en": "Always obey every order blindly", "hi": "हर आदेश का आँख मूंदकर पालन करें"},
+        "d": {"en": "Never build houses with bricks", "hi": "कभी भी ईंटों से घर न बनाएं"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
