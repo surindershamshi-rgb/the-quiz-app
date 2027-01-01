@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "chapter_title": "Outcomes of Democracy",
+    "chapter_title_hindi": "लोकतंत्र के परिणाम",
+    "subject": "Civics / Political Science (Democratic Politics - II) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Civics_Ch5_Outcomes_of_Democracy_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:25:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering accountable/responsive/legitimate government, transparency, economic growth and inequality, accommodation of social diversity, and dignity and freedom of citizens."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Why is democracy considered a better form of government compared to dictatorship?",
+        "hi": "तानाशाही की तुलना में लोकतंत्र को शासन का बेहतर रूप क्यों माना जाता है?"
+      },
+      "options": {
+        "a": {"en": "It promotes equality, enhances dignity, and provides a method to resolve conflicts", "hi": "यह समानता को बढ़ावा देता है, गरिमा को बढ़ाता है और टकरावों को टालने-सँभालने का तरीका देता है"},
+        "b": {"en": "It guarantees instant economic wealth overnight", "hi": "यह रातोंरात आर्थिक समृद्धि की गारंटी देता है"},
+        "c": {"en": "It eliminates all political debates", "hi": "यह सभी राजनीतिक बहसों को समाप्त करता है"},
+        "d": {"en": "It forbids citizens from criticising rulers", "hi": "यह नागरिकों को शासकों की आलोचना करने से रोकता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What is the most basic outcome of democracy?",
+        "hi": "लोकतंत्र का सबसे बुनियादी परिणाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "It produces a government that is accountable to the citizens and responsive to their needs", "hi": "यह ऐसी सरकार बनाता है जो नागरिकों के प्रति उत्तरदायी और उनकी जरूरतों के प्रति जिम्मेदार हो"},
+        "b": {"en": "It appoints hereditary rulers", "hi": "यह वंशानुगत शासकों की नियुक्ति करता है"},
+        "c": {"en": "It bans opposition parties", "hi": "यह विपक्षी दलों पर प्रतिबंध लगाता है"},
+        "d": {"en": "It avoids holding elections", "hi": "यह चुनाव कराने से बचता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "When a citizen has the right and the means to examine the process of decision-making in a democracy, it is known as...",
+        "hi": "जब किसी नागरिक को लोकतंत्र में निर्णय लेने की प्रक्रिया की जाँच करने का अधिकार और साधन प्राप्त हो, तो इसे क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Transparency", "hi": "पारदर्शिता"},
+        "b": {"en": "Secrecy", "hi": "गोपनीयता"},
+        "c": {"en": "Censorship", "hi": "सेंसरशिप"},
+        "d": {"en": "Majoritarianism", "hi": "बहुसंख्यकवाद"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Why is decision-making in a democracy sometimes slower than in non-democratic regimes?",
+        "hi": "गैर-लोकतांत्रिक शासनों की तुलना में लोकतंत्र में निर्णय लेने की प्रक्रिया कभी-कभी धीमी क्यों होती है?"
+      },
+      "options": {
+        "a": {"en": "Because it is based on deliberation, negotiation, and following proper procedures", "hi": "क्योंकि यह विचार-विमर्श, बातचीत और तय प्रक्रियाओं के पालन पर आधारित होती है"},
+        "b": {"en": "Because democratic countries have no ministers", "hi": "क्योंकि लोकतांत्रिक देशों में कोई मंत्री नहीं होता"},
+        "c": {"en": "Because courts refuse to function", "hi": "क्योंकि न्यायालय काम करने से इनकार करते हैं"},
+        "d": {"en": "Because laws cannot be written on paper", "hi": "क्योंकि कानून कागज पर नहीं लिखे जा सकते"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What makes a democratic government a 'legitimate government'?",
+        "hi": "कौन सी बात लोकतांत्रिक सरकार को 'वैध सरकार' (Legitimate government) बनाती है?"
+      },
+      "options": {
+        "a": {"en": "It is the people's own government, elected through regular, free, and fair elections", "hi": "यह लोगों की अपनी सरकार होती है, जो नियमित, स्वतंत्र और निष्पक्ष चुनावों से चुनी जाती है"},
+        "b": {"en": "It is installed by a foreign army", "hi": "यह विदेशी सेना द्वारा स्थापित की जाती है"},
+        "c": {"en": "It runs without any constitution", "hi": "यह बिना किसी संविधान के चलती है"},
+        "d": {"en": "It stays in power without voting", "hi": "यह बिना मतदान के सत्ता में रहती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Which regime tends to have slightly higher rates of economic growth on average between 1950 and 2000 as cited in NCERT?",
+        "hi": "NCERT में उद्धृत 1950 से 2000 के आँकड़ों के अनुसार किस शासन व्यवस्था में आर्थिक विकास की दर औसतन थोड़ी अधिक रही है?"
+      },
+      "options": {
+        "a": {"en": "Dictatorships", "hi": "तानाशाही शासन"},
+        "b": {"en": "Only island nations", "hi": "केवल द्वीपीय देश"},
+        "c": {"en": "Colonial empires", "hi": "औपनिवेशिक साम्राज्य"},
+        "d": {"en": "City-states only", "hi": "केवल नगर-राज्य"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Which factors besides the form of government influence a country's economic development?",
+        "hi": "सरकार के रूप के अलावा कौन से कारक किसी देश के आर्थिक विकास को प्रभावित करते हैं?"
+      },
+      "options": {
+        "a": {"en": "Population size, global situation, cooperation from other countries, and economic priorities", "hi": "जनसंख्या का आकार, वैश्विक स्थिति, अन्य देशों से सहयोग और आर्थिक प्राथमिकताएँ"},
+        "b": {"en": "Only the national flag colour", "hi": "केवल राष्ट्रीय ध्वज का रंग"},
+        "c": {"en": "Number of television channels", "hi": "टेलीविजन चैनलों की संख्या"},
+        "d": {"en": "Height of the parliament building", "hi": "संसद भवन की ऊँचाई"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "How does democracy generally perform in reducing economic inequalities?",
+        "hi": "आर्थिक असमानताओं को कम करने के मामले में लोकतंत्र सामान्यतः कैसा प्रदर्शन करता है?"
+      },
+      "options": {
+        "a": {"en": "Despite political equality, economic inequalities often persist or grow", "hi": "राजनीतिक समानता के बावजूद आर्थिक असमानताएँ अक्सर बनी रहती हैं या बढ़ जाती हैं"},
+        "b": {"en": "It removes all income differences within one year", "hi": "यह एक वर्ष के भीतर सभी आय अंतर समाप्त कर देता है"},
+        "c": {"en": "It makes every citizen earn the exact same salary", "hi": "यह हर नागरिक को बिल्कुल समान वेतन दिलाता है"},
+        "d": {"en": "It completely bans private wealth", "hi": "यह निजी संपत्ति पर पूरी तरह रोक लगाता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "In a democracy, 'political equality' means that...",
+        "hi": "लोकतंत्र में 'राजनीतिक समानता' का अर्थ है कि..."
+      },
+      "options": {
+        "a": {"en": "All individuals have equal weight in electing representatives", "hi": "प्रतिनिधियों के चुनाव में सभी व्यक्तियों को समान महत्व (एक वोट, एक मूल्य) प्राप्त होता है"},
+        "b": {"en": "Only wealthy taxpayers can vote", "hi": "केवल अमीर करदाता ही मतदान कर सकते हैं"},
+        "c": {"en": "Only one religion can contest elections", "hi": "केवल एक धर्म के लोग चुनाव लड़ सकते हैं"},
+        "d": {"en": "Everyone must join the ruling party", "hi": "हर किसी को सत्ताधारी दल में शामिल होना होगा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What are the two essential conditions a democracy must fulfil to accommodate social diversity successfully?",
+        "hi": "सामाजिक विविधता को सफलतापूर्वक समायोजित करने के लिए किसी लोकतंत्र को किन दो आवश्यक शर्तों को पूरा करना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "The majority must work with the minority, and majority rule must not become rule by a majority community", "hi": "बहुमत को अल्पमत के साथ मिलकर काम करना चाहिए और बहुमत का शासन बहुसंख्यक समुदाय का शासन नहीं बनना चाहिए"},
+        "b": {"en": "Only the majority group may vote, and minority languages must be banned", "hi": "केवल बहुसंख्यक समूह को वोट का अधिकार हो और अल्पसंख्यक भाषाएँ बंद हों"},
+        "c": {"en": "Courts must be abolished and elections suspended", "hi": "न्यायालय समाप्त कर दिए जाएँ और चुनाव स्थगित हों"},
+        "d": {"en": "Different groups must live in separate countries", "hi": "विभिन्न समूहों को अलग-अलग देशों में रहना चाहिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "In a democracy, what does 'rule by majority' mean?",
+        "hi": "लोकतंत्र में 'बहुमत का शासन' से क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "For every decision or election, different persons and groups may and can form a majority", "hi": "प्रत्येक निर्णय या चुनाव में अलग-अलग व्यक्ति और समूह मिलकर बहुमत बना सकते हैं"},
+        "b": {"en": "One single religious or linguistic group rules permanently", "hi": "कोई एक ही धार्मिक या भाषाई समूह स्थायी रूप से शासन करे"},
+        "c": {"en": "Minorities have no constitutional rights", "hi": "अल्पसंख्यकों के पास कोई संवैधानिक अधिकार न हो"},
+        "d": {"en": "The army decides the winner", "hi": "सेना विजेता का निर्णय करे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which area is democracy's strongest achievement compared to other forms of government?",
+        "hi": "शासन के अन्य रूपों की तुलना में लोकतंत्र की सबसे बड़ी उपलब्धि किस क्षेत्र में मानी जाती है?"
+      },
+      "options": {
+        "a": {"en": "Promoting the dignity and freedom of the individual", "hi": "व्यक्ति की गरिमा और स्वतंत्रता को बढ़ावा देना"},
+        "b": {"en": "Eliminating all rainfall shortages", "hi": "वर्षा की सभी कमियों को समाप्त करना"},
+        "c": {"en": "Guaranteeing zero inflation", "hi": "शून्य मुद्रास्फीति की गारंटी देना"},
+        "d": {"en": "Preventing all natural disasters", "hi": "सभी प्राकृतिक आपदाओं को रोकना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "How has democracy strengthened the claims of disadvantaged and discriminated castes in India?",
+        "hi": "भारत में लोकतंत्र ने कमजोर और भेदभाव के शिकार जाति समूहों के दावों को कैसे मजबूत किया है?"
+      },
+      "options": {
+        "a": {"en": "By providing constitutional recognition to equal status and equal opportunity", "hi": "समान दर्जे और समान अवसर को संवैधानिक मान्यता देकर"},
+        "b": {"en": "By restoring hereditary untouchability", "hi": "वंशानुगत अस्पृश्यता को बहाल करके"},
+        "c": {"en": "By restricting voting rights to landlords", "hi": "मतदान का अधिकार केवल जमींदारों तक सीमित करके"},
+        "d": {"en": "By banning educational institutions", "hi": "शिक्षण संस्थानों पर प्रतिबंध लगाकर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "What is the key feature of public expectation from a working democracy?",
+        "hi": "कार्यशील लोकतंत्र से जनता की अपेक्षाओं की एक प्रमुख विशेषता क्या है?"
+      },
+      "options": {
+        "a": {"en": "As democracy passes one test, it produces another test—people keep expecting more and complaining about flaws", "hi": "जैसे ही लोकतंत्र एक परीक्षा पास करता है, एक और परीक्षा सामने आ जाती है—लोग अधिक अपेक्षा करते हैं और कमियों की शिकायत करते रहते हैं"},
+        "b": {"en": "Citizens stop caring about governance after one election", "hi": "एक चुनाव के बाद नागरिक शासन की परवाह बंद कर देते हैं"},
+        "c": {"en": "No citizen ever questions government policies", "hi": "कोई भी नागरिक सरकारी नीतियों पर सवाल नहीं उठाता"},
+        "d": {"en": "Democracy ends once a constitution is written", "hi": "संविधान बनते ही लोकतंत्र समाप्त हो जाता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What does the constant public criticism and complaint in a democracy actually show?",
+        "hi": "लोकतंत्र में जनता की निरंतर आलोचना और शिकायतें वास्तव में क्या दर्शाती हैं?"
+      },
+      "options": {
+        "a": {"en": "The success of the democratic project, transforming people from subjects into aware citizens", "hi": "लोकतांत्रिक परियोजना की सफलता, जिसने लोगों को प्रजा से जागरूक नागरिक में बदल दिया है"},
+        "b": {"en": "That dictatorship is better for freedom", "hi": "कि स्वतंत्रता के लिए तानाशाही बेहतर है"},
+        "c": {"en": "That elections should be abolished", "hi": "कि चुनाव समाप्त कर देने चाहिए"},
+        "d": {"en": "That citizens do not want rights", "hi": "कि नागरिक अधिकार नहीं चाहते"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which law in India is a powerful tool empowering citizens to find out what is happening inside the government?",
+        "hi": "भारत में कौन सा कानून नागरिकों को सरकार के कामकाज की जानकारी प्राप्त करने का सशक्त माध्यम है?"
+      },
+      "options": {
+        "a": {"en": "Right to Information Act (RTI)", "hi": "सूचना का अधिकार अधिनियम (RTI)"},
+        "b": {"en": "Rowlatt Act", "hi": "रॉलेट एक्ट"},
+        "c": {"en": "Vernacular Press Act", "hi": "वर्नाक्युलर प्रेस एक्ट"},
+        "d": {"en": "Salt Law", "hi": "नमक कानून"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Is democracy completely free of corruption?",
+        "hi": "क्या लोकतंत्र पूरी तरह से भ्रष्टाचार से मुक्त होता है?"
+      },
+      "options": {
+        "a": {"en": "No, democracies often frustrate people with corruption, though non-democracies are not less corrupt either", "hi": "नहीं, लोकतंत्र में भी भ्रष्टाचार के मामले होते हैं, हालाँकि गैर-लोकतांत्रिक शासन भी कम भ्रष्ट नहीं होते"},
+        "b": {"en": "Yes, corruption is impossible in democracies", "hi": "हाँ, लोकतंत्र में भ्रष्टाचार असंभव है"},
+        "c": {"en": "Corruption only exists in village panchayats", "hi": "भ्रष्टाचार केवल ग्राम पंचायतों में होता है"},
+        "d": {"en": "Yes, because democratic leaders never handle money", "hi": "हाँ, क्योंकि लोकतांत्रिक नेता कभी धन का लेन-देन नहीं करते"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which statement correctly compares the status of women in democracies versus non-democratic regimes?",
+        "hi": "लोकतंत्र और गैर-लोकतांत्रिक शासनों में महिलाओं की स्थिति की सही तुलना कौन सा कथन करता है?"
+      },
+      "options": {
+        "a": {"en": "Long struggles by women have created sensitivity that respect and equal treatment are necessary ingredients of a democratic society", "hi": "महिलाओं के लंबे संघर्षों ने यह संवेदनशीलता पैदा की है कि सम्मान और समान व्यवहार लोकतांत्रिक समाज के आवश्यक तत्व हैं"},
+        "b": {"en": "Women automatically hold 100% of seats in every democracy", "hi": "हर लोकतंत्र में महिलाएँ स्वतः 100% सीटें धारण करती हैं"},
+        "c": {"en": "Women have no voting rights in democracies", "hi": "लोकतंत्र में महिलाओं को वोट का अधिकार नहीं है"},
+        "d": {"en": "Equality is never recognised legally in democracies", "hi": "लोकतंत्र में समानता को कानूनी मान्यता कभी नहीं मिलती"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which of the following is a feature of a 'responsive' government?",
+        "hi": "निम्नलिखित में से कौन सी 'उत्तरदायी' (Responsive) सरकार की विशेषता है?"
+      },
+      "options": {
+        "a": {"en": "It listens to citizens' demands, debates public issues, and acts on people's needs", "hi": "यह नागरिकों की माँगों को सुनती है, जनहित के मुद्दों पर बहस करती है और लोगों की जरूरतों पर कार्य करती है"},
+        "b": {"en": "It ignores public protests completely", "hi": "यह जन-विरोधों को पूरी तरह अनदेखा करती है"},
+        "c": {"en": "It shuts down newspapers", "hi": "यह समाचार पत्र बंद कर देती है"},
+        "d": {"en": "It bans public meetings", "hi": "यह जनसभाओं पर रोक लगाती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "When evaluating democracy, what is the common mistake people make?",
+        "hi": "लोकतंत्र का मूल्यांकन करते समय लोग सामान्यतः क्या गलती करते हैं?"
+      },
+      "options": {
+        "a": {"en": "Thinking that democracy can solve all socio-economic and political problems by itself", "hi": "यह मान लेना कि लोकतंत्र अकेले ही सभी सामाजिक, आर्थिक और राजनीतिक समस्याओं को हल कर सकता है"},
+        "b": {"en": "Participating in local elections", "hi": "स्थानीय चुनावों में भाग लेना"},
+        "c": {"en": "Reading the Constitution", "hi": "संविधान पढ़ना"},
+        "d": {"en": "Checking election manifestos", "hi": "चुनावी घोषणापत्र देखना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Why is democracy better at handling social differences than dictatorships?",
+        "hi": "सामाजिक मतभेदों को सँभालने के मामले में लोकतंत्र तानाशाही से बेहतर क्यों है?"
+      },
+      "options": {
+        "a": {"en": "It develops a procedure to conduct competition and negotiate differences peacefully", "hi": "यह प्रतिस्पर्धा के लिए एक प्रक्रिया विकसित करता है और मतभेदों को शांतिपूर्ण बातचीत से सुलझाता है"},
+        "b": {"en": "It suppresses all minority opinions by force", "hi": "यह बलपूर्वक सभी अल्पसंख्यक विचारों को दबा देता है"},
+        "c": {"en": "It denies that differences exist", "hi": "यह मतभेदों के अस्तित्व को ही नकार देता है"},
+        "d": {"en": "It exiles dissenting citizens", "hi": "यह असहमत नागरिकों को देश से निकाल देता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "In terms of 'accountability', what can citizens do if a democratic government fails to perform?",
+        "hi": "'जवाबदेही' के संदर्भ में यदि कोई लोकतांत्रिक सरकार अच्छा प्रदर्शन करने में विफल रहती है, तो नागरिक क्या कर सकते हैं?"
+      },
+      "options": {
+        "a": {"en": "Vote the government out in the next regular election", "hi": "अगले नियमित चुनाव में उस सरकार को सत्ता से बाहर कर सकते हैं"},
+        "b": {"en": "Cancel the Constitution permanently", "hi": "संविधान को स्थायी रूप से रद्द कर सकते हैं"},
+        "c": {"en": "Hand power to a foreign monarch", "hi": "सत्ता किसी विदेशी राजा को सौंप सकते हैं"},
+        "d": {"en": "Never hold elections again", "hi": "दोबारा कभी चुनाव न कराएँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which of the following statements about democracy and economic development is accurate according to NCERT?",
+        "hi": "NCERT के अनुसार लोकतंत्र और आर्थिक विकास के संबंध में कौन सा कथन सही है?"
+      },
+      "options": {
+        "a": {"en": "The difference in growth rates between less-developed countries under dictatorship and democracy is negligible", "hi": "कम विकसित देशों में तानाशाही और लोकतंत्र के अंतर्गत आर्थिक विकास की दरों का अंतर नगण्य है"},
+        "b": {"en": "Democracies never grow economically", "hi": "लोकतंत्र कभी आर्थिक रूप से नहीं बढ़ते"},
+        "c": {"en": "Dictatorships have zero poverty", "hi": "तानाशाही देशों में गरीबी शून्य होती है"},
+        "d": {"en": "Economic growth depends only on the Prime Minister's age", "hi": "आर्थिक विकास केवल प्रधानमंत्री की आयु पर निर्भर करता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What does 'disparity' mean in the context of outcomes of democracy?",
+        "hi": "लोकतंत्र के परिणामों के संदर्भ में 'असमानता/विषमता' (Disparity) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "A great difference in income, wealth, or opportunities between different groups", "hi": "विभिन्न समूहों के बीच आय, संपत्ति या अवसरों में बड़ा अंतर"},
+        "b": {"en": "Equal distribution of land", "hi": "भूमि का समान वितरण"},
+        "c": {"en": "Identical wages for everyone", "hi": "सभी के लिए एकसमान वेतन"},
+        "d": {"en": "Uniform literacy in all districts", "hi": "सभी जिलों में एकसमान साक्षरता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Why does democracy remain the preferred form of government in South Asia (as shown by surveys in NCERT)?",
+        "hi": "NCERT में दिए गए सर्वेक्षणों के अनुसार दक्षिण एशिया में लोकतंत्र पसंदीदा शासन व्यवस्था क्यों बना हुआ है?"
+      },
+      "options": {
+        "a": {"en": "People across the region overwhelmingly support the idea of rule by elected representatives", "hi": "क्षेत्र के अधिकांश लोग निर्वाचित प्रतिनिधियों के शासन के विचार का पुरजोर समर्थन करते हैं"},
+        "b": {"en": "People prefer military coups", "hi": "लोग सैन्य तख्तापलट पसंद करते हैं"},
+        "c": {"en": "Voters dislike elections", "hi": "मतदाता चुनाव नापसंद करते हैं"},
+        "d": {"en": "Constitutions are banned", "hi": "संविधान प्रतिबंधित हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Which of the following is NOT an expected outcome of democracy?",
+        "hi": "निम्नलिखित में से कौन सा लोकतंत्र का अपेक्षित परिणाम नहीं है?"
+      },
+      "options": {
+        "a": {"en": "Suppression of public debate and open criticism", "hi": "सार्वजनिक बहस और खुली आलोचना का दमन"},
+        "b": {"en": "Regular, free, and fair elections", "hi": "नियमित, स्वतंत्र और निष्पक्ष चुनाव"},
+        "c": {"en": "Open public debate on major policies", "hi": "प्रमुख नीतियों पर खुली सार्वजनिक बहस"},
+        "d": {"en": "Citizens' right to information about government functioning", "hi": "सरकार के कामकाज के बारे में नागरिकों को सूचना का अधिकार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What transforms people from 'subjects' into 'citizens'?",
+        "hi": "कौन सी व्यवस्था लोगों को 'प्रजा' से 'नागरिक' में बदल देती है?"
+      },
+      "options": {
+        "a": {"en": "Democracy", "hi": "लोकतंत्र"},
+        "b": {"en": "Absolute monarchy", "hi": "निरंकुश राजतंत्र"},
+        "c": {"en": "Military dictatorship", "hi": "सैन्य तानाशाही"},
+        "d": {"en": "Colonial autocracy", "hi": "औपनिवेशिक निरंकुशता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "What is the relationship between 'deliberation' and the acceptability of democratic decisions?",
+        "hi": "'विचार-विमर्श' और लोकतांत्रिक निर्णयों की स्वीकार्यता के बीच क्या संबंध है?"
+      },
+      "options": {
+        "a": {"en": "Because decisions follow discussion and procedure, they are both more acceptable to people and more effective", "hi": "क्योंकि निर्णय चर्चा और प्रक्रिया के बाद होते हैं, इसलिए वे लोगों को अधिक स्वीकार्य और अधिक प्रभावी होते हैं"},
+        "b": {"en": "Deliberation makes decisions illegal", "hi": "विचार-विमर्श निर्णयों को अवैध बना देता है"},
+        "c": {"en": "People accept only secret orders without discussion", "hi": "लोग बिना चर्चा के केवल गुप्त आदेश स्वीकार करते हैं"},
+        "d": {"en": "Deliberation replaces the need for voting", "hi": "विचार-विमर्श मतदान की आवश्यकता को समाप्त कर देता है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "When is a democracy said to fail the condition of accommodating social diversity?",
+        "hi": "कोई लोकतंत्र सामाजिक विविधता को समायोजित करने की शर्त पर कब विफल माना जाता है?"
+      },
+      "options": {
+        "a": {"en": "When majority rule turns into rule by a majority community in terms of religion, race, or language", "hi": "जब बहुमत का शासन धर्म, नस्ल या भाषा के आधार पर बहुसंख्यक समुदाय के शासन में बदल जाए"},
+        "b": {"en": "When minority groups are consulted in policymaking", "hi": "जब नीति निर्माण में अल्पसंख्यक समूहों से परामर्श किया जाए"},
+        "c": {"en": "When different alliances compete in elections", "hi": "जब चुनावों में विभिन्न गठबंधन प्रतिस्पर्धा करें"},
+        "d": {"en": "When constitutional rights protect all citizens", "hi": "जब संवैधानिक अधिकार सभी नागरिकों की रक्षा करें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Which is the final and most important standard for judging any democracy?",
+        "hi": "किसी भी लोकतंत्र को परखने का अंतिम और सबसे महत्वपूर्ण मानदंड क्या है?"
+      },
+      "options": {
+        "a": {"en": "Whether it continuously produces accountable, responsive, and legitimate governance while upholding citizen dignity", "hi": "क्या यह नागरिकों की गरिमा बनाए रखते हुए निरंतर उत्तरदायी, जिम्मेदार और वैध शासन प्रदान करता है"},
+        "b": {"en": "Whether it builds the tallest monument", "hi": "क्या यह सबसे ऊँचा स्मारक बनाता है"},
+        "c": {"en": "Whether one party wins every single election forever", "hi": "क्या एक ही दल हमेशा हर चुनाव जीतता है"},
+        "d": {"en": "Whether citizens stop demanding better services", "hi": "क्या नागरिक बेहतर सेवाओं की माँग करना बंद कर देते हैं"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
