@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "chapter_title": "The Snake and the Mirror",
+    "chapter_title_hindi": "द स्नेक एंड द मिरर (साँप और दर्पण)",
+    "subject": "English (Beehive) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Ch5_TheSnakeAndTheMirror_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T20:30:00Z",
+    "notes": "Verified complete set of 30 bilingual questions covering the plot, characters, irony, humor, and themes of The Snake and the Mirror by Vaikom Muhammad Basheer."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of the story 'The Snake and the Mirror'?",
+        "hi": "'द स्नेक एंड द मिरर' कहानी के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Vaikom Muhammad Basheer", "hi": "वैकोम मुहम्मद बशीर"},
+        "b": {"en": "Katherine Mansfield", "hi": "कैथरीन मैन्सफील्ड"},
+        "c": {"en": "Isaac Asimov", "hi": "आइजैक असिमोव"},
+        "d": {"en": "A.P.J. Abdul Kalam", "hi": "ए.पी.जे. अब्दुल कलाम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What is the narrator's profession in the story?",
+        "hi": "कहानी में कथावाचक (narrator) का पेशा क्या है?"
+      },
+      "options": {
+        "a": {"en": "A school teacher", "hi": "एक स्कूल शिक्षक"},
+        "b": {"en": "A homeopath doctor", "hi": "एक होम्योपैथ डॉक्टर"},
+        "c": {"en": "A lawyer", "hi": "एक वकील"},
+        "d": {"en": "A journalist", "hi": "एक पत्रकार"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "From which language was this story translated into English?",
+        "hi": "यह कहानी किस भाषा से अंग्रेज़ी में अनुवादित की गई है?"
+      },
+      "options": {
+        "a": {"en": "Tamil", "hi": "तमिल"},
+        "b": {"en": "Malayalam", "hi": "मलयालम"},
+        "c": {"en": "Bengali", "hi": "बंगाली"},
+        "d": {"en": "Hindi", "hi": "हिंदी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What time was it when the doctor returned to his room?",
+        "hi": "जब डॉक्टर अपने कमरे में लौटे तो क्या समय हुआ था?"
+      },
+      "options": {
+        "a": {"en": "About eight o'clock", "hi": "लगभग आठ बजे"},
+        "b": {"en": "About ten o'clock", "hi": "लगभग दस बजे"},
+        "c": {"en": "Midnight", "hi": "आधी रात"},
+        "d": {"en": "Nine o'clock", "hi": "नौ बजे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which animals shared the doctor's rented room?",
+        "hi": "डॉक्टर के किराए के कमरे में और कौन से जीव रहते थे?"
+      },
+      "options": {
+        "a": {"en": "Dogs", "hi": "कुत्ते"},
+        "b": {"en": "Rats", "hi": "चूहे"},
+        "c": {"en": "Cats", "hi": "बिल्लियाँ"},
+        "d": {"en": "Pigeons", "hi": "कबूतर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Was the doctor's room electrified?",
+        "hi": "क्या डॉक्टर के कमरे में बिजली थी?"
+      },
+      "options": {
+        "a": {"en": "Yes, it had bright lights", "hi": "हाँ, उसमें तेज़ रोशनी थी"},
+        "b": {"en": "No, it was not electrified", "hi": "नहीं, उसमें बिजली नहीं थी"},
+        "c": {"en": "Only during the day", "hi": "केवल दिन के समय"},
+        "d": {"en": "It had a generator", "hi": "उसमें एक जनरेटर था"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What did the doctor light when he entered his room?",
+        "hi": "कमरे में प्रवेश करने पर डॉक्टर ने क्या जलाया?"
+      },
+      "options": {
+        "a": {"en": "A candle", "hi": "एक मोमबत्ती"},
+        "b": {"en": "A kerosene lamp", "hi": "एक मिट्टी के तेल का लैंप (लालटेन)"},
+        "c": {"en": "A torch", "hi": "एक टॉर्च"},
+        "d": {"en": "An electric bulb", "hi": "एक बिजली का बल्ब"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "How much money did the doctor have in his suitcase?",
+        "hi": "डॉक्टर के सूटकेस में कितने पैसे थे?"
+      },
+      "options": {
+        "a": {"en": "About sixty rupees", "hi": "लगभग साठ रुपये"},
+        "b": {"en": "About hundred rupees", "hi": "लगभग सौ रुपये"},
+        "c": {"en": "About five hundred rupees", "hi": "लगभग पाँच सौ रुपये"},
+        "d": {"en": "No money at all", "hi": "बिल्कुल भी पैसे नहीं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What was the color of the only coat the doctor owned?",
+        "hi": "डॉक्टर के पास मौजूद एकमात्र कोट का रंग क्या था?"
+      },
+      "options": {
+        "a": {"en": "White", "hi": "सफेद"},
+        "b": {"en": "Black", "hi": "काला"},
+        "c": {"en": "Blue", "hi": "नीला"},
+        "d": {"en": "Brown", "hi": "भूरा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What book did the doctor take out from the box beneath the table?",
+        "hi": "डॉक्टर ने मेज के नीचे रखे डिब्बे से कौन सी किताब निकाली?"
+      },
+      "options": {
+        "a": {"en": "The Bible", "hi": "द बाइबल"},
+        "b": {"en": "The Materia Medica", "hi": "द मटेरिया मेडिका"},
+        "c": {"en": "A novel", "hi": "एक उपन्यास"},
+        "d": {"en": "A dictionary", "hi": "एक शब्दकोश"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What was the first 'important' decision the doctor took while looking into the mirror?",
+        "hi": "दर्पण में देखते समय डॉक्टर ने पहला 'महत्वपूर्ण' निर्णय क्या लिया?"
+      },
+      "options": {
+        "a": {"en": "To buy a new house", "hi": "एक नया घर खरीदने का"},
+        "b": {"en": "To shave daily and grow a thin moustache", "hi": "रोज़ शेव करने और पतली मूँछ रखने का"},
+        "c": {"en": "To leave the town", "hi": "शहर छोड़ने का"},
+        "d": {"en": "To change his profession", "hi": "अपना पेशा बदलने का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What was the second 'earth-shaking' decision the doctor took?",
+        "hi": "डॉक्टर ने दूसरा 'बड़ा' (earth-shaking) निर्णय क्या लिया?"
+      },
+      "options": {
+        "a": {"en": "To become a surgeon", "hi": "एक सर्जन बनने का"},
+        "b": {"en": "To always keep that attractive smile on his face", "hi": "अपने चेहरे पर हमेशा वह आकर्षक मुस्कान बनाए रखने का"},
+        "c": {"en": "To marry a doctor immediately", "hi": "तुरंत एक डॉक्टर से शादी करने का"},
+        "d": {"en": "To shift to a bigger room", "hi": "एक बड़े कमरे में शिफ्ट होने का"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What kind of woman did the doctor initially want to marry?",
+        "hi": "डॉक्टर शुरू में किस तरह की महिला से शादी करना चाहते थे?"
+      },
+      "options": {
+        "a": {"en": "A thin and poor woman", "hi": "एक पतली और गरीब महिला"},
+        "b": {"en": "A fat woman doctor with plenty of money and a good medical practice", "hi": "एक मोटी महिला डॉक्टर जिसके पास खूब पैसा और अच्छी डॉक्टरी प्रैक्टिस हो"},
+        "c": {"en": "A famous actress", "hi": "एक प्रसिद्ध अभिनेत्री"},
+        "d": {"en": "A teacher", "hi": "एक शिक्षिका"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Why did the doctor want to marry a fat woman?",
+        "hi": "डॉक्टर एक मोटी महिला से शादी क्यों करना चाहते थे?"
+      },
+      "options": {
+        "a": {"en": "Because she could cook well", "hi": "क्योंकि वह अच्छा खाना बना सकेगी"},
+        "b": {"en": "Because if he made a silly mistake and ran away, she wouldn't be able to catch him", "hi": "क्योंकि अगर वह कोई मूर्खतापूर्ण गलती करके भाग जाए, तो वह उसे पकड़ नहीं पाएगी"},
+        "c": {"en": "Because his parents wanted it", "hi": "क्योंकि उसके माता-पिता ऐसा चाहते थे"},
+        "d": {"en": "Because she would look rich", "hi": "क्योंकि वह अमीर दिखेगी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What sound did the doctor hear three times from above?",
+        "hi": "डॉक्टर ने ऊपर से तीन बार कौन सी आवाज़ सुनी?"
+      },
+      "options": {
+        "a": {"en": "A ringing bell", "hi": "घंटी बजने की आवाज़"},
+        "b": {"en": "A familiar sound of rats moving on the beam", "hi": "शहतीर (beam) पर चूहों के चलने की जानी-पहचानी आवाज़"},
+        "c": {"en": "Loud thunder", "hi": "तेज़ बादल गरजने की आवाज़"},
+        "d": {"en": "Someone knocking at the door", "hi": "दरवाजे पर किसी की दस्तक"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What fell onto the back of the doctor's chair and then his shoulder?",
+        "hi": "डॉक्टर की कुर्सी के पिछले हिस्से और फिर उसके कंधे पर क्या गिरा?"
+      },
+      "options": {
+        "a": {"en": "A big rat", "hi": "एक बड़ा चूहा"},
+        "b": {"en": "A fat snake (cobra)", "hi": "एक मोटा साँप (कोबरा)"},
+        "c": {"en": "A rubber tube", "hi": "एक रबर की नली"},
+        "d": {"en": "A wooden beam", "hi": "एक लकड़ी का शहतीर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Around which arm did the snake coil itself?",
+        "hi": "साँप ने खुद को डॉक्टर के किस हाथ (बांह) के चारों ओर लपेटा?"
+      },
+      "options": {
+        "a": {"en": "Right arm", "hi": "दायाँ हाथ"},
+        "b": {"en": "Left arm above the elbow", "hi": "कोहनी के ऊपर बायाँ हाथ"},
+        "c": {"en": "Both legs", "hi": "दोनों पैर"},
+        "d": {"en": "Around his neck", "hi": "उसकी गर्दन के चारों ओर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "How far was the snake's hood from the doctor's face?",
+        "hi": "साँप का फन डॉक्टर के चेहरे से कितनी दूर था?"
+      },
+      "options": {
+        "a": {"en": "One or two feet", "hi": "एक या दो फीट"},
+        "b": {"en": "Hardly three or four inches", "hi": "मुश्किल से तीन या चार इंच"},
+        "c": {"en": "Ten inches", "hi": "दस इंच"},
+        "d": {"en": "Half a metre", "hi": "आधा मीटर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "How did the doctor react when the snake coiled around his arm?",
+        "hi": "जब साँप ने डॉक्टर के हाथ को लपेट लिया, तो उनकी क्या प्रतिक्रिया थी?"
+      },
+      "options": {
+        "a": {"en": "He jumped and ran away", "hi": "वह कूदे और भाग गए"},
+        "b": {"en": "He sat still like a stone image in the flesh", "hi": "वह मांस के बने पत्थर की मूर्ति की तरह बिल्कुल शांत बैठे रहे"},
+        "c": {"en": "He shouted for help", "hi": "उन्होंने मदद के लिए चिल्लाया"},
+        "d": {"en": "He tried to hit the snake", "hi": "उन्होंने साँप को मारने की कोशिश की"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What did the doctor feel when he was face-to-face with death?",
+        "hi": "जब डॉक्टर मौत के सामने थे, तो उन्हें कैसा महसूस हुआ?"
+      },
+      "options": {
+        "a": {"en": "He felt brave and strong", "hi": "उन्हें बहादुर और मजबूत महसूस हुआ"},
+        "b": {"en": "He felt the great presence of the Creator (God)", "hi": "उन्हें सृष्टिकर्ता (ईश्वर) की महान उपस्थिति का एहसास हुआ"},
+        "c": {"en": "He fell asleep", "hi": "वह सो गए"},
+        "d": {"en": "He started crying loudly", "hi": "वह जोर-जोर से रोने लगे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What medicine did the doctor realize he did NOT have in the room?",
+        "hi": "डॉक्टर को एहसास हुआ कि उनके कमरे में कौन सी दवा नहीं थी?"
+      },
+      "options": {
+        "a": {"en": "Fever medicine", "hi": "बुखार की दवा"},
+        "b": {"en": "Medicine for snakebite", "hi": "साँप काटने की दवा"},
+        "c": {"en": "Painkiller", "hi": "दर्द निवारक दवा"},
+        "d": {"en": "Bandages", "hi": "पट्टियाँ"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What saved the doctor's life from the snake?",
+        "hi": "साँप से डॉक्टर की जान किस चीज़ ने बचाई?"
+      },
+      "options": {
+        "a": {"en": "A snake charmer", "hi": "एक सपेरे ने"},
+        "b": {"en": "The mirror, as the snake got attracted to its own reflection", "hi": "दर्पण ने, क्योंकि साँप अपनी ही परछाई की ओर आकर्षित हो गया था"},
+        "c": {"en": "His friend's gun", "hi": "उसके दोस्त की बंदूक ने"},
+        "d": {"en": "The rats", "hi": "चूहों ने"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Where did the snake slither after uncoiling from the doctor's arm?",
+        "hi": "डॉक्टर के हाथ से उतरने के बाद साँप कहाँ सरक कर गया?"
+      },
+      "options": {
+        "a": {"en": "Out of the window", "hi": "खिड़की से बाहर"},
+        "b": {"en": "Onto the table toward the mirror", "hi": "मेज पर दर्पण की ओर"},
+        "c": {"en": "Under the bed", "hi": "बिस्तर के नीचे"},
+        "d": {"en": "Into the suitcase", "hi": "सूटकेस के अंदर"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Where did the doctor run after escaping from his room?",
+        "hi": "अपने कमरे से भागने के बाद डॉक्टर कहाँ गए?"
+      },
+      "options": {
+        "a": {"en": "To the police station", "hi": "पुलिस स्टेशन"},
+        "b": {"en": "To a friend's house", "hi": "अपने एक दोस्त के घर"},
+        "c": {"en": "To the hospital", "hi": "अस्पताल"},
+        "d": {"en": "To his parents' village", "hi": "अपने माता-पिता के गाँव"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What did the doctor do immediately upon reaching his friend's house?",
+        "hi": "अपने दोस्त के घर पहुँचते ही डॉक्टर ने तुरंत क्या किया?"
+      },
+      "options": {
+        "a": {"en": "He ate dinner", "hi": "उसने रात का खाना खाया"},
+        "b": {"en": "He smeared oil all over himself and took a bath", "hi": "उसने पूरे शरीर पर तेल मला और नहाया"},
+        "c": {"en": "He called the police", "hi": "उसने पुलिस को फोन किया"},
+        "d": {"en": "He wrote a letter", "hi": "उसने एक पत्र लिखा"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "When did the doctor return to his room to move his things?",
+        "hi": "डॉक्टर अपना सामान हटाने के लिए अपने कमरे में कब लौटे?"
+      },
+      "options": {
+        "a": {"en": "The same night", "hi": "उसी रात"},
+        "b": {"en": "The next morning at about eight-thirty", "hi": "अगली सुबह लगभग साढ़े आठ बजे"},
+        "c": {"en": "Two days later", "hi": "दो दिन बाद"},
+        "d": {"en": "After a week", "hi": "एक हफ्ते बाद"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What had happened to the doctor's room when he returned the next morning?",
+        "hi": "अगली सुबह जब डॉक्टर लौटे तो उनके कमरे में क्या हुआ था?"
+      },
+      "options": {
+        "a": {"en": "It was burnt down", "hi": "यह जलकर राख हो गया था"},
+        "b": {"en": "A thief had stolen almost everything", "hi": "एक चोर लगभग सब कुछ चुरा ले गया था"},
+        "c": {"en": "The snake was still there", "hi": "साँप अभी भी वहीं था"},
+        "d": {"en": "The roof had collapsed", "hi": "छत गिर गई थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "What was the one thing left behind by the thief?",
+        "hi": "चोर ने कौन सी एक चीज़ पीछे छोड़ दी थी?"
+      },
+      "options": {
+        "a": {"en": "His black coat", "hi": "उसका काला कोट"},
+        "b": {"en": "His dirty vest", "hi": "उसकी गंदी बनियान (vest)"},
+        "c": {"en": "His sixty rupees", "hi": "उसके साठ रुपये"},
+        "d": {"en": "The mirror", "hi": "दर्पण"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What kind of person did the doctor actually end up marrying?",
+        "hi": "डॉक्टर ने वास्तव में किस तरह की महिला से शादी की?"
+      },
+      "options": {
+        "a": {"en": "A fat doctor", "hi": "एक मोटी डॉक्टर"},
+        "b": {"en": "A thin and reedy person with the gift of a sprinter", "hi": "एक पतली और तेज़ दौड़ने वाली (sprinter) महिला"},
+        "c": {"en": "A wealthy businesswoman", "hi": "एक अमीर व्यवसायी महिला"},
+        "d": {"en": "He remained unmarried", "hi": "वह अविवाहित रहे"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the main theme of 'The Snake and the Mirror'?",
+        "hi": "'द स्नेक एंड द मिरर' का मुख्य विषय क्या है?"
+      },
+      "options": {
+        "a": {"en": "Medical science and hospitals", "hi": "चिकित्सा विज्ञान और अस्पताल"},
+        "b": {"en": "Human vanity, fear, and the irony of fate", "hi": "मनुष्य का घमंड (vanity), डर और भाग्य की विडंबना (irony)"},
+        "c": {"en": "How to catch snakes", "hi": "साँप कैसे पकड़ें"},
+        "d": {"en": "Life in big cities", "hi": "बड़े शहरों में जीवन"}
+      },
+      "correct_option": "b"
+    }
+  ]
+}
