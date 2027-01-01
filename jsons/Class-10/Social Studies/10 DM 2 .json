@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 2,
+    "chapter_title": "Survival Skills",
+    "chapter_title_hindi": "जीवन रक्षक कौशल",
+    "subject": "Disaster Management - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_DisasterManagement_Ch2_Survival_Skills_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:37:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering Search and Rescue (SAR), First Aid, ABC rule, CPR, burns, bleeding, fractures, shock, snakebites, and improvised stretchers."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "What is the main objective of a Search and Rescue (SAR) team during a disaster?",
+        "hi": "आपदा के दौरान खोज एवं बचाव दल (SAR) का मुख्य उद्देश्य क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "To locate trapped victims, rescue them safely, and provide immediate first aid", "hi": "फँसे हुए लोगों का पता लगाना, उन्हें सुरक्षित बाहर निकालना और तत्काल प्राथमिक उपचार देना"},
+        "b": {"en": "To collect property taxes from damaged houses", "hi": "क्षतिग्रस्त घरों से संपत्ति कर एकत्र करना"},
+        "c": {"en": "To rebuild shopping malls immediately", "hi": "तुरंत शॉपिंग मॉल का पुनर्निर्माण करना"},
+        "d": {"en": "To conduct annual school examinations", "hi": "वार्षिक स्कूल परीक्षाएँ आयोजित करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Which is the golden rule of Search and Rescue for volunteers?",
+        "hi": "स्वयंसेवकों के लिए खोज एवं बचाव का स्वर्णिम नियम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Do not become a victim yourself while trying to rescue others", "hi": "दूसरों को बचाने के प्रयास में स्वयं शिकार (घायल) न बनें"},
+        "b": {"en": "Always enter burning buildings alone without gear", "hi": "हमेशा बिना उपकरण के अकेले जलती इमारत में प्रवेश करें"},
+        "c": {"en": "Ignore structural cracks during rescue", "hi": "बचाव के दौरान इमारत की दरारों को अनदेखा करें"},
+        "d": {"en": "Move injured victims as fast as possible without checking for fractures", "hi": "हड्डी टूटने की जाँच किए बिना घायलों को तेजी से उठाएँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What does 'ABC' stand for in emergency First Aid?",
+        "hi": "आपातकालीन प्राथमिक उपचार (First Aid) में 'ABC' का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Airway, Breathing, Circulation", "hi": "वायुमार्ग (Airway), श्वसन (Breathing), रक्त परिसंचरण (Circulation)"},
+        "b": {"en": "Ambulance, Bandage, Medicine", "hi": "एम्बुलेंस, पट्टी, दवा"},
+        "c": {"en": "Alert, Build, Carry", "hi": "सतर्क, निर्माण, उठाना"},
+        "d": {"en": "Aid, Blood, Care", "hi": "सहायता, रक्त, देखभाल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What is the immediate first aid step to control severe external bleeding from a wound?",
+        "hi": "घाव से गंभीर बाहरी रक्तस्राव को रोकने के लिए तत्काल प्राथमिक उपचार क्या है?"
+      },
+      "options": {
+        "a": {"en": "Apply firm, direct pressure on the wound using a clean cloth or sterile dressing and elevate the limb", "hi": "साफ कपड़े या पट्टी से घाव पर सीधा दबाव डालें और अंग को थोड़ा ऊपर उठाएँ"},
+        "b": {"en": "Rub mud or ash on the wound", "hi": "घाव पर मिट्टी या राख मलें"},
+        "c": {"en": "Pour hot boiling water on the cut", "hi": "कटे हुए स्थान पर उबलता पानी डालें"},
+        "d": {"en": "Ignore it until the next morning", "hi": "अगली सुबह तक उसे अनदेखा करें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What should you do FIRST for a minor thermal burn?",
+        "hi": "हल्के जलने (minor burn) पर सबसे पहले क्या करना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Hold the burnt area under cool (not ice-cold) running water for 10–15 minutes", "hi": "जले हुए हिस्से को 10–15 मिनट तक ठंडे (बर्फ जैसे नहीं) बहते पानी के नीचे रखें"},
+        "b": {"en": "Apply toothpaste, butter, or ink", "hi": "टूथपेस्ट, मक्खन या स्याही लगाएँ"},
+        "c": {"en": "Burst all blisters with a needle immediately", "hi": "तुरंत सुई से सभी फफोले फोड़ दें"},
+        "d": {"en": "Wrap tightly with rough woollen cloth", "hi": "खुरदुरे ऊनी कपड़े से कसकर बाँध दें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Why should you NOT burst blisters formed by a burn?",
+        "hi": "जलने से बने फफोलों को क्यों नहीं फोड़ना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Intact blisters protect the underlying skin from infection", "hi": "बिना फूटे फफोले अंदर की त्वचा को संक्रमण से बचाते हैं"},
+        "b": {"en": "Blisters stop bones from breaking", "hi": "फफोले हड्डियों को टूटने से रोकते हैं"},
+        "c": {"en": "They help the victim breathe faster", "hi": "वे पीड़ित को तेज सांस लेने में मदद करते हैं"},
+        "d": {"en": "Bursting them causes rain", "hi": "उन्हें फोड़ने से बारिश होती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What is the main principle of first aid for a suspected bone fracture?",
+        "hi": "हड्डी टूटने (फ्रैक्चर) की आशंका होने पर प्राथमिक उपचार का मुख्य सिद्धांत क्या है?"
+      },
+      "options": {
+        "a": {"en": "Immobilise the injured part using a splint and avoid moving it unnecessarily", "hi": "स्प्लिंट (खपच्ची) की मदद से घायल हिस्से को स्थिर करें और उसे अनावश्यक न हिलाएँ"},
+        "b": {"en": "Pull and twist the bone hard to set it back", "hi": "हड्डी को वापस बैठाने के लिए जोर से खींचें और मरोड़ें"},
+        "c": {"en": "Ask the victim to run on the injured leg", "hi": "पीड़ित को घायल पैर पर दौड़ने को कहें"},
+        "d": {"en": "Massage the fractured joint vigorously", "hi": "टूटे हुए जोड़ की जोरदार मालिश करें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Which everyday items can be used as an improvised splint in an emergency?",
+        "hi": "आपातकाल में अस्थायी स्प्लिंट (खपच्ची) के रूप में किन सामान्य वस्तुओं का उपयोग किया जा सकता है?"
+      },
+      "options": {
+        "a": {"en": "Folded newspapers, cardboard, wooden sticks, or umbrellas tied gently with cloth", "hi": "मुड़े हुए अखबार, गत्ता, लकड़ी की छड़ियाँ या छाते, जिन्हें कपड़े से हल्के हाथ बाँधा जाए"},
+        "b": {"en": "Glass bottles and sharp metal wires", "hi": "काँच की बोतलें और नुकीले धातु के तार"},
+        "c": {"en": "Hot iron rods", "hi": "गर्म लोहे की छड़ें"},
+        "d": {"en": "Thin wet tissue paper only", "hi": "केवल पतला गीला टिशू पेपर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "What is 'CPR' in life-saving first aid?",
+        "hi": "जीवन रक्षक प्राथमिक उपचार में 'CPR' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Cardiopulmonary Resuscitation", "hi": "कार्डियोपल्मोनरी रिससिटेशन (हृदय-फुफ्फुसीय पुनर्जीवन)"},
+        "b": {"en": "Central Police Rescue", "hi": "केंद्रीय पुलिस बचाव"},
+        "c": {"en": "Civil Protection Rule", "hi": "नागरिक सुरक्षा नियम"},
+        "d": {"en": "Community Power Relief", "hi": "सामुदायिक बिजली राहत"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What is the correct immediate first aid for a person who has fainted and is breathing normally?",
+        "hi": "यदि कोई व्यक्ति बेहोश हो गया है और सामान्य रूप से सांस ले रहा है, तो तत्काल प्राथमिक उपचार क्या है?"
+      },
+      "options": {
+        "a": {"en": "Lay the person flat on their back, loosen tight clothing, and elevate their legs slightly", "hi": "व्यक्ति को पीठ के बल सीधा लिटाएँ, तंग कपड़े ढीले करें और उसके पैरों को थोड़ा ऊपर उठाएँ"},
+        "b": {"en": "Make the person stand and walk immediately", "hi": "व्यक्ति को तुरंत खड़ा करके चलाएँ"},
+        "c": {"en": "Force hot tea into the unconscious person's mouth", "hi": "बेहोश व्यक्ति के मुँह में जबरन गर्म चाय डालें"},
+        "d": {"en": "Slap the face repeatedly", "hi": "बार-बार चेहरे पर थप्पड़ मारें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "What should you NEVER do when treating a victim of a venomous snakebite?",
+        "hi": "जहरीले साँप के काटने पर पीड़ित का उपचार करते समय आपको क्या कभी नहीं करना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Do not cut the wound or try to suck out the venom with your mouth", "hi": "घाव पर चीरा न लगाएँ और मुँह से जहर चूसने की कोशिश न करें"},
+        "b": {"en": "Keep the victim calm and still", "hi": "पीड़ित को शांत और स्थिर रखें"},
+        "c": {"en": "Transport the victim to the nearest hospital quickly", "hi": "पीड़ित को तुरंत नजदीकी अस्पताल पहुँचाएँ"},
+        "d": {"en": "Remove tight rings, watches, or jewellery near the bite", "hi": "काटे गए स्थान के पास से अंगूठी, घड़ी या तंग आभूषण हटा दें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which emergency rescue carry method is best for a single rescuer moving an unconscious victim through a smoke-filled room?",
+        "hi": "धुएँ से भरे कमरे में एक अकेले बचावकर्ता द्वारा बेहोश पीड़ित को निकालने की सबसे उपयुक्त विधि कौन सी है?"
+      },
+      "options": {
+        "a": {"en": "Low crawl / dragging by ankles or shoulders close to the floor", "hi": "फर्श के पास नीचे झुककर खींचना (drag method)"},
+        "b": {"en": "Standing upright and shouting", "hi": "सीधे खड़े होकर चिल्लाना"},
+        "c": {"en": "Leaving the victim near the ceiling", "hi": "पीड़ित को छत के पास छोड़ देना"},
+        "d": {"en": "Running with the victim held above the head", "hi": "पीड़ित को सिर से ऊपर उठाकर दौड़ना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which carry method is best suited when a single rescuer has to carry a light, conscious or unconscious victim over a longer distance without spinal injury?",
+        "hi": "जब रीढ़ की हड्डी में चोट न हो और एक अकेले बचावकर्ता को पीड़ित को थोड़ी लंबी दूरी तक ले जाना हो, तो कौन सी विधि उपयुक्त है?"
+      },
+      "options": {
+        "a": {"en": "Fireman's lift", "hi": "फायरमैन लिफ्ट (कंधे पर उठाना)"},
+        "b": {"en": "Pulling by hair", "hi": "बालों से खींचना"},
+        "c": {"en": "Dragging down stairs head-first", "hi": "सिर के बल सीढ़ियों से खींचना"},
+        "d": {"en": "One-hand finger pull", "hi": "एक उंगली से खींचना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Which two-rescuer carry uses four hands interlocked to form a seat for a conscious victim?",
+        "hi": "दो बचावकर्ताओं द्वारा एक होश में मौजूद पीड़ित के लिए चार हाथों को जोड़कर सीट बनाने वाली विधि क्या कहलाती है?"
+      },
+      "options": {
+        "a": {"en": "Four-handed seat carry", "hi": "फोर-हैंडेड सीट कैरी (चार हाथ की कुर्सी विधि)"},
+        "b": {"en": "Cradle carry", "hi": "क्रेडल कैरी"},
+        "c": {"en": "Pack-strap carry", "hi": "पैक-स्ट्रैप कैरी"},
+        "d": {"en": "Blanket drag", "hi": "कंबल घसीट विधि"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Which items can be used to make an improvised stretcher during an emergency?",
+        "hi": "आपातकाल में अस्थायी स्ट्रेचर बनाने के लिए किन वस्तुओं का उपयोग किया जा सकता है?"
+      },
+      "options": {
+        "a": {"en": "Two sturdy bamboo/wooden poles and a blanket, bedsheet, or buttoned-up shirts", "hi": "दो मजबूत बाँस/लकड़ी के डंडे और एक कंबल, चादर या बटन बंद की हुई शर्ट"},
+        "b": {"en": "Thin plastic grocery bags only", "hi": "केवल पतली प्लास्टिक की थैलियाँ"},
+        "c": {"en": "Wet newspapers only", "hi": "केवल गीले अखबार"},
+        "d": {"en": "Loose sand and pebbles", "hi": "ढीली रेत और कंकड़"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "In a disaster, what is the purpose of 'Triage'?",
+        "hi": "आपदा में 'ट्रायज' (Triage) का क्या उद्देश्य होता है?"
+      },
+      "options": {
+        "a": {"en": "Sorting victims based on the severity of their injuries to prioritise treatment", "hi": "उपचार की प्राथमिकता तय करने के लिए चोट की गंभीरता के आधार पर घायलों का वर्गीकरण करना"},
+        "b": {"en": "Distributing cinema tickets", "hi": "सिनेमा टिकट बाँटना"},
+        "c": {"en": "Counting damaged vehicles only", "hi": "केवल क्षतिग्रस्त वाहनों की गिनती करना"},
+        "d": {"en": "Closing down hospitals", "hi": "अस्पताल बंद करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "If a person is suspected of having a spinal or neck injury, what is the most critical rule?",
+        "hi": "यदि किसी व्यक्ति की रीढ़ या गर्दन में चोट होने की आशंका हो, तो सबसे महत्वपूर्ण नियम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Do not move the head, neck, or back unless in immediate life-threatening danger; keep them aligned", "hi": "जब तक तत्काल जान का खतरा न हो, सिर, गर्दन या पीठ को बिल्कुल न हिलाएँ; उन्हें सीधा स्थिर रखें"},
+        "b": {"en": "Bend the neck forward and backward", "hi": "गर्दन को आगे और पीछे मोड़ें"},
+        "c": {"en": "Carry the person in a Fireman's lift", "hi": "व्यक्ति को फायरमैन लिफ्ट से ले जाएँ"},
+        "d": {"en": "Ask the victim to sit up and touch their toes", "hi": "पीड़ित को बैठकर पैर छूने को कहें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What is the basic survival action inside a room during an earthquake?",
+        "hi": "भूकंप के दौरान कमरे के अंदर बुनियादी जीवन रक्षक कदम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Drop, Cover, and Hold On (under a sturdy table/desk away from windows)", "hi": "झुकें, ढँकें और पकड़ें (खिड़कियों से दूर मजबूत मेज या डेस्क के नीचे)"},
+        "b": {"en": "Use the elevator to reach the terrace", "hi": "छत पर जाने के लिए लिफ्ट का उपयोग करें"},
+        "c": {"en": "Stand right next to glass windows", "hi": "काँच की खिड़कियों के ठीक बगल में खड़े हों"},
+        "d": {"en": "Light matchsticks to check for gas leaks", "hi": "गैस रिसाव जाँचने के लिए माचिस जलाएँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What does the first aid acronym 'RICE' stand for in treating sprains and soft-tissue injuries?",
+        "hi": "मोच और कोमल ऊतकों की चोट के उपचार में 'RICE' का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Rest, Ice, Compression, Elevation", "hi": "आराम (Rest), बर्फ (Ice), दबाव/पट्टी (Compression), ऊँचाई (Elevation)"},
+        "b": {"en": "Run, Jump, Carry, Exercise", "hi": "दौड़ना, कूदना, उठाना, व्यायाम"},
+        "c": {"en": "Read, Inform, Call, Exit", "hi": "पढ़ना, सूचित करना, कॉल करना, बाहर निकलना"},
+        "d": {"en": "Rub, Iron, Cut, Eat", "hi": "रगड़ना, इस्त्री करना, काटना, खाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which essential step should you take BEFORE helping a person suffering from an electric shock?",
+        "hi": "बिजली का झटका लगे व्यक्ति की मदद करने से पहले कौन सा आवश्यक कदम उठाना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Switch off the main power supply or separate the victim using a dry non-conducting wooden stick", "hi": "मुख्य बिजली आपूर्ति बंद करें या सूखी लकड़ी के डंडे जैसी कुचालक वस्तु से पीड़ित को अलग करें"},
+        "b": {"en": "Grab the victim with bare wet hands immediately", "hi": "तुरंत गीले खाली हाथों से पीड़ित को पकड़ें"},
+        "c": {"en": "Pour buckets of water on the live wire", "hi": "जीवित तार पर पानी की बाल्टियाँ डालें"},
+        "d": {"en": "Use a wet metal rod to pull the wire", "hi": "तार खींचने के लिए गीली धातु की छड़ का उपयोग करें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What should you do if a person's clothes catch fire?",
+        "hi": "यदि किसी व्यक्ति के कपड़ों में आग लग जाए तो क्या करना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Stop, Drop, and Roll on the ground, or smother the flames with a thick blanket", "hi": "रुकें, जमीन पर लेटें और लुढ़कें (Stop, Drop, Roll) या मोटे कंबल से आग दबाएँ"},
+        "b": {"en": "Ask the person to run fast outdoors", "hi": "व्यक्ति को बाहर तेज दौड़ने को कहें"},
+        "c": {"en": "Fan the flames with a newspaper", "hi": "अखबार से आग को हवा दें"},
+        "d": {"en": "Spray perfume on the clothes", "hi": "कपड़ों पर परफ्यूम छिड़कें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What is a key first-aid goal when caring for a victim in 'shock' (pale, cold/clammy skin, rapid weak pulse)?",
+        "hi": "'सदमे' (Shock—पीला पड़ना, ठंडी/पसीने वाली त्वचा, तेज कमजोर नाड़ी) की स्थिति में पीड़ित की देखभाल का मुख्य लक्ष्य क्या है?"
+      },
+      "options": {
+        "a": {"en": "Keep the victim warm with a blanket, lie them flat, elevate legs slightly, and seek urgent medical help", "hi": "पीड़ित को कंबल से गर्म रखें, सीधा लिटाएँ, पैर थोड़ा ऊपर उठाएँ और तुरंत चिकित्सा सहायता लें"},
+        "b": {"en": "Give them a cold shower immediately", "hi": "तुरंत ठंडे पानी से नहलाएँ"},
+        "c": {"en": "Make them jump up and down", "hi": "उन्हें ऊपर-नीचे कूदने को कहें"},
+        "d": {"en": "Crowd closely around them blocking fresh air", "hi": "ताजी हवा रोककर उनके चारों ओर भीड़ लगाएँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which essential items belong in a standard school or home First Aid Box?",
+        "hi": "एक मानक स्कूल या घर के प्राथमिक उपचार बॉक्स (First Aid Box) में कौन सी आवश्यक वस्तुएँ होनी चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Sterile gauze, bandages, antiseptic solution, adhesive tape, scissors, gloves, and ORS packets", "hi": "विसंक्रमित गॉज, पट्टियाँ, एंटीसेप्टिक घोल, चिपकने वाला टेप, कैंची, दस्ताने और ORS पैकेट"},
+        "b": {"en": "Firecrackers and matchboxes", "hi": "पटाखे और माचिस की डिब्बियाँ"},
+        "c": {"en": "Paint brushes and glue guns", "hi": "पेंट ब्रश और गोंद"},
+        "d": {"en": "Old newspapers only", "hi": "केवल पुराने अखबार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What does 'ORS' stand for, used to treat dehydration during heatstroke or diarrhoea?",
+        "hi": "लू या दस्त में निर्जलीकरण के उपचार के लिए प्रयुक्त 'ORS' का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Oral Rehydration Solution", "hi": "ओरल रिहाइड्रेशन सॉल्यूशन (मौखिक पुनर्जलीकरण घोल)"},
+        "b": {"en": "Official Rescue System", "hi": "आधिकारिक बचाव प्रणाली"},
+        "c": {"en": "Oxygen Reserve Supply", "hi": "ऑक्सीजन आरक्षित आपूर्ति"},
+        "d": {"en": "Outdoor Relief Service", "hi": "आउटडोर राहत सेवा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "During search operations in collapsed buildings, which simple signal can rescuers use to locate conscious trapped victims?",
+        "hi": "ढही हुई इमारतों में खोज अभियान के दौरान होश में मौजूद फँसे पीड़ितों का पता लगाने के लिए बचावकर्ता कौन सा सरल तरीका अपनाते हैं?"
+      },
+      "options": {
+        "a": {"en": "Shouting/whistling and listening carefully in silence for tapping or voices", "hi": "आवाज लगाना/सीटी बजाना और शांत रहकर खटखटाने या आवाज की ध्वनि ध्यान से सुनना"},
+        "b": {"en": "Playing loud DJ music", "hi": "तेज डीजे संगीत बजाना"},
+        "c": {"en": "Using heavy bulldozers blindly without checking", "hi": "बिना जाँचे अंधाधुंध भारी बुलडोजर चलाना"},
+        "d": {"en": "Flooding the rubble with water", "hi": "मलबे को पानी से भर देना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Which single national emergency helpline number works across India for police, fire, and ambulance services?",
+        "hi": "पुलिस, फायर और एम्बुलेंस सेवाओं के लिए पूरे भारत में कौन सा एकल राष्ट्रीय आपातकालीन हेल्पलाइन नंबर काम करता है?"
+      },
+      "options": {
+        "a": {"en": "112", "hi": "112"},
+        "b": {"en": "190", "hi": "190"},
+        "c": {"en": "144", "hi": "144"},
+        "d": {"en": "199", "hi": "199"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Why should rescuers tie a cloth over their nose and mouth (or use a wet cloth) in a smoky environment?",
+        "hi": "धुएँ से भरे वातावरण में बचावकर्ताओं को अपनी नाक और मुँह पर कपड़ा (या गीला कपड़ा) क्यों बाँधना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "To filter out some smoke particles and reduce inhalation of toxic fumes", "hi": "धुएँ के कुछ कणों को छानने और जहरीले धुएँ को सांस के साथ अंदर जाने से कम करने के लिए"},
+        "b": {"en": "To make breathing harder on purpose", "hi": "जानबूझकर सांस लेना कठिन बनाने के लिए"},
+        "c": {"en": "To stop seeing the exit door", "hi": "बाहर निकलने का दरवाजा न देखने के लिए"},
+        "d": {"en": "To increase body temperature", "hi": "शरीर का तापमान बढ़ाने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Which knot is commonly taught in basic rescue and survival skills for tying two ropes of equal thickness or finishing a bandage?",
+        "hi": "समान मोटाई की दो रस्सियों को जोड़ने या पट्टी बाँधने के लिए बुनियादी बचाव कौशल में कौन सी गाँठ सिखाई जाती है?"
+      },
+      "options": {
+        "a": {"en": "Square knot (Reef knot)", "hi": "रीफ नॉट / स्क्वायर नॉट (चौकोर गाँठ)"},
+        "b": {"en": "Loose slip loop", "hi": "ढीला सरकने वाला फंदा"},
+        "c": {"en": "Tangled bundle", "hi": "उलझा हुआ गुच्छा"},
+        "d": {"en": "No knot at all", "hi": "कोई गाँठ नहीं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which step is part of the 'recovery position' for an unconscious victim who is breathing normally and has no spinal injury?",
+        "hi": "ऐसे बेहोश पीड़ित के लिए जो सामान्य रूप से सांस ले रहा हो और जिसे रीढ़ की चोट न हो, 'रिकवरी पोजीशन' में क्या किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Gently rolling the person onto their side so the airway stays clear and fluids can drain", "hi": "व्यक्ति को धीरे से करवट लिटाना ताकि वायुमार्ग साफ रहे और तरल पदार्थ बाहर निकल सकें"},
+        "b": {"en": "Propping them upright against a glass wall", "hi": "उन्हें काँच की दीवार के सहारे सीधा बैठाना"},
+        "c": {"en": "Placing heavy pillows over their face", "hi": "उनके चेहरे पर भारी तकिए रखना"},
+        "d": {"en": "Leaving them face-down on soft sand", "hi": "उन्हें मुलायम रेत पर उल्टा लिटा देना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the most important personal quality of an effective disaster rescue volunteer?",
+        "hi": "एक प्रभावी आपदा बचाव स्वयंसेवक का सबसे महत्वपूर्ण व्यक्तिगत गुण क्या है?"
+      },
+      "options": {
+        "a": {"en": "Staying calm, observant, disciplined, and working as a team", "hi": "शांत, सतर्क, अनुशासित रहना और एक टीम के रूप में कार्य करना"},
+        "b": {"en": "Panicking and shouting instructions randomly", "hi": "घबराना और बिना सोचे-समझे चिल्लाना"},
+        "c": {"en": "Ignoring safety rules completely", "hi": "सुरक्षा नियमों की पूरी तरह अनदेखी करना"},
+        "d": {"en": "Working alone without informing anyone", "hi": "किसी को बताए बिना अकेले काम करना"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
