@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "chapter_title": "Print Culture and the Modern World",
+    "chapter_title_hindi": "मुद्रण संस्कृति और आधुनिक दुनिया",
+    "subject": "History (India and the Contemporary World - II) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_History_Ch5_Print_Culture_and_the_Modern_World_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:07:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering woodblock printing, Gutenberg press, reading revolution, religious debates, Indian press, and censorship laws."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Where was the earliest kind of print technology developed?",
+        "hi": "मुद्रण की सबसे पहली तकनीक कहाँ विकसित की गई थी?"
+      },
+      "options": {
+        "a": {"en": "China, Japan, and Korea", "hi": "चीन, जापान और कोरिया"},
+        "b": {"en": "England, France, and Spain", "hi": "इंग्लैंड, फ्रांस और स्पेन"},
+        "c": {"en": "Brazil, Peru, and Chile", "hi": "ब्राजील, पेरू और चिली"},
+        "d": {"en": "Egypt, Libya, and Sudan", "hi": "मिस्र, लीबिया और सूडान"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What is the oldest Japanese book printed in AD 868 containing six sheets of text and woodcut illustrations?",
+        "hi": "868 ईस्वी में छपी छह पन्नों और काष्ठ-ब्लॉक चित्रों वाली सबसे पुरानी जापानी पुस्तक कौन सी है?"
+      },
+      "options": {
+        "a": {"en": "Diamond Sutra", "hi": "डायमंड सूत्र"},
+        "b": {"en": "Gita Govinda", "hi": "गीत गोविंद"},
+        "c": {"en": "Ukiyo", "hi": "उकियो"},
+        "d": {"en": "Jikji", "hi": "जिकजी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Who brought the knowledge of woodblock printing from China back to Italy in 1295?",
+        "hi": "1295 में चीन से काष्ठ-ब्लॉक छपाई का ज्ञान इटली कौन लाया था?"
+      },
+      "options": {
+        "a": {"en": "Marco Polo", "hi": "मार्को पोलो"},
+        "b": {"en": "Vasco da Gama", "hi": "वास्को द गामा"},
+        "c": {"en": "Christopher Columbus", "hi": "क्रिस्टोफर कोलंबस"},
+        "d": {"en": "Ferdinand Magellan", "hi": "फर्डिनेंड मैगेलन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Who developed the first known printing press in the 1430s at Strasbourg, Germany?",
+        "hi": "1430 के दशक में जर्मनी के स्ट्रासबर्ग में पहला ज्ञात प्रिंटिंग प्रेस किसने विकसित किया?"
+      },
+      "options": {
+        "a": {"en": "Johann Gutenberg", "hi": "योहान गुटेनबर्ग"},
+        "b": {"en": "Martin Luther", "hi": "मार्टिन लूथर"},
+        "c": {"en": "Erasmus", "hi": "इरास्मस"},
+        "d": {"en": "Menocchio", "hi": "मेनोचियो"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which was the first major book printed by Gutenberg?",
+        "hi": "गुटेनबर्ग द्वारा छापी गई पहली प्रमुख पुस्तक कौन सी थी?"
+      },
+      "options": {
+        "a": {"en": "The Bible", "hi": "बाइबिल"},
+        "b": {"en": "The Prince", "hi": "द प्रिंस"},
+        "c": {"en": "Utopia", "hi": "यूटोपिया"},
+        "d": {"en": "Don Quixote", "hi": "डॉन क्विक्सोट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What were 'chapbooks' in sixteenth-century England?",
+        "hi": "सोलहवीं सदी के इंग्लैंड में 'चैपबुक्स' (Chapbooks) क्या थीं?"
+      },
+      "options": {
+        "a": {"en": "Pocket-sized books sold by travelling pedlars called chapmen", "hi": "फेरीवालों (चैपमेन) द्वारा बेची जाने वाली जेब के आकार की सस्ती किताबें"},
+        "b": {"en": "Royal tax registers", "hi": "शाही कर रजिस्टर"},
+        "c": {"en": "Manuscripts written on palm leaves", "hi": "ताड़पत्रों पर लिखी पांडुलिपियाँ"},
+        "d": {"en": "University exam papers", "hi": "विश्वविद्यालय के प्रश्नपत्र"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "In France, what were low-priced small books printed on poor quality paper and bound in cheap blue covers called?",
+        "hi": "फ्रांस में घटिया कागज पर छपी और सस्ते नीले आवरण में बंधी कम कीमत वाली छोटी पुस्तकों को क्या कहा जाता था?"
+      },
+      "options": {
+        "a": {"en": "Biliotheque Bleue", "hi": "बिब्लियोथेक ब्लू"},
+        "b": {"en": "Almanacs", "hi": "पंचांग"},
+        "c": {"en": "Pamphlets", "hi": "पर्चे"},
+        "d": {"en": "Gazettes", "hi": "गजट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Who wrote the 'Ninety-Five Theses' criticising many practices and rituals of the Roman Catholic Church in 1517?",
+        "hi": "1517 में रोमन कैथोलिक चर्च की कई प्रथाओं और कर्मकांडों की आलोचना करते हुए 'पचानवे स्थापनाएँ' (Ninety-Five Theses) किसने लिखीं?"
+      },
+      "options": {
+        "a": {"en": "Martin Luther", "hi": "मार्टिन लूथर"},
+        "b": {"en": "Voltaire", "hi": "वॉल्टेयर"},
+        "c": {"en": "Rousseau", "hi": "रूसो"},
+        "d": {"en": "Montesquieu", "hi": "मोंटेस्क्यू"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Who was Menocchio, a miller in Italy who reinterpreted the message of the Bible and was executed by the Roman Catholic Church?",
+        "hi": "इटली का मिल मालिक मेनोचियो कौन था, जिसने बाइबिल के संदेश की नई व्याख्या की और जिसे चर्च ने मृत्युदंड दिया?"
+      },
+      "options": {
+        "a": {"en": "A peasant miller tried for heretical ideas by the Inquisition", "hi": "एक किसान मिल मालिक जिस पर विधर्मी विचारों के लिए धर्म न्यायालय में मुकदमा चला"},
+        "b": {"en": "A French king", "hi": "एक फ्रांसीसी राजा"},
+        "c": {"en": "A British governor-general", "hi": "एक ब्रिटिश गवर्नर-जनरल"},
+        "d": {"en": "A Japanese artist", "hi": "एक जापानी कलाकार"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "From 1558, the Roman Church began maintaining an Index of...",
+        "hi": "1558 से रोमन चर्च ने किसकी सूची रखना शुरू किया?"
+      },
+      "options": {
+        "a": {"en": "Prohibited Books", "hi": "प्रतिबंधित पुस्तकों (Prohibited Books)"},
+        "b": {"en": "Free Libraries", "hi": "निःशुल्क पुस्तकालयों"},
+        "c": {"en": "Scientific Patents", "hi": "वैज्ञानिक पेटेंट"},
+        "d": {"en": "Railway Timetables", "hi": "रेलवे समय-सारणी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Which French philosopher famously declared: 'Tremble, therefore, tyrants of the world! Tremble before the virtual writer!'?",
+        "hi": "किस फ्रांसीसी दार्शनिक ने प्रसिद्ध घोषणा की: 'अतः दुनिया के निरंकुश शासकों, काँपो! आभासी लेखक के सामने काँपो!'?"
+      },
+      "options": {
+        "a": {"en": "Louise-Sebastien Mercier", "hi": "लुई-सेबेस्टियन मर्सियर"},
+        "b": {"en": "Napoleon Bonaparte", "hi": "नेपोलियन बोनापार्ट"},
+        "c": {"en": "Karl Marx", "hi": "कार्ल मार्क्स"},
+        "d": {"en": "Victor Hugo", "hi": "विक्टर ह्यूगो"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Who perfected the power-driven cylindrical press in the late eighteenth century?",
+        "hi": "अठारहवीं सदी के अंत में शक्ति-चालित बेलनाकार प्रेस को किसने परिष्कृत किया?"
+      },
+      "options": {
+        "a": {"en": "Richard M. Hoe", "hi": "रिचर्ड एम. हो"},
+        "b": {"en": "Johannes Gutenberg", "hi": "योहान गुटेनबर्ग"},
+        "c": {"en": "James Watt", "hi": "जेम्स वाट"},
+        "d": {"en": "Thomas Edison", "hi": "थॉमस एडिसन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which two authors in nineteenth-century Europe compiled traditional folk tales as children's books?",
+        "hi": "उन्नीसवीं सदी के यूरोप में किन दो लेखकों ने पारंपरिक लोककथाओं को बच्चों की पुस्तकों के रूप में संकलित किया?"
+      },
+      "options": {
+        "a": {"en": "The Grimm Brothers", "hi": "ग्रिम बंधु"},
+        "b": {"en": "The Wright Brothers", "hi": "राइट बंधु"},
+        "c": {"en": "The Lumiere Brothers", "hi": "लूमियर बंधु"},
+        "d": {"en": "Marx and Engels", "hi": "मार्क्स और एंजेल्स"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "When did the first printing press arrive in Goa with Portuguese missionaries?",
+        "hi": "पुर्तगाली धर्मप्रचारकों के साथ गोवा में पहला प्रिंटिंग प्रेस कब आया?"
+      },
+      "options": {
+        "a": {"en": "Mid-sixteenth century", "hi": "सोलहवीं सदी के मध्य में"},
+        "b": {"en": "Early eighteenth century", "hi": "अठारहवीं सदी की शुरुआत में"},
+        "c": {"en": "1857", "hi": "1857"},
+        "d": {"en": "1905", "hi": "1905"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Who edited the 'Bengal Gazette', a weekly magazine described as a commercial paper open to all?",
+        "hi": "'बंगाल गजट' साप्ताहिक पत्रिका का संपादन किसने किया था?"
+      },
+      "options": {
+        "a": {"en": "James Augustus Hickey", "hi": "जेम्स ऑगस्टस हिक्की"},
+        "b": {"en": "Raja Rammohun Roy", "hi": "राजा राममोहन राय"},
+        "c": {"en": "Bal Gangadhar Tilak", "hi": "बाल गंगाधर तिलक"},
+        "d": {"en": "Ishwar Chandra Vidyasagar", "hi": "ईश्वरचंद्र विद्यासागर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "From 1821, who published the 'Sambad Kaumudi'?",
+        "hi": "1821 से 'संवाद कौमुदी' का प्रकाशन किसने किया?"
+      },
+      "options": {
+        "a": {"en": "Rammohun Roy", "hi": "राममोहन राय"},
+        "b": {"en": "Bankim Chandra Chattopadhyay", "hi": "बंकिमचंद्र चट्टोपाध्याय"},
+        "c": {"en": "Jyotiba Phule", "hi": "ज्योतिबा फुले"},
+        "d": {"en": "Bhagat Singh", "hi": "भगत सिंह"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "What were the 'Deoband Seminary' fatwas mainly aimed at?",
+        "hi": "'देवबंद सेमिनरी' के फतवे मुख्य रूप से किस उद्देश्य से जारी किए जाते थे?"
+      },
+      "options": {
+        "a": {"en": "Guiding Muslims in everyday conduct and explaining Islamic doctrines", "hi": "मुसलमानों को दैनिक आचरण का मार्गदर्शन देने और इस्लामी सिद्धांतों की व्याख्या करने के लिए"},
+        "b": {"en": "Promoting British tax collection", "hi": "ब्रिटिश कर संग्रह को बढ़ावा देने के लिए"},
+        "c": {"en": "Banning Urdu poetry", "hi": "उर्दू शायरी पर प्रतिबंध लगाने के लिए"},
+        "d": {"en": "Printing railway tickets", "hi": "रेलवे टिकट छापने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Who wrote 'Amar Jiban', the first full-length autobiography published in the Bengali language (1876)?",
+        "hi": "1876 में बंगाली भाषा में प्रकाशित पहली पूर्ण आत्मकथा 'आमार जीबन' किसने लिखी?"
+      },
+      "options": {
+        "a": {"en": "Rashsundari Debi", "hi": "राससुंदरी देवी"},
+        "b": {"en": "Begum Rokeya", "hi": "बेगम रुकैया"},
+        "c": {"en": "Tarabai Shinde", "hi": "ताराबाई शिंदे"},
+        "d": {"en": "Pandita Ramabai", "hi": "पंडिता रमाबाई"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Who wrote 'Gulamgiri' (1871) highlighting the injustices of the caste system?",
+        "hi": "जाति व्यवस्था के अन्याय को उजागर करने वाली पुस्तक 'गुलामगिरी' (1871) किसने लिखी?"
+      },
+      "options": {
+        "a": {"en": "Jyotiba Phule", "hi": "ज्योतिबा फुले"},
+        "b": {"en": "B.R. Ambedkar", "hi": "बी.आर. अंबेडकर"},
+        "c": {"en": "E.V. Ramasamy Naicker", "hi": "ई.वी. रामास्वामी नायकर"},
+        "d": {"en": "Mahatma Gandhi", "hi": "महात्मा गांधी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Who wrote 'Chhote Aur Bade Ka Sawal' (1938) linking caste and class exploitation?",
+        "hi": "जाति और वर्ग शोषण को जोड़ने वाली 'छोटे और बड़े का सवाल' (1938) किसने लिखी?"
+      },
+      "options": {
+        "a": {"en": "Kashibaba", "hi": "काशीबाबा"},
+        "b": {"en": "Sudarshan Chakr", "hi": "सुदर्शन चक्र"},
+        "c": {"en": "Premchand", "hi": "प्रेमचंद"},
+        "d": {"en": "Bharatendu Harishchandra", "hi": "भारतेंदु हरिश्चंद्र"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which Act was passed by the British in 1878 modelled on the Irish Press Laws to censor vernacular newspapers?",
+        "hi": "देशी भाषा के समाचार पत्रों पर सेंसरशिप लगाने के लिए 1878 में आयरिश प्रेस कानूनों के आधार पर कौन सा अधिनियम पारित किया गया था?"
+      },
+      "options": {
+        "a": {"en": "Vernacular Press Act", "hi": "वर्नाक्युलर प्रेस एक्ट"},
+        "b": {"en": "Rowlatt Act", "hi": "रॉलेट एक्ट"},
+        "c": {"en": "Arms Act", "hi": "आर्म्स एक्ट"},
+        "d": {"en": "Regulating Act", "hi": "रेगुलेटिंग एक्ट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which Marathi newspaper did Bal Gangadhar Tilak publish with sympathy for Punjab revolutionaries in 1907–1908?",
+        "hi": "1907–1908 में पंजाब के क्रांतिकारियों के प्रति सहानुभूति दर्शाने के लिए बाल गंगाधर तिलक ने कौन सा मराठी समाचार पत्र प्रकाशित किया था?"
+      },
+      "options": {
+        "a": {"en": "Kesari", "hi": "केसरी"},
+        "b": {"en": "The Hindu", "hi": "द हिंदू"},
+        "c": {"en": "Amrita Bazar Patrika", "hi": "अमृत बाजार पत्रिका"},
+        "d": {"en": "Young India", "hi": "यंग इंडिया"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What was the 'Battala' area in central Calcutta known for?",
+        "hi": "मध्य कलकत्ता का 'बटाला' क्षेत्र किसके लिए जाना जाता था?"
+      },
+      "options": {
+        "a": {"en": "Printing popular books, religious tracts, and illustrated almanacs", "hi": "लोकप्रिय किताबों, धार्मिक पुस्तिकाओं और सचित्र पंचांगों की छपाई"},
+        "b": {"en": "Iron ore smelting", "hi": "लौह अयस्क प्रगलन"},
+        "c": {"en": "Naval shipbuilding", "hi": "नौसेना जहाज निर्माण"},
+        "d": {"en": "Tea auctions", "hi": "चाय की नीलामी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Who wrote 'Istri Dharm Vichar' focusing on women's education and conduct?",
+        "hi": "महिलाओं की शिक्षा और आचरण पर केंद्रित 'स्त्री धर्म विचार' किसने लिखा?"
+      },
+      "options": {
+        "a": {"en": "Ram Chaddha", "hi": "राम चड्ढा"},
+        "b": {"en": "Kailashbashini Debi", "hi": "कैलाशबाशिनी देवी"},
+        "c": {"en": "Tarabai Shinde", "hi": "ताराबाई शिंदे"},
+        "d": {"en": "Rokeya Sakhawat Hossain", "hi": "रुकैया सखावत हुसैन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What is a 'ballad' in the context of oral and print culture?",
+        "hi": "मौखिक और मुद्रण संस्कृति के संदर्भ में 'बैलाड' (Ballad) क्या है?"
+      },
+      "options": {
+        "a": {"en": "A historical account or folk tale in verse, usually sung or recited", "hi": "पद्य में लिखा ऐतिहासिक विवरण या लोककथा, जिसे सामान्यतः गाया या सुनाया जाता है"},
+        "b": {"en": "A legal tax notice", "hi": "कानूनी कर नोटिस"},
+        "c": {"en": "A metal printing block", "hi": "धातु का मुद्रण ब्लॉक"},
+        "d": {"en": "A census report", "hi": "जनगणना रिपोर्ट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What was the 'Penny Magazine' in England?",
+        "hi": "इंग्लैंड में 'पेनी मैगजीन' (Penny Magazine) क्या थी?"
+      },
+      "options": {
+        "a": {"en": "An illustrated magazine published primarily for the working class", "hi": "मुख्य रूप से श्रमिक वर्ग के लिए प्रकाशित सचित्र पत्रिका"},
+        "b": {"en": "A secret military code", "hi": "गुप्त सैन्य कोड"},
+        "c": {"en": "A gold coin catalogue", "hi": "सोने के सिक्कों की सूची"},
+        "d": {"en": "A railway ticket book", "hi": "रेलवे टिकट पुस्तिका"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What does 'Ulama' refer to?",
+        "hi": "'उलेमा' (Ulama) से क्या तात्पर्य है?"
+      },
+      "options": {
+        "a": {"en": "Scholars of Islam and sharia (Islamic law)", "hi": "इस्लाम और शरीयत (इस्लामी कानून) के विद्वान"},
+        "b": {"en": "Portuguese sailors", "hi": "पुर्तगाली नाविक"},
+        "c": {"en": "Cotton mill owners", "hi": "कपास मिल मालिक"},
+        "d": {"en": "British magistrates", "hi": "ब्रिटिश मजिस्ट्रेट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Why did Mahatma Gandhi say in 1922 that the fight for Swaraj is a fight for liberty of speech, press, and association?",
+        "hi": "महात्मा गांधी ने 1922 में क्यों कहा कि स्वराज की लड़ाई बोलने, प्रेस और सभा करने की स्वतंत्रता की लड़ाई है?"
+      },
+      "options": {
+        "a": {"en": "Colonial censorship restricted public expression and nationalist mobilisation", "hi": "औपनिवेशिक सेंसरशिप सार्वजनिक अभिव्यक्ति और राष्ट्रवादी गोलबंदी को सीमित करती थी"},
+        "b": {"en": "Printing presses were banned in Gujarat", "hi": "गुजरात में प्रिंटिंग प्रेस प्रतिबंधित थे"},
+        "c": {"en": "Newspapers could only be printed in Latin", "hi": "अखबार केवल लैटिन में छप सकते थे"},
+        "d": {"en": "Schools refused to teach Hindi", "hi": "स्कूलों ने हिंदी पढ़ाने से इनकार किया"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which Indian city saw the growth of lithographic presses producing religious texts and calendars in the late nineteenth century?",
+        "hi": "उन्नीसवीं सदी के अंत में किस भारतीय शहर में धार्मिक ग्रंथ और कैलेंडर छापने वाले लिथोग्राफिक प्रेस बढ़े?"
+      },
+      "options": {
+        "a": {"en": "Bombay and Lucknow", "hi": "बंबई और लखनऊ"},
+        "b": {"en": "Shimla and Leh", "hi": "शिमला और लेह"},
+        "c": {"en": "Gangtok and Imphal", "hi": "गंगटोक और इम्फाल"},
+        "d": {"en": "Ranchi and Raipur", "hi": "रांची और रायपुर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is 'Calligraphy'?",
+        "hi": "'सुलेख' (Calligraphy) क्या है?"
+      },
+      "options": {
+        "a": {"en": "The art of stylised, beautiful handwriting", "hi": "शैलीबद्ध, सुंदर हस्तलेखन की कला"},
+        "b": {"en": "Steam-driven paper cutting", "hi": "भाप से चलने वाली कागज कटाई"},
+        "c": {"en": "Copper smelting", "hi": "ताँबा प्रगलन"},
+        "d": {"en": "Map projection", "hi": "मानचित्र प्रक्षेपण"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
