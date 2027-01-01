@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 7,
+    "chapter_title": "Lifelines of National Economy",
+    "chapter_title_hindi": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ",
+    "subject": "Geography (Contemporary India - II) - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_Geography_Ch7_Lifelines_of_National_Economy_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:01:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE alignment covering roadways, railways, pipelines, waterways, airways, communication, and international trade."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Which four metropolitan cities are linked by the Golden Quadrilateral Super Highways?",
+        "hi": "स्वर्णिम चतुर्भुज महा राजमार्ग किन चार महानगरों को जोड़ते हैं?"
+      },
+      "options": {
+        "a": {"en": "Delhi, Kolkata, Chennai, and Mumbai", "hi": "दिल्ली, कोलकाता, चेन्नई और मुंबई"},
+        "b": {"en": "Delhi, Jaipur, Ahmedabad, and Pune", "hi": "दिल्ली, जयपुर, अहमदाबाद और पुणे"},
+        "c": {"en": "Shimla, Chandigarh, Delhi, and Lucknow", "hi": "शिमला, चंडीगढ़, दिल्ली और लखनऊ"},
+        "d": {"en": "Bengaluru, Hyderabad, Kochi, and Bhopal", "hi": "बेंगलुरु, हैदराबाद, कोच्चि और भोपाल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Which two places are connected by the North-South Corridor?",
+        "hi": "उत्तर-दक्षिण गलियारा किन दो स्थानों को जोड़ता है?"
+      },
+      "options": {
+        "a": {"en": "Silchar and Porbandar", "hi": "सिलचर और पोरबंदर"},
+        "b": {"en": "Srinagar and Kanyakumari", "hi": "श्रीनगर और कन्याकुमारी"},
+        "c": {"en": "Amritsar and Kolkata", "hi": "अमृतसर और कोलकाता"},
+        "d": {"en": "Mumbai and Guwahati", "hi": "मुंबई और गुवाहाटी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Which two places are connected by the East-West Corridor?",
+        "hi": "पूर्व-पश्चिम गलियारा किन दो स्थानों को जोड़ता है?"
+      },
+      "options": {
+        "a": {"en": "Silchar and Porbandar", "hi": "सिलचर और पोरबंदर"},
+        "b": {"en": "Srinagar and Kanyakumari", "hi": "श्रीनगर और कन्याकुमारी"},
+        "c": {"en": "Delhi and Chennai", "hi": "दिल्ली और चेन्नई"},
+        "d": {"en": "Kolkata and Mumbai", "hi": "कोलकाता और मुंबई"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which organization is responsible for implementing India's major highway projects like the Golden Quadrilateral?",
+        "hi": "स्वर्णिम चतुर्भुज जैसी भारत की प्रमुख राजमार्ग परियोजनाओं को लागू करने के लिए कौन सा संगठन जिम्मेदार है?"
+      },
+      "options": {
+        "a": {"en": "CPWD", "hi": "CPWD (केंद्रीय लोक निर्माण विभाग)"},
+        "b": {"en": "NHAI (National Highway Authority of India)", "hi": "NHAI (भारतीय राष्ट्रीय राजमार्ग प्राधिकरण)"},
+        "c": {"en": "BRO", "hi": "BRO (सीमा सड़क संगठन)"},
+        "d": {"en": "PWD", "hi": "PWD (लोक निर्माण विभाग)"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "The historical Sher Shah Suri Marg between Delhi and Amritsar is known as which National Highway?",
+        "hi": "दिल्ली और अमृतसर के बीच ऐतिहासिक शेरशाह सूरी मार्ग को किस राष्ट्रीय राजमार्ग के नाम से जाना जाता है?"
+      },
+      "options": {
+        "a": {"en": "National Highway No. 1", "hi": "राष्ट्रीय राजमार्ग संख्या 1"},
+        "b": {"en": "National Highway No. 7", "hi": "राष्ट्रीय राजमार्ग संख्या 7"},
+        "c": {"en": "National Highway No. 44", "hi": "राष्ट्रीय राजमार्ग संख्या 44"},
+        "d": {"en": "National Highway No. 8", "hi": "राष्ट्रीय राजमार्ग संख्या 8"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Which organization constructs and maintains roads in the bordering areas of India?",
+        "hi": "भारत के सीमावर्ती क्षेत्रों में सड़कों का निर्माण और रखरखाव कौन सा संगठन करता है?"
+      },
+      "options": {
+        "a": {"en": "Border Roads Organisation (BRO)", "hi": "सीमा सड़क संगठन (BRO)"},
+        "b": {"en": "NHAI", "hi": "NHAI"},
+        "c": {"en": "Zilla Parishad", "hi": "जिला परिषद"},
+        "d": {"en": "Municipal Corporation", "hi": "नगर निगम"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "In which year was the Border Roads Organisation (BRO) established?",
+        "hi": "सीमा सड़क संगठन (BRO) की स्थापना किस वर्ष हुई थी?"
+      },
+      "options": {
+        "a": {"en": "1950", "hi": "1950"},
+        "b": {"en": "1960", "hi": "1960"},
+        "c": {"en": "1975", "hi": "1975"},
+        "d": {"en": "1985", "hi": "1985"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Which scheme provides special impetus to rural roads linking every village to a major town with an all-season motorable road?",
+        "hi": "कौन सी योजना प्रत्येक गाँव को एक प्रमुख शहर से बारहमासी सड़क द्वारा जोड़ने के लिए ग्रामीण सड़कों को प्रोत्साहन देती है?"
+      },
+      "options": {
+        "a": {"en": "Pradhan Mantri Grameen Sadak Yojana", "hi": "प्रधानमंत्री ग्रामीण सड़क योजना"},
+        "b": {"en": "Golden Quadrilateral", "hi": "स्वर्णिम चतुर्भुज"},
+        "c": {"en": "Sagarmala", "hi": "सागरमाला"},
+        "d": {"en": "UDAN", "hi": "उड़ान"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which is the principal mode of transportation for freight and passengers in India?",
+        "hi": "भारत में माल और यात्रियों के परिवहन का प्रमुख साधन कौन सा है?"
+      },
+      "options": {
+        "a": {"en": "Railways", "hi": "रेलवे"},
+        "b": {"en": "Pipelines", "hi": "पाइपलाइन"},
+        "c": {"en": "Airways", "hi": "वायु परिवहन"},
+        "d": {"en": "Inland waterways", "hi": "आंतरिक जल परिवहन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Where did the first train in India steam off in 1853?",
+        "hi": "1853 में भारत में पहली ट्रेन कहाँ से कहाँ तक चली थी?"
+      },
+      "options": {
+        "a": {"en": "Delhi to Agra", "hi": "दिल्ली से आगरा"},
+        "b": {"en": "Mumbai to Thane", "hi": "मुंबई से ठाणे"},
+        "c": {"en": "Kolkata to Howrah", "hi": "कोलकाता से हावड़ा"},
+        "d": {"en": "Chennai to Bengaluru", "hi": "चेन्नई से बेंगलुरु"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Which is the width of the Broad Gauge railway track in India?",
+        "hi": "भारत में ब्रॉड गेज (बड़ी लाइन) रेलवे ट्रैक की चौड़ाई कितनी होती है?"
+      },
+      "options": {
+        "a": {"en": "1.676 metres", "hi": "1.676 मीटर"},
+        "b": {"en": "1.000 metre", "hi": "1.000 मीटर"},
+        "c": {"en": "0.762 metre", "hi": "0.762 मीटर"},
+        "d": {"en": "2.000 metres", "hi": "2.000 मीटर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which mode of transport is most suitable for transporting crude oil, petroleum products, and natural gas over long distances?",
+        "hi": "लंबी दूरी तक कच्चे तेल, पेट्रोलियम उत्पादों और प्राकृतिक गैस के परिवहन के लिए कौन सा साधन सबसे उपयुक्त है?"
+      },
+      "options": {
+        "a": {"en": "Pipelines", "hi": "पाइपलाइन"},
+        "b": {"en": "Roadways", "hi": "सड़क परिवहन"},
+        "c": {"en": "Airways", "hi": "वायु परिवहन"},
+        "d": {"en": "Metro rail", "hi": "मेट्रो रेल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which is the cheapest mode of transport for carrying heavy and bulky goods over long distances?",
+        "hi": "लंबी दूरी तक भारी और स्थूल वस्तुओं को ले जाने के लिए परिवहन का सबसे सस्ता साधन कौन सा है?"
+      },
+      "options": {
+        "a": {"en": "Waterways", "hi": "जल परिवहन"},
+        "b": {"en": "Airways", "hi": "वायु परिवहन"},
+        "c": {"en": "Roadways", "hi": "सड़क परिवहन"},
+        "d": {"en": "Ropeways", "hi": "रोपवे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "National Waterway No. 1 runs between which two places on the Ganga river?",
+        "hi": "राष्ट्रीय जलमार्ग संख्या 1 गंगा नदी पर किन दो स्थानों के बीच है?"
+      },
+      "options": {
+        "a": {"en": "Sadiya and Dhubri", "hi": "सादिया और धुबरी"},
+        "b": {"en": "Allahabad (Prayagraj) and Haldia", "hi": "इलाहाबाद (प्रयागराज) और हल्दिया"},
+        "c": {"en": "Kollam and Kottapuram", "hi": "कोल्लम और कोट्टापुरम"},
+        "d": {"en": "Kakinada and Puducherry", "hi": "काकीनाडा और पुडुचेरी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "National Waterway No. 2 connects Sadiya and Dhubri on which river?",
+        "hi": "राष्ट्रीय जलमार्ग संख्या 2 किस नदी पर सादिया और धुबरी को जोड़ता है?"
+      },
+      "options": {
+        "a": {"en": "Brahmaputra", "hi": "ब्रह्मपुत्र"},
+        "b": {"en": "Ganga", "hi": "गंगा"},
+        "c": {"en": "Godavari", "hi": "गोदावरी"},
+        "d": {"en": "Narmada", "hi": "नर्मदा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which port was the first port developed soon after Independence to ease the volume of trade on Mumbai port?",
+        "hi": "मुंबई बंदरगाह पर व्यापार के दबाव को कम करने के लिए स्वतंत्रता के तुरंत बाद विकसित किया गया पहला बंदरगाह कौन सा था?"
+      },
+      "options": {
+        "a": {"en": "Kandla (Deendayal Port)", "hi": "कांडला (दीनदयाल बंदरगाह)"},
+        "b": {"en": "Chennai", "hi": "चेन्नई"},
+        "c": {"en": "Visakhapatnam", "hi": "विशाखापत्तनम"},
+        "d": {"en": "Paradip", "hi": "पारादीप"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which is the deepest landlocked and well-protected port of India?",
+        "hi": "भारत का सबसे गहरा, स्थल से घिरा (landlocked) और सुरक्षित बंदरगाह कौन सा है?"
+      },
+      "options": {
+        "a": {"en": "Visakhapatnam", "hi": "विशाखापत्तनम"},
+        "b": {"en": "Marmagao", "hi": "मार्मागाओ"},
+        "c": {"en": "Kandla", "hi": "कांडला"},
+        "d": {"en": "Haldia", "hi": "हल्दिया"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which port in Goa is the premier iron ore exporting port of India?",
+        "hi": "गोवा का कौन सा बंदरगाह भारत का प्रमुख लौह अयस्क निर्यातक बंदरगाह है?"
+      },
+      "options": {
+        "a": {"en": "Marmagao", "hi": "मार्मागाओ"},
+        "b": {"en": "Kochi", "hi": "कोच्चि"},
+        "c": {"en": "Tuticorin", "hi": "तूतीकोरिन"},
+        "d": {"en": "Kolkata", "hi": "कोलकाता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which is an inland riverine port located on the Hugli river?",
+        "hi": "हुगली नदी पर स्थित एक अंतःस्थलीय नदीय बंदरगाह कौन सा है?"
+      },
+      "options": {
+        "a": {"en": "Kolkata", "hi": "कोलकाता"},
+        "b": {"en": "Mumbai", "hi": "मुंबई"},
+        "c": {"en": "New Mangalore", "hi": "न्यू मैंगलोर"},
+        "d": {"en": "Chennai", "hi": "चेन्नई"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Which port is one of the oldest artificial ports in India?",
+        "hi": "भारत के सबसे पुराने कृत्रिम बंदरगाहों में से एक कौन सा है?"
+      },
+      "options": {
+        "a": {"en": "Chennai", "hi": "चेन्नई"},
+        "b": {"en": "Kandla", "hi": "कांडला"},
+        "c": {"en": "Marmagao", "hi": "मार्मागाओ"},
+        "d": {"en": "Kochi", "hi": "कोच्चि"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "In which year was air transport nationalised in India?",
+        "hi": "भारत में वायु परिवहन का राष्ट्रीयकरण किस वर्ष किया गया था?"
+      },
+      "options": {
+        "a": {"en": "1953", "hi": "1953"},
+        "b": {"en": "1947", "hi": "1947"},
+        "c": {"en": "1965", "hi": "1965"},
+        "d": {"en": "1972", "hi": "1972"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which mode of transport is preferred in the north-eastern states due to big rivers, dissected relief, and dense forests?",
+        "hi": "बड़ी नदियों, विच्छेदित उच्चावच और घने जंगलों के कारण उत्तर-पूर्वी राज्यों में परिवहन का कौन सा साधन अधिक उपयुक्त माना जाता है?"
+      },
+      "options": {
+        "a": {"en": "Air travel", "hi": "वायु परिवहन"},
+        "b": {"en": "Metalled highways", "hi": "पक्की सड़कें"},
+        "c": {"en": "Broad gauge rail", "hi": "ब्रॉड गेज रेल"},
+        "d": {"en": "Pipelines", "hi": "पाइपलाइन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which company provides helicopter services to Oil and Natural Gas Corporation (ONGC) in off-shore operations and difficult terrains?",
+        "hi": "कौन सी कंपनी अपतटीय क्षेत्रों और दुर्गम इलाकों में तेल और प्राकृतिक गैस निगम (ONGC) को हेलीकॉप्टर सेवाएँ प्रदान करती है?"
+      },
+      "options": {
+        "a": {"en": "Pawanhans Helicopters Ltd.", "hi": "पवनहंस हेलीकॉप्टर्स लिमिटेड"},
+        "b": {"en": "Air India", "hi": "एयर इंडिया"},
+        "c": {"en": "IndiGo", "hi": "इंडिगो"},
+        "d": {"en": "Indian Railways", "hi": "भारतीय रेलवे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Which of the following is considered first-class mail by the Indian Postal Network?",
+        "hi": "भारतीय डाक नेटवर्क द्वारा निम्नलिखित में से किसे प्रथम श्रेणी की डाक माना जाता है?"
+      },
+      "options": {
+        "a": {"en": "Cards and envelopes", "hi": "कार्ड व लिफाफा बंद चिट्ठियाँ"},
+        "b": {"en": "Book packets", "hi": "बुक पैकेट"},
+        "c": {"en": "Registered newspapers", "hi": "रजिस्टर्ड अखबार"},
+        "d": {"en": "Periodicals", "hi": "पत्रिकाएँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What is the exchange of goods among people, states, and countries referred to as?",
+        "hi": "राज्यों व देशों में व्यक्तियों के बीच वस्तुओं के आदान-प्रदान को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Trade", "hi": "व्यापार"},
+        "b": {"en": "Tourism", "hi": "पर्यटन"},
+        "c": {"en": "Communication", "hi": "संचार"},
+        "d": {"en": "Mining", "hi": "खनन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "When the value of exports exceeds the value of imports, it is called...",
+        "hi": "जब निर्यात का मूल्य आयात के मूल्य से अधिक होता है, तो उसे क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {"en": "Favourable balance of trade", "hi": "अनुकूल व्यापार संतुलन"},
+        "b": {"en": "Unfavourable balance of trade", "hi": "प्रतिकूल व्यापार संतुलन"},
+        "c": {"en": "Local trade", "hi": "स्थानीय व्यापार"},
+        "d": {"en": "Deficit financing", "hi": "घाटे की वित्त व्यवस्था"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which of the following is a means of mass communication?",
+        "hi": "निम्नलिखित में से कौन सा जनसंचार का साधन है?"
+      },
+      "options": {
+        "a": {"en": "Radio, television, and newspapers", "hi": "रेडियो, टेलीविजन और समाचार पत्र"},
+        "b": {"en": "Personal postcard", "hi": "व्यक्तिगत पोस्टकार्ड"},
+        "c": {"en": "Private telephone call", "hi": "निजी टेलीफोन कॉल"},
+        "d": {"en": "Registered letter", "hi": "रजिस्टर्ड पत्र"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "The advancement of international trade of a country is considered an index of its...",
+        "hi": "किसी देश के अंतर्राष्ट्रीय व्यापार की प्रगति को उसकी किस स्थिति का सूचक माना जाता है?"
+      },
+      "options": {
+        "a": {"en": "Economic prosperity", "hi": "आर्थिक वैभव/समृद्धि"},
+        "b": {"en": "Population density", "hi": "जनसंख्या घनत्व"},
+        "c": {"en": "Forest cover", "hi": "वन आवरण"},
+        "d": {"en": "Rainfall average", "hi": "औसत वर्षा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Which type of tourism promotes national integration and supports local handicrafts and cultural pursuits?",
+        "hi": "किस प्रकार का पर्यटन राष्ट्रीय एकता को प्रोत्साहित करता है और स्थानीय हस्तकला तथा सांस्कृतिक उद्यमों को प्रश्रय देता है?"
+      },
+      "options": {
+        "a": {"en": "Tourism as a trade", "hi": "एक व्यापार के रूप में पर्यटन"},
+        "b": {"en": "Only pipeline transport", "hi": "केवल पाइपलाइन परिवहन"},
+        "c": {"en": "Coal mining", "hi": "कोयला खनन"},
+        "d": {"en": "Heavy smelting", "hi": "भारी प्रगलन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Which of the following is NOT a type of transport mentioned in NCERT Class 10 Geography?",
+        "hi": "निम्नलिखित में से कौन सा NCERT कक्षा 10 भूगोल में उल्लिखित परिवहन का प्रकार नहीं है?"
+      },
+      "options": {
+        "a": {"en": "Land transport", "hi": "स्थल परिवहन"},
+        "b": {"en": "Water transport", "hi": "जल परिवहन"},
+        "c": {"en": "Air transport", "hi": "वायु परिवहन"},
+        "d": {"en": "Teleportation", "hi": "टेलीपोर्टेशन"}
+      },
+      "correct_option": "d"
+    }
+  ]
+}
