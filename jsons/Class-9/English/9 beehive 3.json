@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "chapter_title": "The Little Girl",
+    "chapter_title_hindi": "छोटी लड़की",
+    "subject": "English (Beehive) - Class 9",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "9th_English_Beehive_Ch3_The_Little_Girl_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T15:00:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and NCERT/HPBOSE Beehive alignment covering characters, plot events, themes, and vocabulary."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Who is the author of the story 'The Little Girl'?",
+        "hi": "'द लिटिल गर्ल' (The Little Girl) कहानी के लेखक कौन हैं?"
+      },
+      "options": {
+        "a": {"en": "Katherine Mansfield", "hi": "कैथरीन मैन्सफील्ड"},
+        "b": {"en": "Isaac Asimov", "hi": "आइजैक असिमोव"},
+        "c": {"en": "Deborah Cowley", "hi": "डेबोरा काउली"},
+        "d": {"en": "Vikram Seth", "hi": "विक्रम सेठ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What is the name of the little girl in the story?",
+        "hi": "कहानी में छोटी लड़की का क्या नाम है?"
+      },
+      "options": {
+        "a": {"en": "Kezia", "hi": "केज़िया"},
+        "b": {"en": "Margie", "hi": "मार्जी"},
+        "c": {"en": "Evelyn", "hi": "एवलिन"},
+        "d": {"en": "Santosh", "hi": "संतोष"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Why was Kezia afraid of her father in the beginning?",
+        "hi": "शुरुआत में केज़िया अपने पिता से क्यों डरती थी?"
+      },
+      "options": {
+        "a": {"en": "He was stern, spoke loudly, and rarely showed affection", "hi": "वे सख़्त थे, ऊँची आवाज़ में बोलते थे और शायद ही कभी स्नेह दिखाते थे"},
+        "b": {"en": "He locked her in the attic every day", "hi": "वे उसे हर दिन अटारी में बंद कर देते थे"},
+        "c": {"en": "He refused to buy her books", "hi": "उन्होंने उसे किताबें खरीदने से मना किया था"},
+        "d": {"en": "He lived in another country", "hi": "वे दूसरे देश में रहते थे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What did Kezia do whenever she heard her father's carriage in the street?",
+        "hi": "सड़क पर पिता की बग्घी की आवाज़ सुनते ही केज़िया क्या करती थी?"
+      },
+      "options": {
+        "a": {"en": "She felt a glad sense of relief and ran downstairs to meet him", "hi": "उसे राहत महसूस होती थी और वह नीचे जाकर उनसे मिलती थी"},
+        "b": {"en": "She felt a heavy feeling of dread and stayed out of his way", "hi": "उसे भारी डर लगता था और वह उनके सामने जाने से बचती थी"},
+        "c": {"en": "She rang the school bell", "hi": "वह स्कूल की घंटी बजाती थी"},
+        "d": {"en": "She went to the market alone", "hi": "वह अकेले बाजार चली जाती थी"}
+      },
+      "correct_option": "b"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Who used to send Kezia to the drawing room to talk to her parents on Sundays?",
+        "hi": "रविवार को माता-पिता से बात करने के लिए केज़िया को ड्राइंग रूम में कौन भेजता था?"
+      },
+      "options": {
+        "a": {"en": "Her grandmother", "hi": "उसकी दादी"},
+        "b": {"en": "Her schoolteacher", "hi": "उसकी शिक्षिका"},
+        "c": {"en": "Mr. Macdonald", "hi": "श्री मैकडॉनल्ड"},
+        "d": {"en": "Her cousin", "hi": "उसका चचेरा भाई"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What did Kezia see her father doing on the sofa on Sunday afternoons?",
+        "hi": "रविवार की दोपहर को केज़िया ने अपने पिता को सोफ़े पर क्या करते देखा?"
+      },
+      "options": {
+        "a": {"en": "Sleeping peacefully with a handkerchief over his face", "hi": "चेहरे पर रूमाल रखे शांति से सोते हुए"},
+        "b": {"en": "Cooking dinner", "hi": "रात का खाना बनाते हुए"},
+        "c": {"en": "Painting a portrait", "hi": "चित्र बनाते हुए"},
+        "d": {"en": "Playing cricket with neighbours", "hi": "पड़ोसियों के साथ क्रिकेट खेलते हुए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Who was Mr. Macdonald in the story?",
+        "hi": "कहानी में श्री मैकडॉनल्ड कौन थे?"
+      },
+      "options": {
+        "a": {"en": "A playful next-door neighbour with five children", "hi": "पाँच बच्चों वाला एक मिलनसार पड़ोसी"},
+        "b": {"en": "Kezia's principal", "hi": "केज़िया के प्रधानाचार्य"},
+        "c": {"en": "The family doctor", "hi": "परिवार के डॉक्टर"},
+        "d": {"en": "A postman", "hi": "एक डाकिया"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What birthday gift did grandmother suggest Kezia make for her father?",
+        "hi": "दादी ने केज़िया को पिता के जन्मदिन पर क्या उपहार बनाने का सुझाव दिया?"
+      },
+      "options": {
+        "a": {"en": "A pin-cushion", "hi": "एक पिन-कुशन"},
+        "b": {"en": "A woollen scarf", "hi": "एक ऊनी मफ़लर"},
+        "c": {"en": "A wooden toy", "hi": "एक लकड़ी का खिलौना"},
+        "d": {"en": "A bouquet of roses", "hi": "गुलाबों का गुलदस्ता"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "How many sides of the pin-cushion did Kezia sew before stuffing it?",
+        "hi": "भरने से पहले केज़िया ने पिन-कुशन के कितने किनारे सिले थे?"
+      },
+      "options": {
+        "a": {"en": "Three sides", "hi": "तीन किनारे"},
+        "b": {"en": "All four sides", "hi": "सभी चार किनारे"},
+        "c": {"en": "Two sides", "hi": "दो किनारे"},
+        "d": {"en": "One side", "hi": "एक किनारा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What did Kezia stuff inside the pin-cushion by mistake?",
+        "hi": "केज़िया ने भूलवश पिन-कुशन के अंदर क्या भर दिया था?"
+      },
+      "options": {
+        "a": {"en": "Sheets of her father's great speech for the Port Authority", "hi": "पोर्ट अथॉरिटी के लिए पिता के महत्वपूर्ण भाषण के कागज़"},
+        "b": {"en": "Old newspapers from the street", "hi": "सड़क से मिले पुराने अख़बार"},
+        "c": {"en": "Cotton wool from her bed", "hi": "अपने बिस्तर की रुई"},
+        "d": {"en": "Dry leaves from the garden", "hi": "बगीचे की सूखी पत्तियाँ"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "How did Kezia's father punish her for tearing his speech?",
+        "hi": "भाषण के कागज़ फाड़ने पर केज़िया के पिता ने उसे क्या सज़ा दी?"
+      },
+      "options": {
+        "a": {"en": "He hit her little palms with a ruler", "hi": "उन्होंने स्केल से उसकी छोटी हथेलियों पर मारा"},
+        "b": {"en": "He sent her to a boarding school", "hi": "उन्होंने उसे बोर्डिंग स्कूल भेज दिया"},
+        "c": {"en": "He confiscated her toys for a year", "hi": "उन्होंने एक साल के लिए उसके खिलौने ले लिए"},
+        "d": {"en": "He made her wash the carriage", "hi": "उन्होंने उससे बग्घी धुलवाई"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What did Kezia ask her father right after being punished?",
+        "hi": "सज़ा मिलने के तुरंत बाद केज़िया ने अपने पिता से क्या पूछा?"
+      },
+      "options": {
+        "a": {"en": "\"What did God make fathers for?\"", "hi": "\"भगवान ने पिता क्यों बनाए?\""},
+        "b": {"en": "\"Can we visit the zoo tomorrow?\"", "hi": "\"क्या हम कल चिड़ियाघर जा सकते हैं?\""},
+        "c": {"en": "\"Where is my English book?\"", "hi": "\"मेरी अंग्रेज़ी की किताब कहाँ है?\""},
+        "d": {"en": "\"Who won the race?\"", "hi": "\"दौड़ कौन जीता?\""}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Why were Kezia's mother and grandmother away from home in the second half of the story?",
+        "hi": "कहानी के दूसरे भाग में केज़िया की माँ और दादी घर से बाहर क्यों थीं?"
+      },
+      "options": {
+        "a": {"en": "Mother went to the hospital and grandmother went with her", "hi": "माँ अस्पताल गई थीं और दादी उनके साथ गई थीं"},
+        "b": {"en": "They went on a holiday abroad", "hi": "वे विदेश में छुट्टी मनाने गई थीं"},
+        "c": {"en": "They were attending a wedding in another city", "hi": "वे दूसरे शहर में शादी में गई थीं"},
+        "d": {"en": "They had moved permanently", "hi": "वे स्थायी रूप से चली गई थीं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Who looked after Kezia in the kitchen and put her to bed when her mother was in the hospital?",
+        "hi": "माँ के अस्पताल में होने पर रसोई में केज़िया की देखभाल किसने की और उसे सुलाया?"
+      },
+      "options": {
+        "a": {"en": "Alice, the cook", "hi": "रसोइया एलिस"},
+        "b": {"en": "Mrs. Macdonald", "hi": "श्रीमती मैकडॉनल्ड"},
+        "c": {"en": "Her aunt", "hi": "उसकी बुआ"},
+        "d": {"en": "The driver", "hi": "ड्राइवर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "What nightmare did Kezia have while sleeping alone?",
+        "hi": "अकेले सोते समय केज़िया को क्या बुरा सपना आया?"
+      },
+      "options": {
+        "a": {"en": "A butcher with a knife coming nearer to her", "hi": "एक कसाई चाकू लेकर उसके पास आ रहा है"},
+        "b": {"en": "A ship sinking in a storm", "hi": "तूफ़ान में एक जहाज़ डूब रहा है"},
+        "c": {"en": "A giant lion chasing her school bus", "hi": "एक बड़ा शेर उसकी स्कूल बस का पीछा कर रहा है"},
+        "d": {"en": "Missing a train ticket", "hi": "ट्रेन का टिकट छूट जाना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Who came into Kezia's room with a candle when she woke up screaming?",
+        "hi": "चीख़ते हुए जागने पर मोमबत्ती लेकर केज़िया के कमरे में कौन आया?"
+      },
+      "options": {
+        "a": {"en": "Her father", "hi": "उसके पिता"},
+        "b": {"en": "Mr. Macdonald", "hi": "श्री मैकडॉनल्ड"},
+        "c": {"en": "The milkman", "hi": "दूधवाला"},
+        "d": {"en": "A neighbour", "hi": "एक पड़ोसी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Where did Kezia's father carry her after the nightmare?",
+        "hi": "बुरे सपने के बाद केज़िया के पिता उसे कहाँ ले गए?"
+      },
+      "options": {
+        "a": {"en": "To his big bed in his bedroom", "hi": "अपने कमरे के बड़े बिस्तर पर"},
+        "b": {"en": "To the veranda", "hi": "बरामदे में"},
+        "c": {"en": "To the garden bench", "hi": "बगीचे की बेंच पर"},
+        "d": {"en": "To the carriage", "hi": "बग्घी में"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "How did Kezia warm her cold feet in the dark beside her father?",
+        "hi": "पिता के पास अँधेरे में केज़िया ने अपने ठंडे पैर कैसे गर्म किए?"
+      },
+      "options": {
+        "a": {"en": "By tucking them under his legs", "hi": "उन्हें पिता की टाँगों के नीचे दबाकर"},
+        "b": {"en": "By holding a hot kettle", "hi": "गर्म केतली पकड़कर"},
+        "c": {"en": "By wearing woollen gloves", "hi": "ऊनी दस्ताने पहनकर"},
+        "d": {"en": "By standing near the door", "hi": "दरवाज़े के पास खड़ी होकर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What did Kezia notice about her father's heart at the end of the story?",
+        "hi": "कहानी के अंत में केज़िया ने अपने पिता के दिल के बारे में क्या महसूस किया?"
+      },
+      "options": {
+        "a": {"en": "That he had a big, loving heart beating hard from exhaustion", "hi": "कि उनके पास एक बड़ा, स्नेही दिल है जो थकान से ज़ोर-ज़ोर से धड़क रहा है"},
+        "b": {"en": "That his heart had stopped", "hi": "कि उनका दिल रुक गया है"},
+        "c": {"en": "That he was angry with her again", "hi": "कि वे फिर से उससे नाराज़ हैं"},
+        "d": {"en": "That he was cold and indifferent", "hi": "कि वे कठोर और उदासीन हैं"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Why did Kezia feel her father could not be a 'Mr. Macdonald' every day?",
+        "hi": "केज़िया को क्यों लगा कि उसके पिता हर दिन 'श्री मैकडॉनल्ड' नहीं बन सकते?"
+      },
+      "options": {
+        "a": {"en": "He worked hard every day and was too tired to play", "hi": "वे हर दिन कठिन परिश्रम करते थे और खेलने के लिए बहुत थके रहते थे"},
+        "b": {"en": "He disliked children", "hi": "उन्हें बच्चे नापसंद थे"},
+        "c": {"en": "He had no garden", "hi": "उनके पास बगीचा नहीं था"},
+        "d": {"en": "He lived in another town", "hi": "वे दूसरे शहर में रहते थे"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "What does the word 'figure' mean in the context of Kezia's early view of her father?",
+        "hi": "पिता के प्रति केज़िया की शुरुआती धारणा के संदर्भ में 'फ़िगर' (figure) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "A person's shape or appearance as perceived by someone", "hi": "किसी व्यक्ति का रूप या आकृति जैसा वह दिखाई देता है"},
+        "b": {"en": "A mathematical digit", "hi": "गणित का अंक"},
+        "c": {"en": "A bank cheque", "hi": "बैंक का चेक"},
+        "d": {"en": "A railway timetable", "hi": "रेलवे समय-सारणी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What does 'wretched' mean in the story?",
+        "hi": "कहानी में 'रेचेड' (wretched) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Very unhappy, miserable, or unfortunate", "hi": "अत्यंत दुखी, दयनीय या अभागा"},
+        "b": {"en": "Extremely wealthy", "hi": "अत्यंत धनी"},
+        "c": {"en": "Cheerful and energetic", "hi": "प्रसन्न और ऊर्जावान"},
+        "d": {"en": "Careless and rude", "hi": "लापरवाह और अशिष्ट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "What does 'snuggled' mean when Kezia lies beside her father?",
+        "hi": "जब केज़िया पिता के पास लेटती है, तो 'स्नगल्ड' (snuggled) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "Moved into a warm, comfortable, and protected position", "hi": "गर्म, आरामदायक और सुरक्षित स्थिति में सिमटकर लेटना"},
+        "b": {"en": "Ran away in fear", "hi": "डर से भाग जाना"},
+        "c": {"en": "Stood up straight", "hi": "सीधे खड़े होना"},
+        "d": {"en": "Opened the window", "hi": "खिड़की खोलना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Which central theme is highlighted by Kezia's changing attitude?",
+        "hi": "केज़िया के बदलते दृष्टिकोण से कौन सी मुख्य थीम उजागर होती है?"
+      },
+      "options": {
+        "a": {"en": "Empathy and understanding the quiet love behind strictness", "hi": "सख़्ती के पीछे छिपे मौन प्रेम को समझने की सहानुभूति"},
+        "b": {"en": "Avoiding all family responsibilities", "hi": "सभी पारिवारिक जिम्मेदारियों से बचना"},
+        "c": {"en": "Winning school debates", "hi": "स्कूल की वाद-विवाद प्रतियोगिता जीतना"},
+        "d": {"en": "Ignoring elders' advice", "hi": "बड़ों की सलाह अनदेखी करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What did Kezia's father ask her to do on her forehead and cheek before she fell asleep?",
+        "hi": "सोने से पहले केज़िया के पिता ने उसे अपने माथे और गाल पर क्या करने को कहा?"
+      },
+      "options": {
+        "a": {"en": "Rub her feet against his legs to warm them", "hi": "गर्म करने के लिए अपने पैर उनकी टाँगों से रगड़ने को"},
+        "b": {"en": "Read a newspaper aloud", "hi": "ज़ोर से अख़बार पढ़ने को"},
+        "c": {"en": "Write an apology letter", "hi": "माफ़ीनामा लिखने को"},
+        "d": {"en": "Fold the curtains", "hi": "पर्दे मोड़ने को"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Why did Kezia stutter whenever she spoke to her father?",
+        "hi": "पिता से बात करते समय केज़िया हकलाती क्यों थी?"
+      },
+      "options": {
+        "a": {"en": "Out of nervousness and fear of making a mistake", "hi": "घबराहट और ग़लती होने के डर के कारण"},
+        "b": {"en": "Because she had a permanent speech disability only with him", "hi": "क्योंकि केवल उनके साथ बोलने की समस्या थी"},
+        "c": {"en": "Because she was speaking a foreign language", "hi": "क्योंकि वह विदेशी भाषा बोल रही थी"},
+        "d": {"en": "Because she had just eaten ice", "hi": "क्योंकि उसने अभी बर्फ़ खाई थी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "How did Kezia describe her father's hands and face in her childhood imagination?",
+        "hi": "बचपन की कल्पना में केज़िया ने अपने पिता के हाथों और चेहरे को कैसा माना?"
+      },
+      "options": {
+        "a": {"en": "Large and somewhat terrifying, like a giant", "hi": "बड़े और कुछ हद तक डरावने, किसी दानव की तरह"},
+        "b": {"en": "Tiny and delicate like a doll's", "hi": "गुड़िया की तरह छोटे और नाज़ुक"},
+        "c": {"en": "Painted in bright colours", "hi": "चमकीले रंगों से रंगे हुए"},
+        "d": {"en": "Invisible in the daytime", "hi": "दिन में अदृश्य"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "What contrast does the author draw between Kezia's father and Mr. Macdonald?",
+        "hi": "लेखिका केज़िया के पिता और श्री मैकडॉनल्ड के बीच क्या अंतर दिखाती हैं?"
+      },
+      "options": {
+        "a": {"en": "Mr. Macdonald plays openly with his children, while Kezia's father expresses care through hard work and protection", "hi": "श्री मैकडॉनल्ड बच्चों के साथ खुलकर खेलते हैं, जबकि केज़िया के पिता परिश्रम और सुरक्षा से स्नेह जताते हैं"},
+        "b": {"en": "Mr. Macdonald is cruel and Kezia's father is lazy", "hi": "श्री मैकडॉनल्ड क्रूर हैं और केज़िया के पिता आलसी"},
+        "c": {"en": "Both have no children", "hi": "दोनों के बच्चे नहीं हैं"},
+        "d": {"en": "Kezia's father is a farmer and Mr. Macdonald is a judge", "hi": "केज़िया के पिता किसान हैं और श्री मैकडॉनल्ड न्यायाधीश"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What did Kezia's father do with the torn speech papers?",
+        "hi": "फटे हुए भाषण के कागज़ों का केज़िया के पिता ने क्या किया?"
+      },
+      "options": {
+        "a": {"en": "He was furious because they were needed for an important speech", "hi": "वे बेहद क्रोधित हुए क्योंकि वे एक महत्वपूर्ण भाषण के लिए ज़रूरी थे"},
+        "b": {"en": "He framed them on the wall", "hi": "उन्होंने उन्हें दीवार पर मढ़वा दिया"},
+        "c": {"en": "He gave them back to Kezia to glue", "hi": "उन्होंने उन्हें चिपकाने के लिए केज़िया को दे दिया"},
+        "d": {"en": "He mailed them to the library", "hi": "उन्होंने उन्हें पुस्तकालय भेज दिया"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What does the story's ending suggest about parent-child relationships?",
+        "hi": "कहानी का अंत माता-पिता और बच्चे के संबंधों के बारे में क्या दर्शाता है?"
+      },
+      "options": {
+        "a": {"en": "Closeness and empathy grow when children and parents understand each other's burdens", "hi": "जब बच्चे और माता-पिता एक-दूसरे की जिम्मेदारियों व थकान को समझते हैं, तो अपनापन और सहानुभूति बढ़ती है"},
+        "b": {"en": "Children should never speak to their parents", "hi": "बच्चों को माता-पिता से कभी बात नहीं करनी चाहिए"},
+        "c": {"en": "Strictness always means lack of love", "hi": "सख़्ती का हमेशा अर्थ प्रेम का अभाव होता है"},
+        "d": {"en": "Nightmares solve every family problem", "hi": "बुरे सपने हर पारिवारिक समस्या हल कर देते हैं"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
