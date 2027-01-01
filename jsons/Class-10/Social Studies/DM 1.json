@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "chapter_title": "Natural Hazards and Disasters (with Tsunami)",
+    "chapter_title_hindi": "प्राकृतिक संकट एवं आपदाएँ (सुनामी सहित)",
+    "subject": "Disaster Management - Class 10",
+    "board": "HPBOSE (NCERT)",
+    "total_questions": 30,
+    "version": "1.0",
+    "naming_convention": "10th_DisasterManagement_Ch1_Natural_Hazards_and_Tsunami_30MCQ.json"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2027-01-01T14:36:00+05:30",
+    "notes": "Verified bilingual consistency, JSON structure, and HPBOSE/NCERT alignment covering hazard vs. disaster, disaster management cycle, types of disasters, NDMA/SDMA/DDMA, and tsunami preparedness."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "What is a 'hazard' in disaster management?",
+        "hi": "आपदा प्रबंधन में 'संकट' (Hazard) क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "A dangerous physical condition or event that has the potential to cause injury, loss of life, or damage to property", "hi": "एक खतरनाक भौतिक स्थिति या घटना जिसमें चोट, जान-माल या संपत्ति के नुकसान की संभावना होती है"},
+        "b": {"en": "Only a past event that caused zero damage", "hi": "केवल एक पुरानी घटना जिससे कोई नुकसान नहीं हुआ"},
+        "c": {"en": "A routine rainfall needed for crops", "hi": "फसलों के लिए आवश्यक सामान्य वर्षा"},
+        "d": {"en": "A government relief cheque", "hi": "सरकारी राहत चेक"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "When does a natural hazard turn into a 'disaster'?",
+        "hi": "कोई प्राकृतिक संकट 'आपदा' में कब बदल जाता है?"
+      },
+      "options": {
+        "a": {"en": "When it strikes a vulnerable human population and causes widespread loss of life, property, or disruption", "hi": "जब यह संवेदनशील मानव आबादी से टकराता है और व्यापक जान-माल की हानि या व्यवधान उत्पन्न करता है"},
+        "b": {"en": "When it occurs in an uninhabited ocean far from land", "hi": "जब यह जमीन से दूर निर्जन महासागर में होता है"},
+        "c": {"en": "When scientists predict it on a computer", "hi": "जब वैज्ञानिक कंप्यूटर पर इसका अनुमान लगाते हैं"},
+        "d": {"en": "When it is discussed in a classroom", "hi": "जब कक्षा में इस पर चर्चा होती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Which of the following is an example of a natural disaster?",
+        "hi": "निम्नलिखित में से कौन सा एक प्राकृतिक आपदा का उदाहरण है?"
+      },
+      "options": {
+        "a": {"en": "Earthquake", "hi": "भूकंप"},
+        "b": {"en": "Industrial gas leak", "hi": "औद्योगिक गैस रिसाव"},
+        "c": {"en": "Road traffic accident", "hi": "सड़क यातायात दुर्घटना"},
+        "d": {"en": "Terrorist attack", "hi": "आतंकवादी हमला"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which of the following is a man-made (human-induced) disaster?",
+        "hi": "निम्नलिखित में से कौन सी एक मानव-निर्मित आपदा है?"
+      },
+      "options": {
+        "a": {"en": "Bhopal Gas Tragedy (chemical leak)", "hi": "भोपाल गैस त्रासदी (रासायनिक रिसाव)"},
+        "b": {"en": "Tsunami", "hi": "सुनामी"},
+        "c": {"en": "Cyclone", "hi": "चक्रवात"},
+        "d": {"en": "Volcanic eruption", "hi": "ज्वालामुखी विस्फोट"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What does the term 'Vulnerability' mean in disaster management?",
+        "hi": "आपदा प्रबंधन में 'सुभेद्यता' (Vulnerability) शब्द का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {"en": "The extent to which a community, structure, or area is likely to be damaged or disrupted by a hazard", "hi": "वह सीमा जिस तक किसी समुदाय, संरचना या क्षेत्र को किसी संकट से क्षति होने की संभावना होती है"},
+        "b": {"en": "The total budget of a district", "hi": "किसी जिले का कुल बजट"},
+        "c": {"en": "The speed of a cyclone in km/h", "hi": "किमी/घंटा में चक्रवात की गति"},
+        "d": {"en": "The number of ambulances in a hospital", "hi": "किसी अस्पताल में एम्बुलेंस की संख्या"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Which phase of the disaster management cycle involves reducing the severity or impact of disasters before they happen?",
+        "hi": "आपदा प्रबंधन चक्र का कौन सा चरण आपदा आने से पहले उसकी तीव्रता या प्रभाव को कम करने से संबंधित है?"
+      },
+      "options": {
+        "a": {"en": "Mitigation", "hi": "शमन (Mitigation)"},
+        "b": {"en": "Rescue", "hi": "बचाव"},
+        "c": {"en": "Rehabilitation", "hi": "पुनर्वास"},
+        "d": {"en": "Emergency evacuation", "hi": "आपातकालीन निकासी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "What is the correct sequence of the four main phases of the Disaster Management Cycle?",
+        "hi": "आपदा प्रबंधन चक्र के चार मुख्य चरणों का सही क्रम क्या है?"
+      },
+      "options": {
+        "a": {"en": "Mitigation, Preparedness, Response, Recovery", "hi": "शमन, तैयारी, प्रतिक्रिया (राहत), पुनर्प्राप्ति (पुनर्वास)"},
+        "b": {"en": "Recovery, Response, Mitigation, Preparedness", "hi": "पुनर्प्राप्ति, प्रतिक्रिया, शमन, तैयारी"},
+        "c": {"en": "Response, Recovery, Preparedness, Mitigation", "hi": "प्रतिक्रिया, पुनर्प्राप्ति, तैयारी, शमन"},
+        "d": {"en": "Preparedness, Recovery, Response, Mitigation", "hi": "तैयारी, पुनर्प्राप्ति, प्रतिक्रिया, शमन"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "In which year was the Disaster Management Act enacted in India?",
+        "hi": "भारत में आपदा प्रबंधन अधिनियम किस वर्ष लागू किया गया था?"
+      },
+      "options": {
+        "a": {"en": "2005", "hi": "2005"},
+        "b": {"en": "1986", "hi": "1986"},
+        "c": {"en": "1991", "hi": "1991"},
+        "d": {"en": "2015", "hi": "2015"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Who is the ex-officio Chairperson of the National Disaster Management Authority (NDMA) in India?",
+        "hi": "भारत में राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA) का पदेन अध्यक्ष कौन होता है?"
+      },
+      "options": {
+        "a": {"en": "The Prime Minister of India", "hi": "भारत के प्रधानमंत्री"},
+        "b": {"en": "The President of India", "hi": "भारत के राष्ट्रपति"},
+        "c": {"en": "The Chief Justice of India", "hi": "भारत के मुख्य न्यायाधीश"},
+        "d": {"en": "The Speaker of Lok Sabha", "hi": "लोकसभा अध्यक्ष"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Who heads the State Disaster Management Authority (SDMA) in a state like Himachal Pradesh?",
+        "hi": "हिमाचल प्रदेश जैसे राज्य में राज्य आपदा प्रबंधन प्राधिकरण (SDMA) का अध्यक्ष कौन होता है?"
+      },
+      "options": {
+        "a": {"en": "The Chief Minister", "hi": "मुख्यमंत्री"},
+        "b": {"en": "The District Collector", "hi": "जिला कलेक्टर"},
+        "c": {"en": "The High Court Judge", "hi": "उच्च न्यायालय के न्यायाधीश"},
+        "d": {"en": "The Block Development Officer", "hi": "खंड विकास अधिकारी"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Who is the Chairperson of the District Disaster Management Authority (DDMA)?",
+        "hi": "जिला आपदा प्रबंधन प्राधिकरण (DDMA) का अध्यक्ष कौन होता है?"
+      },
+      "options": {
+        "a": {"en": "The District Collector / District Magistrate / Deputy Commissioner", "hi": "जिला कलेक्टर / जिला मजिस्ट्रेट / उपायुक्त (DC)"},
+        "b": {"en": "The Prime Minister", "hi": "प्रधानमंत्री"},
+        "c": {"en": "The Governor", "hi": "राज्यपाल"},
+        "d": {"en": "The Village Sarpanch", "hi": "गाँव का सरपंच"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What does the Japanese word 'Tsunami' literally mean?",
+        "hi": "जापानी शब्द 'सुनामी' (Tsunami) का शाब्दिक अर्थ क्या है?"
+      },
+      "options": {
+        "a": {"en": "Harbour waves", "hi": "बंदरगाह की लहरें (Harbour waves)"},
+        "b": {"en": "Mountain wind", "hi": "पर्वतीय हवा"},
+        "c": {"en": "Desert storm", "hi": "मरुस्थलीय तूफान"},
+        "d": {"en": "Heavy snowfall", "hi": "भारी हिमपात"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What is the most common cause of a tsunami?",
+        "hi": "सुनामी का सबसे आम कारण क्या है?"
+      },
+      "options": {
+        "a": {"en": "Undersea earthquakes displacing a large volume of ocean water", "hi": "समुद्र के नीचे आने वाले भूकंप जिनसे महासागर का बड़ा जलभाग विस्थापित हो जाता है"},
+        "b": {"en": "High tides caused by the full moon", "hi": "पूर्णिमा के कारण आने वाला उच्च ज्वार"},
+        "c": {"en": "Normal summer winds", "hi": "सामान्य गर्मी की हवाएँ"},
+        "d": {"en": "River flooding in plains", "hi": "मैदानों में नदी की बाढ़"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "On which date did the devastating Indian Ocean Tsunami strike the coasts of India and neighbouring countries?",
+        "hi": "विनाशकारी हिंद महासागर सुनामी ने भारत और पड़ोसी देशों के तटों पर किस तिथि को दस्तक दी थी?"
+      },
+      "options": {
+        "a": {"en": "26 December 2004", "hi": "26 दिसंबर 2004"},
+        "b": {"en": "26 January 2001", "hi": "26 जनवरी 2001"},
+        "c": {"en": "15 August 2005", "hi": "15 अगस्त 2005"},
+        "d": {"en": "11 March 2011", "hi": "11 मार्च 2011"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Near which Indonesian island did the epicentre of the 2004 Indian Ocean earthquake lie?",
+        "hi": "2004 के हिंद महासागर भूकंप का अधिकेंद्र किस इंडोनेशियाई द्वीप के पास था?"
+      },
+      "options": {
+        "a": {"en": "Sumatra", "hi": "सुमात्रा"},
+        "b": {"en": "Sri Lanka", "hi": "श्रीलंका"},
+        "c": {"en": "Madagascar", "hi": "मेडागास्कर"},
+        "d": {"en": "Honshu", "hi": "होंशू"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which Indian Union Territory was the worst affected by the 2004 tsunami?",
+        "hi": "2004 की सुनामी से भारत का कौन सा केंद्र शासित प्रदेश सबसे अधिक प्रभावित हुआ था?"
+      },
+      "options": {
+        "a": {"en": "Andaman and Nicobar Islands", "hi": "अंडमान और निकोबार द्वीप समूह"},
+        "b": {"en": "Chandigarh", "hi": "चंडीगढ़"},
+        "c": {"en": "Delhi", "hi": "दिल्ली"},
+        "d": {"en": "Ladakh", "hi": "लद्दाख"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which Indian state on the mainland suffered the highest casualties during the 2004 tsunami?",
+        "hi": "2004 की सुनामी के दौरान भारत की मुख्य भूमि पर किस राज्य को सर्वाधिक जनहानि हुई थी?"
+      },
+      "options": {
+        "a": {"en": "Tamil Nadu", "hi": "तमिलनाडु"},
+        "b": {"en": "Gujarat", "hi": "गुजरात"},
+        "c": {"en": "Himachal Pradesh", "hi": "हिमाचल प्रदेश"},
+        "d": {"en": "Punjab", "hi": "पंजाब"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Which is a classic natural warning sign of an approaching tsunami along a coast?",
+        "hi": "तट पर सुनामी के आने का एक प्रमुख प्राकृतिक चेतावनी संकेत क्या है?"
+      },
+      "options": {
+        "a": {"en": "Sudden, unusual withdrawal/receding of sea water from the shoreline", "hi": "तटरेखा से समुद्री जल का अचानक और असामान्य रूप से पीछे हटना"},
+        "b": {"en": "Light drizzle on a hill station", "hi": "पहाड़ी स्थल पर हल्की बूंदाबांदी"},
+        "c": {"en": "Complete silence on inland highways", "hi": "अंतर्देशीय राजमार्गों पर सन्नाटा"},
+        "d": {"en": "Snowfall in winter", "hi": "सर्दियों में हिमपात"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What happens to a tsunami wave as it moves from the deep ocean into shallow coastal water?",
+        "hi": "जब सुनामी की लहर गहरे समुद्र से उथले तटीय जल में पहुँचती है, तो क्या होता है?"
+      },
+      "options": {
+        "a": {"en": "Its speed decreases, but its height increases dramatically", "hi": "इसकी गति कम हो जाती है, लेकिन इसकी ऊँचाई अत्यधिक बढ़ जाती है"},
+        "b": {"en": "Its speed increases and height becomes zero", "hi": "इसकी गति बढ़ जाती है और ऊँचाई शून्य हो जाती है"},
+        "c": {"en": "It immediately turns into ice", "hi": "यह तुरंत बर्फ में बदल जाती है"},
+        "d": {"en": "It stays completely flat", "hi": "यह पूरी तरह समतल रहती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "If you are near the coast and feel a strong earthquake or notice the sea receding rapidly, what should you do immediately?",
+        "hi": "यदि आप समुद्र तट के पास हैं और तेज भूकंप महसूस करते हैं या समुद्र को तेजी से पीछे हटते देखते हैं, तो आपको तुरंत क्या करना चाहिए?"
+      },
+      "options": {
+        "a": {"en": "Move immediately to higher ground inland away from the shore", "hi": "तुरंत तट से दूर अंदर की ओर ऊँचे स्थान पर चले जाएँ"},
+        "b": {"en": "Run onto the beach to collect shells and take photos", "hi": "सीपियाँ इकट्ठा करने और फोटो लेने के लिए समुद्र तट पर जाएँ"},
+        "c": {"en": "Sit inside a parked car near the water", "hi": "पानी के पास खड़ी कार के अंदर बैठ जाएँ"},
+        "d": {"en": "Swim toward the open ocean", "hi": "खुले समुद्र की ओर तैरें"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Where is the Indian Tsunami Early Warning Centre (ITEWC) located?",
+        "hi": "भारतीय सुनामी प्रारंभिक चेतावनी केंद्र (ITEWC) कहाँ स्थित है?"
+      },
+      "options": {
+        "a": {"en": "Hyderabad", "hi": "हैदराबाद"},
+        "b": {"en": "Shimla", "hi": "शिमला"},
+        "c": {"en": "Jaipur", "hi": "जयपुर"},
+        "d": {"en": "Patna", "hi": "पटना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Which natural vegetation along coastlines acts as an effective bioshield against tsunamis and storm surges?",
+        "hi": "तटरेखाओं के किनारे कौन सी प्राकृतिक वनस्पति सुनामी और तूफानी लहरों के विरुद्ध एक प्रभावी जैव-कवच (bioshield) का काम करती है?"
+      },
+      "options": {
+        "a": {"en": "Mangroves", "hi": "मैंग्रोव वन"},
+        "b": {"en": "Cactus", "hi": "कैक्टस"},
+        "c": {"en": "Alpine lichens", "hi": "अल्पाइन लाइकेन"},
+        "d": {"en": "Rubber plantations on hilltops", "hi": "पहाड़ियों पर रबर के बागान"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which of the following is NOT a natural hazard?",
+        "hi": "निम्नलिखित में से कौन सा एक प्राकृतिक संकट नहीं है?"
+      },
+      "options": {
+        "a": {"en": "Nuclear power plant meltdown", "hi": "परमाणु ऊर्जा संयंत्र दुर्घटना"},
+        "b": {"en": "Landslide", "hi": "भूस्खलन"},
+        "c": {"en": "Flood", "hi": "बाढ़"},
+        "d": {"en": "Drought", "hi": "सूखा"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Which natural hazard is most frequently associated with hilly states like Himachal Pradesh during heavy monsoon rains?",
+        "hi": "भारी मानसूनी वर्षा के दौरान हिमाचल प्रदेश जैसे पहाड़ी राज्यों में कौन सा प्राकृतिक संकट सबसे अधिक आता है?"
+      },
+      "options": {
+        "a": {"en": "Landslides and flash floods", "hi": "भूस्खलन और आकस्मिक बाढ़"},
+        "b": {"en": "Tsunami", "hi": "सुनामी"},
+        "c": {"en": "Coastal storm surge", "hi": "तटीय तूफानी लहरें"},
+        "d": {"en": "Desert locust swarm", "hi": "मरुस्थलीय टिड्डी दल"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "What is the role of the NDRF in India?",
+        "hi": "भारत में NDRF की क्या भूमिका है?"
+      },
+      "options": {
+        "a": {"en": "Specialist response force for search, rescue, and relief during natural and man-made disasters", "hi": "प्राकृतिक और मानव-निर्मित आपदाओं के दौरान खोज, बचाव और राहत के लिए विशेषज्ञ प्रतिक्रिया बल"},
+        "b": {"en": "Collecting income tax", "hi": "आयकर एकत्र करना"},
+        "c": {"en": "Conducting board exams", "hi": "बोर्ड परीक्षाएँ आयोजित करना"},
+        "d": {"en": "Issuing currency notes", "hi": "करेंसी नोट जारी करना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What does 'Mock Drill' help schools and communities achieve?",
+        "hi": "'मॉक ड्रिल' (अभ्यास) स्कूलों और समुदायों को क्या हासिल करने में मदद करता है?"
+      },
+      "options": {
+        "a": {"en": "Practise safe evacuation procedures and reduce panic during an actual disaster", "hi": "सुरक्षित निकासी प्रक्रियाओं का अभ्यास करना और वास्तविक आपदा के दौरान घबराहट कम करना"},
+        "b": {"en": "Replace regular textbooks", "hi": "नियमित पाठ्यपुस्तकों को बदलना"},
+        "c": {"en": "Increase damage during earthquakes", "hi": "भूकंप के दौरान नुकसान बढ़ाना"},
+        "d": {"en": "Avoid building emergency exits", "hi": "आपातकालीन निकास बनाने से बचना"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which instrument is used to detect and measure the intensity of earthquakes that can trigger tsunamis?",
+        "hi": "सुनामी उत्पन्न करने वाले भूकंपों का पता लगाने और उनकी तीव्रता मापने के लिए किस यंत्र का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {"en": "Seismograph", "hi": "सिस्मोग्राफ (भूकंपमापी)"},
+        "b": {"en": "Barometer", "hi": "बैरोमीटर"},
+        "c": {"en": "Thermometer", "hi": "थर्मामीटर"},
+        "d": {"en": "Anemometer", "hi": "एनीमोमीटर"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Is a single wave the only danger during a tsunami?",
+        "hi": "क्या सुनामी के दौरान केवल एक ही लहर खतरा होती है?"
+      },
+      "options": {
+        "a": {"en": "No, tsunamis arrive as a series of waves, and later waves can be even larger than the first", "hi": "नहीं, सुनामी लहरों की एक श्रृंखला के रूप में आती है और बाद की लहरें पहली से भी बड़ी हो सकती हैं"},
+        "b": {"en": "Yes, after the first small wave it is completely safe immediately", "hi": "हाँ, पहली छोटी लहर के बाद तुरंत पूरी तरह सुरक्षित होता है"},
+        "c": {"en": "Tsunamis never reach coastal land", "hi": "सुनामी कभी तटीय भूमि तक नहीं पहुँचती"},
+        "d": {"en": "Tsunamis only happen at midnight", "hi": "सुनामी केवल आधी रात को आती है"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What is the purpose of maintaining an emergency 'Survival Kit' at home?",
+        "hi": "घर में आपातकालीन 'सर्वाइवल किट' (जीवन रक्षक किट) रखने का क्या उद्देश्य है?"
+      },
+      "options": {
+        "a": {"en": "To have essential supplies like water, dry food, first-aid, torch, and medicines ready for immediate use", "hi": "तत्काल उपयोग के लिए पानी, सूखा भोजन, प्राथमिक उपचार, टॉर्च और दवाओं जैसी आवश्यक सामग्री तैयार रखना"},
+        "b": {"en": "To store only television remotes", "hi": "केवल टीवी रिमोट रखने के लिए"},
+        "c": {"en": "To avoid evacuating when warned", "hi": "चेतावनी मिलने पर निकासी से बचने के लिए"},
+        "d": {"en": "To replace bank lockers", "hi": "बैंक लॉकर की जगह लेने के लिए"}
+      },
+      "correct_option": "a"
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "What is the first priority during the 'Response' phase immediately after a disaster strikes?",
+        "hi": "आपदा आने के तुरंत बाद 'प्रतिक्रिया' (Response) चरण में सर्वोच्च प्राथमिकता क्या होती है?"
+      },
+      "options": {
+        "a": {"en": "Search, rescue, first-aid, and saving human lives", "hi": "खोज, बचाव, प्राथमिक उपचार और मानव जीवन की रक्षा करना"},
+        "b": {"en": "Collecting annual property taxes", "hi": "वार्षिक संपत्ति कर एकत्र करना"},
+        "c": {"en": "Building luxury shopping malls", "hi": "लग्जरी शॉपिंग मॉल बनाना"},
+        "d": {"en": "Conducting tourism festivals", "hi": "पर्यटन उत्सव आयोजित करना"}
+      },
+      "correct_option": "a"
+    }
+  ]
+}
